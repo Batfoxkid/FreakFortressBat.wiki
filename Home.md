@@ -1,8 +1,4 @@
-# The Wiki thingy
-
-Here will talk about the edits from the official FF2 code.
-
-
+# Here will talk about the edits from the official FF2 code.
 # Boss Changes:
 ## Bosses are mostly the same just a few important and cosmetic notes about extra stuff:
 
