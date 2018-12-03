@@ -15,6 +15,7 @@ The edit applies a random strange rank to the boss's weapon. This feature is in 
 
 ### Weapon Level/Quality
 The edit allows being able to modify the boss's weapon quality and level, a very minor feature. "level" overrides the boss's strange rank if "rank" is left undefined. "quality" is also simple, the qualities are shown here:
+
 ![](https://i.imgur.com/53erbdK.png)
 
 ### Blocked Bosses
