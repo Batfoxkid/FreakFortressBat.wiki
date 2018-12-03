@@ -19,3 +19,12 @@ The edit allows being able to edit the weapon's quality and level, a very minor 
 
 ### Blocked Bosses
 Official already blocks bosses with "blocked." This edit was blocks using "donator" and "admin." This is for boss selector plugins to be able to allow a choosing a boss but with the required admin flags/permissions.
+
+### Sniper Damage
+Instead of hard-coding the Sniper Rifle damage, I let it be adjustable through cvars. Which means being able to customize how much damage you want and other plugins, [such as this](https://github.com/bcserv/mapconfigs). This also applies for Huntsman damage as-well.
+
+### Roll-the-Dice
+This edit does leave out support for RTD, especially newer versions. It is recommended that you set your rtd plugin (if you have one) to only roll for RED team.
+
+### Custom Weapons
+Weapons are indeed still hard-coded but hopefully will update to have weapons done by config, similar to [Shadow93's edit](https://github.com/shadow93/FreakFortressBBG). A list of custom weapons will soon be listed here but on Steam [here](https://steamcommunity.com/groups/GamersFreakFortress/discussions/0/1742220359692769421/) is where you can get them currently.
