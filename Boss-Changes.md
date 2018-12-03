@@ -14,4 +14,5 @@ The edit automatically applies "Wearer never takes falling damage." However this
 The edit applies a random strange rank to the boss's weapon. This feature is in beta and may not 100% right. You can set the strange ran by "rank" in the boss's weapon. The different rank names are shown [here](https://wiki.teamfortress.com/wiki/Strange#Ranks). However non-attacking weapons aren't supported yet.
 
 ### Weapon Level/Quality
-The edit allows being able to edit the weapon's quality and level, a very minor feature. "level" overrides the boss's strange rank if "rank" is left undefined. "quality" is very simple, the qualities are shown here: ![](https://i.imgur.com/53erbdK.png)
+The edit allows being able to edit the weapon's quality and level, a very minor feature. "level" overrides the boss's strange rank if "rank" is left undefined. "quality" is very simple, the qualities are shown here:
+![](https://i.imgur.com/53erbdK.png)
