@@ -1,14 +1,14 @@
 # Boss Changes:
 ## Bosses are mostly the same just a few important and cosmetic notes about extra stuff:
 
-### Random Critical Hits:
-The edit automatically applies "No random critical hits" to boss weapons that don't have defined attributes. This means the ability to give some bosses the ability to random crit. However this won't apply if ff2_crits is 0, which is default because many public bosses not having crit disabled or any modifiers.
-
 ### Triple Damage:
 The edit gets rid of the extra damage dealt to players when the initial damage is below 160. This means weapons like the Bat or Knife is not tripled so damage may be a bit short. Public bosses probably already have settings to counter the triple damage, so you may have to edit their damage modifiers. Fastest solution is applying "2 ; 1.5" to the boss's weapon if they carry a Bat, Knife, etc.
 
+### Random Critical Hits:
+The edit automatically applies "No random critical hits" to boss weapons that don't have defined attributes. This means the ability to give some bosses the ability to random crit. However this won't apply if ff2_crits is 0, which is default because many public bosses not having crit disabled or any modifiers.
+
 ### No Fall Damage:
-The edit automatically applies "Wearer never takes falling damage." However this is not an important feature you need to worry about as the edit doesn't remove the bosses not taking damage from falling so when using melee replacing abilities, this is not an important attribute to add.
+The edit automatically applies "Wearer never takes falling damage." However this is not an important feature you need to worry about as the edit doesn't allow bosses taking fall damage so when using melee replacing abilities, this is not an important attribute to add.
 
 ### Strange Rank:
 The edit applies a random strange rank to the boss's weapon. This feature is in beta and may not work 100% right. You can set the strange rank by "rank" in the boss's weapon. The different rank names are shown [here](https://wiki.teamfortress.com/wiki/Strange#Ranks). However non-damaging weapons aren't supported yet.
