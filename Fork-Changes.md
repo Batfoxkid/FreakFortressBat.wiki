@@ -20,11 +20,14 @@ The edit allows being able to modify the boss's weapon quality and level, a very
 ### Blocked Bosses
 Official FF2 already blocks bosses with "blocked." This edit also blocks bosses using "donator" and "admin." This is for boss selector plugins to be able to allow choosing a boss but with the required admin flags/permissions.
 
+# Core Changes:
+## Main code is also the same but a few edits and issues:
+
 ### Sniper Damage
 Instead of hard-coding the Sniper Rifle damage, I let it be adjustable through cvars. Which means being able to customize how much damage you want and other plugins, [such as this](https://github.com/bcserv/mapconfigs). This also applies for Huntsman damage as-well but a serperate cvar.
 
-# Core Changes:
-## Main code is also the same but a few edits and issues:
+### Game Description
+The edit also lacks support for swapping in/out of Freak Fortress in the Game Title as it may always show "Freak Fortress..."
 
 ### Roll-the-Dice
 This edit does leave out support for RTD, especially newer versions. It is recommended that you set your rtd plugin (if you have one) to only allow rolling for RED team.
