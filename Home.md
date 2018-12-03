@@ -14,9 +14,7 @@ The edit automatically applies "Wearer never takes falling damage." However this
 The edit applies a random strange rank to the boss's weapon. This feature is in beta and may not work 100% right. You can set the strange rank by "rank" in the boss's weapon. The different rank names are shown [here](https://wiki.teamfortress.com/wiki/Strange#Ranks). However non-damaging weapons aren't supported yet.
 
 ### Weapon Level/Quality
-The edit allows being able to modify the boss's weapon quality and level, a very minor feature. "level" overrides the boss's strange rank if "rank" is left undefined. "quality" is also simple, the qualities are shown here:
-
-![](https://i.imgur.com/53erbdK.png)
+The edit allows being able to modify the boss's weapon quality and level, a very minor feature. "level" overrides the boss's strange rank if "rank" is left undefined. "quality" is also simple, the qualities are shown in TF2's files.
 
 ### Blocked Bosses
 Official FF2 already blocks bosses with "blocked." This edit also blocks bosses using "donator" and "admin." This is for boss selector plugins to be able to allow choosing a boss but with the required admin flags/permissions.
