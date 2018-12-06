@@ -22,6 +22,9 @@ Official FF2 already blocks bosses with "blocked." This edit also blocks bosses 
 # Core Changes:
 ## Main code is also the same but a few edits and issues:
 
+### Data Filepath
+This edit moves files such as characters.cfg, doors.cfg, and maps.cfg from configs/freak_fortress_2/ to data/freak_fortress_2/. **This is required for the edit to work!**
+
 ### Sniper Damage
 Instead of hard-coding the Sniper Rifle damage, I let it be adjustable through cvars. Which means being able to customize how much damage you want and other plugins, [such as this](https://github.com/bcserv/mapconfigs). This also applies for Huntsman damage as-well but a serperate cvar.
 
@@ -38,4 +41,4 @@ Weapons are indeed still hard-coded but hopefully will update to have weapons do
 This edit gives players a killstreak based on damage done which is also a feature from Shadow93's edit and a superior to [this plugin](https://forums.alliedmods.net/showthread.php?t=263264).
 
 ### Updater
-This edit does not have support for automatic updating just yet. This is something I'm working on. (Just need to look at it lol.)
+This edit does not have support for automatic updating due to me not setting up a webserver.
