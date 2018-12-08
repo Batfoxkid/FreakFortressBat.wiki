@@ -35,7 +35,7 @@ The edit also lacks support for swapping in/out of Freak Fortress in the Game Ti
 This edit does leave out support for RTD, especially newer versions. It is recommended that you set your rtd plugin (if you have one) to only allow rolling for RED team. However you can enable this (for [this version](https://forums.alliedmods.net/showthread.php?p=666222) only) by removing the comments on various areas (Will make a serperate sp file soon for it)
 
 ### Custom Weapons
-Weapons are indeed still hard-coded but hopefully will update to have weapons done by config, similar to [Shadow93's edit](https://github.com/shadow93/FreakFortressBBG). A list of custom weapons will soon be listed here, but on this [Steam group](https://steamcommunity.com/groups/GamersFreakFortress/discussions/0/1742220359692769421/) is where you can get them currently.
+Weapons are indeed still hard-coded but also done by config too, similar to [Shadow93's edit](https://github.com/shadow93/FreakFortressBBG) but the option to use hard-coded weapons along-side config weapons. A list of hard-coded custom weapons will soon be listed here, but on this [Steam group](https://steamcommunity.com/groups/GamersFreakFortress/discussions/0/1742220359692769421/) is where you can get them currently.
 
 ### Killstreak
 This edit gives players a killstreak based on damage done which is also a feature from Shadow93's edit and a superior to [this plugin](https://forums.alliedmods.net/showthread.php?t=263264).
