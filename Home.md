@@ -19,6 +19,9 @@ The edit allows being able to modify the boss's weapon quality and level, a very
 ### Blocked Bosses
 Official FF2 already blocks bosses with "blocked." This edit also blocks bosses using "donator" and "admin." This is for boss selector plugins to be able to allow choosing a boss but with the required admin flags/permissions.
 
+### Increased Number of Abilities
+Max number of abilities is increased from 14 to 64. **The number are not accurate and I do not recommend going overboard or going half way near the limit.**
+
 # Core Changes:
 ## Main code is also the same but a few edits and issues:
 
@@ -31,8 +34,8 @@ Instead of hard-coding the Sniper Rifle damage, I let it be adjustable through c
 ### Game Description
 The edit also lacks support for swapping in/out of Freak Fortress in the Game Title with [SteamTools](https://builds.limetech.org/?p=steamtools) as it may always show "Freak Fortress..."
 
-### Roll-the-Dice
-This edit does leave out support for RTD, especially newer versions. It is recommended that you set your rtd plugin (if you have one) to only allow rolling for RED team. However you can enable this (for [this version](https://forums.alliedmods.net/showthread.php?p=666222) only) by removing the comments on various areas (Will make a serperate sp file soon for it)
+### Developer Commands
+This edit adds admin commands for loading/reload charsets (boss packs), custom weapons, certain sub-plugins, and FF2 itself (not recommended), all without changing the map.
 
 ### Custom Weapons
 Weapons are indeed still hard-coded but also done by config too, similar to [Shadow93's edit](https://github.com/shadow93/FreakFortressBBG) but the option to use hard-coded weapons along-side config weapons. A list of hard-coded custom weapons will soon be listed here, but on this [Steam group](https://steamcommunity.com/groups/GamersFreakFortress/discussions/0/1742220359692769421/) is where you can get them currently.
@@ -42,3 +45,15 @@ This edit gives players a killstreak based on damage done which is also a featur
 
 ### Updater
 This edit does not have support for automatic updating due to me not setting up a webserver.
+
+### Increased Number of Bosses
+This edit increases the limit of bosses in a pack from 64 to 150.
+
+### Ullapool Caber
+This edit changes how the Caber works, instead of multiable denotations, one single high-damage explosion is done (similar to Market Gardener or Backstab)
+
+### Wall Climb
+This edit does put the [wall climb plugin](https://forums.alliedmods.net/showthread.php?t=267898) into it's code. However it can be adjusted, via cvars, or disabled entirely.
+
+### Accurate Health on Start
+There is a bug were players from spectator can join RED in setup and the boss's HP is not adjusted to there arrival. Same thing when a player disconnects. This edit recreates the boss right before the round start, nothing should be affected ( eg. round start abilities) except the max health is readjusted.
