@@ -56,4 +56,4 @@ This edit changes how the Caber works, instead of multiable denotations, one sin
 This edit does put the [wall climb plugin](https://forums.alliedmods.net/showthread.php?t=267898) into it's code. However it can be adjusted, via cvars, or disabled entirely.
 
 ### Accurate Health on Start
-There is a bug were players from spectator can join RED in setup and the boss's HP is not adjusted to there arrival. Same thing when a player disconnects. This edit recreates the boss right before the round start, nothing should be affected ( eg. round start abilities) except the max health is readjusted.
+There is a bug were players from spectator can join RED in setup and the boss's HP is not adjusted to there arrival. Same thing when a player disconnects. This edit recreates the boss right before the round start, nothing should be affected (eg. round start abilities) except the max health is readjusted.
