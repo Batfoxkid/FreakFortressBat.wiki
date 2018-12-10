@@ -15,8 +15,8 @@ This edit applies "No random critical hits" to any boss weapon that has attribut
 Setting the general crit rate is by attribute "No random critical hits" or the hidden one (which is recommended if your going to use any other value than 0). For example "28 ; 0.5" means 50% **less** than the normal crit rate already while "28 ; 1.5" means 50% **more** than the normal crit rate while "28 ; 0" or "15 ; 0" means it doesn't have random crits at all.
 
 ## Fall Damage:
-### You can ignore this as this edit doesn't remove taking fall damage without the attribute.
-This edit applies "Wearer never takes falling damage" to the boss's weapon, no matter if there is defined attributes already. This is a minor feature so if you choice to leave out the attribute on melee replacing abilities, it's not a serious problem.
+### You can ignore this if ff2_selfknockback is left 0.
+This edit applies "Wearer never takes falling damage" to the boss's weapon, no matter if there is defined attributes already. This solves the issue with fall damage if ff2_selfknockback is on. Make sure to apply the attribute to atleast one weapon that'll stay with the boss.
 
 ## Strange Ranks, Qualities, and Levels:
 ### This is a cosmetic feature
