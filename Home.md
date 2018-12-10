@@ -2,7 +2,7 @@
 ## Bosses are mostly the same just a few important and cosmetic notes about extra stuff:
 
 ### Triple Damage:
-The edit gets rid of the extra damage dealt to players when the initial damage is below 160. This means weapons like the Bat or Knife is not tripled so damage may be a bit short. Public bosses probably already have settings to counter the triple damage, so you may have to edit their damage modifiers. Fastest solution is applying "2 ; 1.5" to the boss's weapon if they carry a Bat, Knife, etc.
+The edit has the option to get rid of the extra damage dealt to players when the initial damage is below 160. This means weapons like the Bat or Knife is not tripled so damage may be a bit short. Public bosses probably already have settings to counter the triple damage, so you may have to edit their damage modifiers. However you can choose to turn on ff2_triplewep if you want to keep it.
 
 ### Random Critical Hits:
 The edit automatically applies "No random critical hits" to boss weapons that don't have defined attributes. This means the ability to give some bosses the ability to random crit. However this won't apply if ff2_crits is 0, which is default because many public bosses not having crit disabled or any modifiers.
