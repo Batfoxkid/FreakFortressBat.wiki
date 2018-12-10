@@ -1,1 +1,1 @@
-Note that everything will be in cfg/sourcemod/FreakFortress2.cfg so make sure you save a backup when you update the plugin so the new version can generate any new cvars.
+Note that the Wiki is always in development, feel free to requests certain pages or help in the [Issues tab](https://github.com/Batfoxkid/FreakFortressBat/issues).
