@@ -1,0 +1,1 @@
+Note that the Wiki is always in development, feel free to requests certain pages or help in the [Issues tab](https://github.com/Batfoxkid/FreakFortressBat/issues).
