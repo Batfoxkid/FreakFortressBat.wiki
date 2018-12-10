@@ -1,4 +1,4 @@
-This edit adjusts cvars every now and then so updating might be a pain. [This](https://forums.alliedmods.net/showthread.php?t=188756) plugin may help. But I'll make sure to note a cvar addition or change in releases.
+This edit adjusts cvars every now and then so updating might be a pain. [This](https://forums.alliedmods.net/showthread.php?t=188756) plugin may help. But I'll make sure to note a cvar addition or change in releases. Note that everything will be in cfg/sourcemod/FreakFortress2.cfg so make sure you save a backup when you update the plugin so the new version can generate any new cvars.
 
 ## Removed Cvars:
 ### Caber Detonations | ff2_caber_detonations 1
