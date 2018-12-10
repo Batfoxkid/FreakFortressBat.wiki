@@ -7,8 +7,8 @@ The edit gets rid of the extra damage dealt to players when the initial damage i
 ### Random Critical Hits:
 The edit automatically applies "No random critical hits" to boss weapons that don't have defined attributes. This means the ability to give some bosses the ability to random crit. However this won't apply if ff2_crits is 0, which is default because many public bosses not having crit disabled or any modifiers.
 
-### No Fall Damage:
-The edit automatically applies "Wearer never takes falling damage." However this is not an important feature you need to worry about as the edit doesn't allow bosses taking fall damage so when using melee replacing abilities, this is not an important attribute to add.
+### Self-Knockback:
+The edit has the option to allow bosses to take knockback from their own weapons like the Rocket Launcher. To enable, set ff2_selfknockback to 1. This edit automatically applies "Wearer never takes falling damage" to boss weapons due to this feature allowing bosses to also take fall damage as well. However this is not an important feature you need to worry about if you choose not to use this feature. Just make sure the boss maintains at least one weapon that has "Wearer never takes falling damage" attribute.
 
 ### Strange Rank:
 The edit applies a random strange rank to the boss's weapon. This feature is in beta and may not work 100% right. You can set the strange rank by "rank" in the boss's weapon. The different rank names are shown [here](https://wiki.teamfortress.com/wiki/Strange#Ranks). However non-damaging weapons aren't supported yet.
@@ -32,7 +32,7 @@ This edit moves files such as characters.cfg, doors.cfg, and maps.cfg from confi
 Instead of hard-coding the Sniper Rifle damage, I let it be adjustable through cvars. Which means being able to customize how much damage you want and other plugins, [such as this](https://github.com/bcserv/mapconfigs). This also applies for Huntsman damage as-well but a serperate cvar.
 
 ### Game Description
-The edit also lacks support for swapping in/out of Freak Fortress in the Game Title with [SteamTools](https://builds.limetech.org/?p=steamtools) as it may always show "Freak Fortress..."
+The lacks support for swapping in/out of Freak Fortress in the Game Title with [SteamTools](https://builds.limetech.org/?p=steamtools) as it may always show "Freak Fortress..."
 
 ### Developer Commands
 This edit adds admin commands for loading/reload charsets (boss packs), custom weapons, certain sub-plugins, and FF2 itself (not recommended), all without changing the map.
