@@ -9,6 +9,15 @@ Due to the fact many sub-plugins don't have adjustments to playing sounds with t
 Adds the option to only reload a certain subplugin. To do this, type the filename of the subplugin you want to reload (except the .ff2 part).
 
 ## Added Commands:
+### Boss Menu | ff2_boss, ff2boss, hale_boss, haleboss, setboss
+Opens up a menu with options to select a random boss, toggle being a boss, toggle being a companion, or selecting a specific boss (that their allowed to play). To set this command as a specific admin permission requirement, place ff2_boss in [admin_overrides.cfg](https://wiki.alliedmods.net/Overriding_Command_Access_(SourceMod)). Can also select a boss through the command and typing out the boss's name.
+
+### Toggle Menu | ff2toggle
+Opens up a menu with options to turn on or off being in the boss queue.
+
+### Toggle Menu | ff2companion 
+Opens up a menu with options to turn on or off being in a companion.
+
 ### Reload Charset | ff2_reloadcharset
 Reloads the boss pack. Simple.
 
