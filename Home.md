@@ -2,7 +2,7 @@
 ## Bosses are mostly the same just a few important and cosmetic notes about extra stuff:
 
 ### Triple Damage:
-The edit has the option to get rid of the extra damage dealt to players when the initial damage is below 160. This means weapons like the Bat or Knife is not tripled so damage may be a bit short. Public bosses probably already have settings to counter the triple damage, so you may have to edit their damage modifiers. However you can choose to turn on ff2_triplewep if you want to keep it.
+The edit has the option to get rid of the extra damage dealt to players when the initial damage is below 160. This means weapons like the Bat or Knife is not tripled so damage may be a bit short. Public bosses probably already have settings to counter the triple damage, so you may to add "triple" to their boss settings. However you can choose to turn on ff2_triplewep if you want to keep it.
 
 ### Random Critical Hits:
 The edit automatically applies "No random critical hits" to boss weapons that don't have defined attributes. This means the ability to give some bosses the ability to random crit. However this won't apply if ff2_crits is 0, which is default because many public bosses not having crit disabled or any modifiers.
@@ -57,3 +57,6 @@ This edit does put the [wall climb plugin](https://forums.alliedmods.net/showthr
 
 ### Accurate Health on Start
 There is a bug were players from spectator can join RED in setup and the boss's HP is not adjusted to there arrival. Same thing when a player disconnects. This edit recreates the boss right before the round start, nothing should be affected (eg. round start abilities) except the max health is readjusted.
+
+### Boss Preferences Menu
+This edit has a built-in boss selection and toggle menu, along with a companion toggle aswell. The GUI is similar to those of [Eggman's Boss Selector](https://forums.alliedmods.net/showthread.php?t=197273), [jasonfrog's Boss Toggler](https://forums.alliedmods.net/showthread.php?t=210797), and [SHADoW NiNE TR3S's Boss Preferences](https://forums.alliedmods.net/showthread.php?t=273191).
