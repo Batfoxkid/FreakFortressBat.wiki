@@ -47,3 +47,6 @@ Enable or disable weapons having a strange score, however boss weapons with a de
 
 ### Quality Weapon | ff2_qualitywep 5
 The default weapon quality the boss has. Again this is ignored for bosses with a defined quality in their weapon.
+
+### Toggle Message Delay | ff2_boss_toggle_delay 45
+The time in seconds to ask new players about setting being the boss on or off.
