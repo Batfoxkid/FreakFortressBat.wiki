@@ -10,7 +10,7 @@ Adds the option to only reload a certain subplugin. To do this, type the filenam
 
 ## Added Commands:
 ### Boss Menu | ff2_boss, ff2boss, hale_boss, haleboss, setboss
-Opens up a menu with options to select a random boss, toggle being a boss, toggle being a companion, or selecting a specific boss (that their allowed to play). To set this command as a specific admin permission requirement, place ff2_boss in [admin_overrides.cfg](https://wiki.alliedmods.net/Overriding_Command_Access_(SourceMod)). Can also select a boss through the command and typing out the boss's name.
+Opens up a menu with options to select a random boss, toggle being a boss, toggle being a companion, or selecting a specific boss (that their allowed to play). To set this command as a specific admin permission requirement, place ff2_boss in [admin_overrides.cfg](https://wiki.alliedmods.net/Overriding_Command_Access_(SourceMod)). Bosses marked as "donator", "admin", or "owner" need permissions of ff2_donator_boss, ff2_admin_boss, or ff2_owner_boss, also use admin_overrides.cfg for this. Can also select a boss through the command and typing out the boss's name.
 
 ### Toggle Menu | ff2toggle
 Opens up a menu with options to turn on or off being in the boss queue.
