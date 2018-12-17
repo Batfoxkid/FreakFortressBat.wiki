@@ -5,7 +5,7 @@
 	"class"			"3" // Soldier
 	"model"			"models/player/saxton_hale/saxton_hale.mdl" // Model Filepath
 	"ragedist"		"800" // Stun Range
-	"health_formula"	"" // Default Formula
+	"health_formula"	"(((760.8+n)*(n-1))^1.0341)+2046" // Default Formula
 	"lives"			"1" // One Life
 	"maxspeed"		"340" // Max Health at 340 HU, Low Heath at 410 HU (+70 of defined "maxspeed")
 	"sound_block_vo"	"1" // No standard Soldier lines
