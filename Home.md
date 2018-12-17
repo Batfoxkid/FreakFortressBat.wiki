@@ -2,22 +2,22 @@
 ## Bosses are mostly the same just a few important and cosmetic notes about extra stuff:
 
 ### Triple Damage:
-The edit has the option to get rid of the extra damage dealt to players when the initial damage is below 160. This means weapons like the Bat or Knife is not tripled so damage may be a bit short. Public bosses probably already have settings to counter the triple damage, so you may to add "triple" to their boss settings. However you can choose to turn on ff2_triplewep if you want to keep it.
+The edit has the option to get rid of the extra damage dealt to players when the initial damage is below 160. This means weapons like the Bat or Knife is not tripled so damage may be a bit short. Public bosses probably already have settings to counter the triple damage, so you may to add `"triple" "1"` to their boss settings. However you can choose to turn on ff2_triplewep if you want to keep it.
 
 ### Random Critical Hits:
-The edit automatically applies "No random critical hits" to boss weapons that don't have defined attributes. This means the ability to give some bosses the ability to random crit. However this won't apply if ff2_crits is 0, which is default because many public bosses not having crit disabled or any modifiers.
+The edit automatically applies `No random critical hits` to boss weapons that don't have defined attributes. This means the ability to give some bosses the ability to random crit. However this won't apply if ff2_crits is 0, which is default because many public bosses not having crit disabled or any modifiers.
 
 ### Self-Knockback:
-The edit has the option to allow bosses to take knockback from their own weapons like the Rocket Launcher. To enable, set ff2_selfknockback to 1. This edit automatically applies "Wearer never takes falling damage" to boss weapons due to this feature allowing bosses to also take fall damage as well. However this is not an important feature you need to worry about if you choose not to use this feature. Just make sure the boss maintains at least one weapon that has "Wearer never takes falling damage" attribute.
+The edit has the option to allow bosses to take knockback from their own weapons like the Rocket Launcher. To enable, set ff2_selfknockback to 1. This edit automatically applies `Wearer never takes falling damage` to boss weapons due to this feature allowing bosses to also take fall damage as well. However this is not an important feature you need to worry about if you choose not to use this feature. Just make sure the boss maintains at least one weapon that has `Wearer never takes falling damage` attribute.
 
 ### Strange Rank:
-The edit applies a random strange rank to the boss's weapon. This feature is in beta and may not work 100% right. You can set the strange rank by "rank" in the boss's weapon. The different rank names are shown [here](https://wiki.teamfortress.com/wiki/Strange#Ranks). However non-damaging weapons aren't supported yet.
+The edit applies a random strange rank to the boss's weapon. This feature is in beta and may not work 100% right. You can set the strange rank by `"rank"` in the boss's weapon. The different rank names are shown [here](https://wiki.teamfortress.com/wiki/Strange#Ranks). However non-damaging weapons aren't supported yet.
 
 ### Weapon Level/Quality
-The edit allows being able to modify the boss's weapon quality and level, a very minor feature. "level" overrides the boss's strange rank if "rank" is left undefined. "quality" is also simple, the qualities are shown in TF2's files.
+The edit allows being able to modify the boss's weapon quality and level, a very minor feature. `"level"` overrides the boss's strange rank if `"rank"` is left undefined. `"quality"` is also simple, the qualities are shown in TF2's files.
 
 ### Blocked Bosses
-Official FF2 already blocks bosses with "blocked." This edit also blocks bosses using "donator" and "admin." This is for boss selector plugins to be able to allow choosing a boss but with the required admin flags/permissions.
+Official FF2 already blocks bosses with `"blocked"`. This edit also blocks bosses using `"donator"`, `"admin"`, and `"owner"`. This is for boss selector plugins to be able to allow choosing a boss but with the required admin flags/permissions.
 
 ### Increased Number of Abilities
 Max number of abilities is increased from 14 to 64. **The number are not accurate and I do not recommend going overboard or going half way near the limit.**
