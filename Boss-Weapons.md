@@ -3,7 +3,7 @@ The edit does apply new and different changes but mostly the same. A few edits f
 
 ## Triple Damage:
 ### You can ignore this if you have set ff2_triplewep to 1.
-Weapons don't automatically triple in damage when their initial damage is below 160 if ff2_triplewep is 0, this mostly effects bats, knifes, and ranged weapons. This is a simple adjustment for melee weapons while ranged weapons may vary.
+Weapons don't automatically triple in damage when their initial damage is below 160 if ff2_triplewep is 0, this mostly effects bats, knifes, and ranged weapons. This is a simple adjustment for melee weapons while ranged weapons may vary. However bosses with "triple" can set this option on or off, regardless of what the cvar is.
 
 Fast solutions are adding a damage bonus onto the attributes (this is applied along FF2's +210% damage bonus). Recommend values are +10%, +25%, +50%, etc. However you feel the damage output should be.
 
