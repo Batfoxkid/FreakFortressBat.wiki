@@ -35,7 +35,7 @@ Instead of hard-coding the Sniper Rifle damage, I let it be adjustable through c
 The lacks support for swapping in/out of Freak Fortress in the Game Title with [SteamTools](https://builds.limetech.org/?p=steamtools) as it may always show "Freak Fortress..."
 
 ### Developer Commands
-This edit adds admin commands for loading/reload charsets (boss packs), custom weapons, certain sub-plugins, and FF2 itself (not recommended), all without changing the map.
+This edit adds admin commands for loading/reload charsets (boss packs), custom weapons, certain sub-plugins, and FF2 itself (not recommended), all without changing the map. Also includes rage testing commands such has infinite rage or setting a rage number.
 
 ### Custom Weapons
 Weapons are indeed still hard-coded but also done by config too, similar to [Shadow93's edit](https://github.com/shadow93/FreakFortressBBG) but the option to use hard-coded weapons along-side config weapons. A list of hard-coded custom weapons will soon be listed here, but on this [Steam group](https://steamcommunity.com/groups/GamersFreakFortress/discussions/0/1742220359692769421/) is where you can get them currently.
