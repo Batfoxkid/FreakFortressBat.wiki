@@ -14,6 +14,7 @@
 	"blocked"		"0" // Playable/Not A Companion
 	"hidden"		"0" // Visable selection
 	"triple"		"1" // Triple damage if initial damage is below 160
+	"crits"		"1" // Can random crit
 	"donator"		"0" // No Donator permision needed
 	"admin"			"0" // No Admin permission needed
 	"owner"			"0" // No Owner permission needed
