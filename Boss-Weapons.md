@@ -10,10 +10,10 @@ Fast solutions are adding a damage bonus onto the attributes (this is applied al
 Ranged weapons, including afterburn, bleed, etc., also needs adjustments. Damage bonus would be fastest solution but afterburn and bleed damage is unaffected by damage bonus attribute. To adjust these, attribute damage vs players affects these aswell as initial damage, afterburn damage bonus/penalty would be best when only adjusting afterburn and nothing else.
 
 ## Random Critical Hits:
-### You can also ignore this if you choice to leave ff2_crits to 0.
-This edit applies "No random critical hits" to any boss weapon that has attributes undefined. This was first added for Gamers Freak Fortress because of leaving ff2_crits on for bosses who intentionally random crit. This feature is overridden when the boss has defined attributes or weapons not by main FF2.
+### You can also ignore.
+This edit allows some bosses to random crit with `"crits"` setting. This is useful to apply certain bosses or weapons the ability to random crit. You can adjust how often a critical hit is pulled.
 
-Setting the general crit rate is by attribute "No random critical hits" or the hidden one (which is recommended if your going to use any other value than 0). For example "28 ; 0.5" means 50% **less** than the normal crit rate already while "28 ; 1.5" means 50% **more** than the normal crit rate while "28 ; 0" or "15 ; 0" means it doesn't have random crits at all.
+Setting the crit rate is by attribute "No random critical hits" or the hidden one (which is recommended if your going to use any other value than 0). For example "28 ; 0.5" means 50% **less** than the normal crit rate already while "28 ; 1.5" means 50% **more** than the normal crit rate while "28 ; 0" or "15 ; 0" means it doesn't have random crits at all.
 
 ## Fall Damage:
 ### You can, again, ignore this if ff2_selfknockback is left 0.
