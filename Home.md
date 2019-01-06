@@ -5,7 +5,7 @@
 The edit has the option to get rid of the extra damage dealt to players when the initial damage is below 160. This means weapons like the Bat or Knife is not tripled so damage may be a bit short. Public bosses probably already have settings to counter the triple damage, so you may to add `"triple" "1"` to their boss settings. However you can choose to turn on ff2_triplewep if you want to keep it.
 
 ### Random Critical Hits:
-The edit automatically applies `No random critical hits` to boss weapons that don't have defined attributes. There is also a `"crit"` setting for bosses if they can random crit. This means the ability to give some bosses the ability to random crit. ff2_crits control what's the default setting if bosses don't have a defined `"crit"` setting.
+The edit includes a `"crit"` setting for bosses if they can random crit. This allows the ability to give some bosses random crits. ff2_crits control what's the default setting if bosses don't have a defined `"crit"` setting.
 
 ### Self-Knockback:
 The edit has the option to allow bosses to take knockback from their own weapons like the Rocket Launcher. To enable, set ff2_selfknockback to 1. This edit automatically applies `Wearer never takes falling damage` to boss weapons due to this feature allowing bosses to also take fall damage as well. However this is not an important feature you need to worry about if you choose not to use this feature. Just make sure the boss maintains at least one weapon that has `Wearer never takes falling damage` attribute.
