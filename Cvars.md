@@ -9,7 +9,7 @@ This has been removed due to the change in how the Ullapool Caber works, a one-s
 Short Circuit Stun is off by default due to the overwhelming power of it. Instead the Short Circuit has a slow effect via attributes.
 
 ### Eureka Effect | ff2_enable_eureka 0
-The Eureka Effect cvar has been adjusted to when it's disabled, a Eureka Effect without the reload teleport attribute is spawned and when it's either on or off, custom weapons will override it. Note that ff2_hardcodewep being off will cause ff2_enable_eureka to always be on.
+The Eureka Effect cvar has been adjusted to when it's disabled, a Eureka Effect without the reload teleport attribute is spawned and when it's either on or off, custom weapons will override it. Note that ff2_hardcodewep being off will cause ff2_enable_eureka to not matter.
 
 ### Updater | ff2_updater 1
 Updater being on or off won't affect anything due to not having webserver to host the update.
