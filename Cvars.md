@@ -15,7 +15,7 @@ The Eureka Effect cvar has been adjusted to when it's disabled, a Eureka Effect 
 Updater being on or off won't affect anything due to not having webserver to host the update.
 
 ## Added Cvars:
-### Triple Damage | ff2_triplewep 0
+### Triple Damage | ff2_triplewep 1
 **No this is not the +210% damage bonus,** this enables/disables extra damage dealt to players when initial damage is lower than 160. This is shown in Bats, Knifes, other ranged weapons, and setting a damage penalty too low. This is disabled by default so if you want these effects, enable it.
 
 ### Sniper Rifle Damage | ff2_sniper_dmg 2.5
@@ -33,7 +33,7 @@ How much time before the Sniper can swing his melee again. Setting this to zero 
 ### Sniper Wall Climb Damage | ff2_sniper_climb_dmg 15
 How much damage is taken/required to wall climb. This is affected by Bushwaka and _probably_ the Tribalman's Shiv bleed.
 
-### Hard-code Custom Weapons | ff2_hardcodewep 1
+### Hard-code Custom Weapons | ff2_hardcodewep 0
 By default hard-coded weapons will be applied first, followed by everything in [weapons.cfg](https://github.com/Batfoxkid/FreakFortressBat/blob/master/addons/sourcemod/data/freak_fortress_2/weapons.cfg). Disable this if you only want whats defined in weapons.cfg
 
 ### Boss Self-Knockback | ff2_selfknockback 0
