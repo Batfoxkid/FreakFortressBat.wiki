@@ -1,7 +1,7 @@
 This edit adjusts cvars every now and then so updating might be a pain. [This](https://forums.alliedmods.net/showthread.php?t=188756) plugin may help. But I'll make sure to note a cvar addition or change in releases. Note that everything will be in cfg/sourcemod/FreakFortress2.cfg so make sure you save a backup when you update the plugin so the new version can generate any new cvars.
 
 ## Removed Cvars:
-### Caber Detonations | ff2_caber_detonations 1
+### Caber Detonations | ff2_caber_detonations 5
 This has been removed due to the change in how the Ullapool Caber works, a one-shot high-damage explosion.
 
 ## Adjusted Cvars:
@@ -48,5 +48,26 @@ Enable or disable weapons having a strange score, however boss weapons with a de
 ### Quality Weapon | ff2_qualitywep 5
 The default weapon quality the boss has. Again this is ignored for bosses with a defined quality in their weapon.
 
-### Toggle Message Delay | ff2_boss_toggle_delay 45
-The time in seconds to ask new players about setting being the boss on or off.
+### Boss Selection | ff2_boss_select 1
+If anyone is allowed to use the boss menu. If this is turned off, players with or without permission can't access.
+
+### Boss Toogle | ff2_boss_toggle 1
+If anyone is allowed to toggle disabling or enabling being the boss. If this is turned off, players will be forced to play. (Except reseting queue points still accessible.)
+
+### Boss Companion | ff2_boss_companion 1
+If anyone is allowed to toggle disabling or enabling being a companion boss. If this is turned off, the next player will be forced to play as a companion if the person in front plays a Duo boss (exception is if boss toggle is off for the player).
+
+### Boss Toggle Message | ff2_boss_toggle_delay 45
+The time in seconds to ask new players about setting being the boss on or off from the start of the round.
+
+### Points Interval | ff2_points_interval 600
+Every this amount of damage dealt to the boss (or by other means effecting the damage counter) gives a point to the user at the end of the round.
+
+### Points Required Damage | ff2_points_damage 0
+Require this amount of damage to earn queue points at the end of the round.
+
+### Points Minimum Queue | ff2_points_min 10
+Gain this amount of queue points every round end.
+
+### Points Bonus Queue | ff2_points_bonus 0
+If on, Points Interval not only gives a point but bonus queue points as-well at the end of the round.
