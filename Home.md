@@ -60,3 +60,9 @@ There is a bug were players from spectator can join RED in setup and the boss's 
 
 ### Boss Preferences Menu
 This edit has a built-in boss selection and toggle menu, along with a companion toggle aswell. The GUI is similar to those of [Eggman's Boss Selector](https://forums.alliedmods.net/showthread.php?t=197273), [jasonfrog's Boss Toggler](https://forums.alliedmods.net/showthread.php?t=210797), and [SHADoW NiNE TR3S's Boss Preferences](https://forums.alliedmods.net/showthread.php?t=273191).
+
+### Reworked Music System
+This edit reworks the Music system allowing the song name and artist to be shown in chat or in the menu. The menu also includes options to skip, toggle, and view list of songs. This can be disabled by ff2_advanced_music cvar and/or ff2_song_name.
+
+### Improved Voice System
+This edit adds more voicelines to be disabled if ff2_voice is toggled off for the player. This also removes the menu and toggle on or off instead if ff2_advanced_music cvar is enabled.
