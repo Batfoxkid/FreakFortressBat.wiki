@@ -1,22 +1,24 @@
 This edit adjusted various commands for admins and players, self-explanatory.
 
-## Removed Commands:
-### Boss Voice Toggle | ff2_voice, ff2voice, hale_voice, halevoice | No Flags
-Due to the fact many sub-plugins don't have adjustments to playing sounds with these toggles. This renders useless and may be bad to have on for bosses with, for exmaple, a full rage sound, giving away key events.
-
 ## Adjusted Commands:
 ### Reload Subplugins | ff2_reload_subplugins | Rcon Flag
 Adds the option to only reload a certain subplugin. To do this, type the filename of the subplugin you want to reload (except the .ff2 part).
 
+### Boss Music Toggle | ff2_music, ff2music, hale_music, halemusic | No Flags
+Changes the menu to have toggle (instead of on and off), skip song, and track list. Classic menu is used if ff2_advanced_music is turned off.
+
+### Boss Voice Toggle | ff2_voice, ff2voice, hale_voice, halevoice | No Flags
+The menu only appears if ff2_advanced_music cvar is disabled, otherwise it will toggle on or off.
+
 ## Added Commands:
 ### Boss Menu | ff2_boss, ff2boss, hale_boss, haleboss, setboss | No Flags
-Opens up a menu with options to select a random boss, toggle being a boss, toggle being a companion, or selecting a specific boss (that their allowed to play). To set this command as a specific admin permission requirement, place ff2_boss in [admin_overrides.cfg](https://wiki.alliedmods.net/Overriding_Command_Access_(SourceMod)). Bosses marked as "donator", "admin", or "owner" need permissions of ff2_donator_boss, ff2_admin_boss, or ff2_owner_boss, also use admin_overrides.cfg for this. Can also select a boss through the command and typing out the boss's name.
+Opens up a menu with options to select a random boss, toggle being a boss, toggle being a companion, or selecting a specific boss (that their allowed to play). To set this command as a specific admin permission requirement, place ff2_boss in [admin_overrides.cfg](https://wiki.alliedmods.net/Overriding_Command_Access_(SourceMod)). Bosses marked as "donator", "admin", or "owner" need permissions of ff2_donator_boss, ff2_admin_boss, or ff2_owner_boss, also use admin_overrides.cfg for this. Can also select a boss through the command and typing out the boss's name. Only accessible if ff2_boss_select is enabled.
 
-### Toggle Menu | ff2toggle | No Flags
-Opens up a menu with options to turn on or off being in the boss queue.
+### Toggle Menu | ff2_toggle, ff2toggle, hale_toggle, haletoggle | No Flags
+Opens up a menu with options to turn on or off being in the boss queue. Only usable is ff2_boss_toggle is enabled.
 
-### Toggle Menu | ff2companion | No Flags
-Opens up a menu with options to turn on or off being in a companion.
+### Toggle Menu | ff2_companion, ff2companion, hale_companion, halecompanion | No Flags
+Opens up a menu with options to turn on or off being in a companion. Only usable if ff2_boss_companion is enabled.
 
 ### Reload Charset | ff2_reloadcharset | Rcon Flag
 Reloads the boss pack. Simple.
@@ -41,3 +43,9 @@ _Adds_ the rage of a boss player.
 
 ### Set Infinite Rage | ff2_setinfiniterage, hale_setinfiniterage | Cheats Flag
 Applies a boss player 100% rage always, even after a rage or any draining abilities.
+
+### Skip Song | ff2_shufflesong, ff2shufflesong, ff2_skipsong, ff2skipsong, hale_shufflesong, haleshufflesong, hale_skipsong, haleskipsong | No Flags
+Restart or play another boss theme. Only usable if ff2_advanced_music is enabled.
+
+### Track List | ff2_tracklist, ff2tracklist, hale_tracklist, haletracklist | No Flags
+Opens a menu listing boss songs. Only usable if ff2_advanced_music is enabled.
