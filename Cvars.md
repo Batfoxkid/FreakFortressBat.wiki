@@ -76,6 +76,6 @@ Max number of queue points players can earn at the end of the round.
 Enable or disable advanced music menu and commands.
 
 ### Song Info | ff2_song_info 0
--1 to never show current playing song, even if the boss has listed name and artist.
-0 to only show if the boss has listed name and artist.
-1 to always show, if the boss has missing name and artist, show `Unknown Song - Unknown Artist`
+-1 to never show current playing song, even if the boss has listed name and artist.                  
+0 to only show if the boss has listed name and artist.                                               
+1 to always show, if the boss has missing name and artist, show `Unknown Song - Unknown Artist`      
