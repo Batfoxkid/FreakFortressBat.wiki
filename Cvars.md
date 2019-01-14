@@ -61,13 +61,21 @@ If anyone is allowed to toggle disabling or enabling being a companion boss. If 
 The time in seconds to ask new players about setting being the boss on or off from the start of the round.
 
 ### Points Interval | ff2_points_interval 600
-Every this amount of damage dealt to the boss (or by other means effecting the damage counter) gives a point to the user at the end of the round.
+Every this amount of damage dealt to the boss (or by other means effecting the damage counter) gives a point (or queue point) to the player at the end of the round.
 
 ### Points Required Damage | ff2_points_damage 0
-Require this amount of damage to earn queue points at the end of the round.
+Require this amount of damage to earn any amount of queue points at the end of the round.
 
 ### Points Minimum Queue | ff2_points_min 10
-Gain this amount of queue points every round end.
+Minimum number of queue points players can earn at the end of the round.
 
-### Points Bonus Queue | ff2_points_bonus 0
-If on, Points Interval not only gives a point but bonus queue points as-well at the end of the round.
+### Points Bonus Queue | ff2_points_bonus 10
+Max number of queue points players can earn at the end of the round.
+
+### Advanced Music | ff2_advanced_music 1
+Enable or disable advanced music menu and commands.
+
+### Song Info | ff2_song_info 0
+-1 to never show current playing song, even if the boss has listed name and artist.
+0 to only show if the boss has listed name and artist.
+1 to always show, if the boss has missing name and artist, show `Unknown Song - Unknown Artist`
