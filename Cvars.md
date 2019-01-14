@@ -16,7 +16,7 @@ Updater being on or off won't affect anything due to not having webserver to hos
 
 ## Added Cvars:
 ### Triple Damage | ff2_triplewep 1
-**No this is not the +210% damage bonus,** this enables/disables extra damage dealt to players when initial damage is lower than 160. This is shown in Bats, Knifes, other ranged weapons, and setting a damage penalty too low. This is disabled by default so if you want these effects, enable it.
+**No this is not the +210% damage bonus,** this enables/disables extra damage dealt to players when initial damage is lower than 160. This is shown in Bats, Knifes, other ranged weapons, and setting a damage penalty too low. This is enabled by default due to many public bosses already adjusting to this, `"triple"` to set per-boss.
 
 ### Sniper Rifle Damage | ff2_sniper_dmg 2.5
 This shows how much damage is multiplied towards the Sniper Rifle while not being mini-crit or crit boosted.
