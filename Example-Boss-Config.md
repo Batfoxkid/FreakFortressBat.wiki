@@ -1,65 +1,66 @@
 ```
 "character"
 {
-	"name"			"Saxton Hale" // The Mann Himself
-	"class"			"3" // Soldier
-	"model"			"models/player/saxton_hale/saxton_hale.mdl" // Model Filepath
-	"ragedist"		"800" // Stun Range
-	"health_formula"	"(((760.8+n)*(n-1))^1.0341)+2046" // Default Formula
-	"lives"			"1" // One Life
-	"maxspeed"		"340" // Max Health at 340 HU, Low Heath at 410 HU (+70 of defined "maxspeed")
-	"sound_block_vo"	"1" // No standard Soldier lines
-	"companion"		"" // Solo Boss
-	"ragedamage"		"1900" // Needs to take 1900 damage for 100%
-	"blocked"		"0" // Playable/Not A Companion
-	"hidden"		"0" // Visable selection
-	"triple"		"1" // Triple damage if initial damage is below 160
-	"crits"			"1" // Can random crit
-	"donator"		"0" // No Donator permision needed
-	"admin"			"0" // No Admin permission needed
-	"owner"			"0" // No Owner permission needed
+	"name"			"Saxton Hale"	// The Mann Himself
+	"class"			"3"	// Soldier
+	"model"			"models/player/saxton_hale/saxton_hale.mdl"	// Model Filepath
+	"ragedist"		"800"	// "RAGE" Ability Range
+	"health_formula"	"(((760.8+n)*(n-1))^1.0341)+2046"	// Health based on players
+	"lives"			"1"	// One Life
+	"maxspeed"		"340"	// Max Health at 340 HU, Near-Death Heath at 410 HU (+70 of defined "maxspeed")
+	"sound_block_vo"	"1"	// No standard Soldier lines
+	"companion"		""	// Solo Boss
+	"ragedamage"		"1900"	// Needs to take 1900 damage for 100% "RAGE" ability
+	"blocked"		"0"	// Playable/Not A Companion
+	"hidden"		"0"	// Visible selection
+	"triple"		"2"	// Would not matter in this boss
+	"crits"			"1"	// Can random crit
+	"knockback"		"2"	// Would also not matter in this boss
+	"donator"		"0"	// No Donator permission needed
+	"admin"			"0"	// No Admin permission needed
+	"owner"			"0"	// No Owner permission needed
 
-	"description_en"	"Saxton Hale:\nThe Special Guest from VS Saxton Hale Mode!\nBrave Jump: alt-fire, look up and stand up.\nWeightdown: in midair, look down and crouch.\nRage (stun): call for medic when the Rage Meter is full." // English
-	"description_ru"	"Сакстон Хейл:\nОсобый Гость из VS Saxton Hale Mode!\nСупер Прыжок: альт.огонь, посмотри наверх и встань.\nСупер-падение: в воздухе смотри вниз и присядь.\nЯрость (оглушение): сделай насмешку, когда Счетчик Ярости полон." // Russian
+	"description_en"	"Saxton Hale:\nThe Special Guest from VS Saxton Hale Mode!\nBrave Jump: alt-fire, look up and stand up.\nWeightdown: in midair, look down and crouch.\nRage (stun): call for medic when the Rage Meter is full."	// English
+	"description_ru"	"Сакстон Хейл:\nОсобый Гость из VS Saxton Hale Mode!\nСупер Прыжок: альт.огонь, посмотри наверх и встань.\nСупер-падение: в воздухе смотри вниз и присядь.\nЯрость (оглушение): сделай насмешку, когда Счетчик Ярости полон."	// Russian
 
 	"weapon1"
 	{
-		"name"		"tf_weapon_shovel" // Weapon is a shovel
-		"index"		"5" // But looks like fists
-		"attributes"	"28 ; 0.2" // +210% damage bonus, +2 capture rate, No fall damage, -80% crit chance
-		"rank"		"20" // "Hale's Own" Strange Rank
-		"quality"	"5" // Unusual Quality Color
-		"level"		"101" // Level 101, but "rank" is defined, so it overrides this
+		"name"		"tf_weapon_shovel"	// Weapon is a shovel
+		"index"		"5"	// But looks like fists
+		"attributes"	"28 ; 0.2"	// Default attributes with -80% critical hit chance
+		"rank"		"20"	// "Hale's Own" Strange Rank
+		"quality"	"5"	// Unusual Quality Color
+		"level"		"101"	// Level 101, but "rank" is defined, so it overrides this
 	}
 
-	"ability1" // Ability Number: 1
+	"ability1"	// Ability Number: 1
 	{
-		"name"	"charge_weightdown" // Ability Name: Weightdown
-		"arg0"	"3" // Ability Slot: Weighdown
-		"plugin_name"	"default_abilities" // Ability Plugin: Defaults
+		"name"	"charge_weightdown"	// Ability Name: Weightdown
+		"arg0"	"3"	// Ability Slot: Weighdown
+		"plugin_name"	"default_abilities"	// Ability Plugin: Defaults
 	}
-	"ability2" // Ability Number: 2
+	"ability2"	// Ability Number: 2
 	{
-		"name"	"charge_bravejump" // Ability Name: Brave Jump
-		"arg0"	"1" // Ability Slot: Passive
-		"arg1"	"1.5" // Ability Argument 1: 1.5 seconds to charge to 100%
-		"arg2"	"5" // Ability Argument 2: 5 seconds cooldown
-		"plugin_name"	"default_abilities" // Ability Plugin: Defaults
+		"name"	"charge_bravejump"	// Ability Name: Brave Jump
+		"arg0"	"1"	// Ability Slot: Passive
+		"arg1"	"1.5"	// Ability Argument 1: 1.5 seconds to charge to 100%
+		"arg2"	"5"	// Ability Argument 2: 5 seconds cooldown
+		"plugin_name"	"default_abilities"	// Ability Plugin: Defaults
 	}
-	"ability3" // Ability Number: 3
+	"ability3"	// Ability Number: 3
 	{
-		"name"	"rage_stun" // Ability Name: Stun Players
-		"arg1"	"5.0" // Ability Argument 1: 5 seconds
-		"plugin_name"	"default_abilities" // Ability Plugin: Defaults
+		"name"	"rage_stun"	// Ability Name: Stun Players
+		"arg1"	"5.0"	// Ability Argument 1: 5 seconds
+		"plugin_name"	"default_abilities"	// Ability Plugin: Defaults
 	}
-	"ability4" // Ability Number: 4
+	"ability4"	// Ability Number: 4
 	{
-		"name"	"rage_stunsg" // Ability Name: Stun Sentries
-		"arg1"	"7.0" // Ability Argument 1: 7 seconds
-		"plugin_name"	"default_abilities" // Ability Plugin: Defaults
+		"name"	"rage_stunsg"	// Ability Name: Stun Sentries
+		"arg1"	"7.0"	// Ability Argument 1: 7 seconds
+		"plugin_name"	"default_abilities"	// Ability Plugin: Defaults
 	}
 
-	"sound_begin" // Introduction sound in setup time
+	"sound_begin"	// Introduction sound in setup time
 	{
 		"1"	"saxton_hale/saxton_hale_responce_start1.wav"
 		"2"	"saxton_hale/saxton_hale_responce_start2.wav"
@@ -72,7 +73,7 @@
 		"9"	"saxton_hale/saxton_hale_132_start_4.wav"
 		"10"	"saxton_hale/saxton_hale_132_start_5.wav"
 	}
-	"sound_kspree" // Getting 3 kills within a certain time
+	"sound_kspree"	// Getting 3 kills within a certain time
 	{
 		"1"	"saxton_hale/saxton_hale_responce_spree1.wav"
 		"2"	"saxton_hale/saxton_hale_responce_spree1.wav"
@@ -84,23 +85,23 @@
 		"8"	"saxton_hale/saxton_hale_132_kspree_1.wav"
 		"9"	"saxton_hale/saxton_hale_132_kspree_2.wav"
 	}
-	"sound_win" // Win by control point or killing everyone
+	"sound_win"	// Win by control point or killing everyone
 	{
 		"1"	"saxton_hale/saxton_hale_responce_win1.wav"
 		"2"	"saxton_hale/saxton_hale_responce_win2.wav"
 	}
-	"sound_fail" // Lose by control point or time up (if ff2_countdown_result is 1)
+	"sound_fail"	// Lose by control point or time up (if ff2_countdown_result is 1)
 	{
 		"1"	"saxton_hale/saxton_hale_responce_lose1.wav"
 		"2"	"saxton_hale/saxton_hale_responce_lose2.wav"
 	}
-	"sound_death" // Lose by death
+	"sound_death"	// Lose by death
 	{
 		"1"	"saxton_hale/saxton_hale_responce_fail1.wav"
 		"2"	"saxton_hale/saxton_hale_responce_fail2.wav"
 		"3"	"saxton_hale/saxton_hale_responce_fail3.wav"
 	}
-	"sound_ability" // Ability Sounds
+	"sound_ability"	// Ability Sounds
 	{
 		"1"	"saxton_hale/saxton_hale_responce_rage1.wav"
 		"2"	"saxton_hale/saxton_hale_responce_rage2.wav"
@@ -115,16 +116,16 @@
 		"8"	"saxton_hale/saxton_hale_responce_jump2.wav"
 		"slot8"	"1" // Ability Slot 1
 	}
-	"sound_full_rage" // When rage is 100%
+	"sound_full_rage"	// When rage is 100%
 	{
 	}
-	"sound_nextlife" // When losing a life
+	"sound_nextlife"	// When losing a life
 	{
 	}
-	"sound_last_life" // When on last life
+	"sound_last_life"	// When on last life
 	{
 	}
-	"sound_lastman" // One player remaining
+	"sound_lastman"	// One player remaining
 	{
 		"1"	"saxton_hale/saxton_hale_132_last.wav"
 		"2"	"saxton_hale/saxton_hale_responce_2.wav"
@@ -134,95 +135,88 @@
 		"6"	"saxton_hale/saxton_hale_responce_lastman4.wav"
 		"7"	"saxton_hale/saxton_hale_responce_lastman5.wav"
 	}
-	"sound_hit" // Killed a player
+	"sound_hit"	// Killed a player
 	{
 	}
-	"sound_kill_scout" // Kill a scout
+	"sound_kill_scout"	// Kill a scout
 	{
 		"1"	"saxton_hale/saxton_hale_132_kill_scout.wav"
 	}
-	"sound_kill_scout" // Kill a soldier
+	"sound_kill_soldier"	// Kill a soldier
 	{
 	}
-	"sound_kill_pyro" // Kill a pyro
+	"sound_kill_pyro"	// Kill a pyro
 	{
 		"1"	"saxton_hale/saxton_hale_132_kill_w_and_m1.wav"
 	}
-	"sound_kill_demoman" // Kill a demoman
+	"sound_kill_demoman"	// Kill a demoman
 	{
 		"1"	"saxton_hale/saxton_hale_132_kill_demo.wav"
 	}
-	"sound_kill_heavy" // Kill a heavy
+	"sound_kill_heavy"	// Kill a heavy
 	{
 		"1"	"saxton_hale/saxton_hale_132_kill_heavy.wav"
 	}
-	"sound_kill_engineer" // Kill a engineer
+	"sound_kill_engineer"	// Kill a engineer
 	{
 		"1"	"saxton_hale/saxton_hale_132_kill_engie_1.wav"
 		"2"	"saxton_hale/saxton_hale_132_kill_engie_2.wav"
 		"3"	"saxton_hale/saxton_hale_responce_kill_eggineer1.wav"
 		"4"	"saxton_hale/saxton_hale_responce_kill_eggineer2.wav"
 	}
-	"sound_kill_medic" // Kill a medic
+	"sound_kill_medic"	// Kill a medic
 	{
 		"1"	"saxton_hale/saxton_hale_responce_kill_medic.wav"
 	}
-	"sound_kill_sniper" // Kill a sniper
+	"sound_kill_sniper"	// Kill a sniper
 	{
 		"1"	"saxton_hale/saxton_hale_responce_kill_sniper1.wav"
 		"2"	"saxton_hale/saxton_hale_responce_kill_sniper2.wav"
 	}
-	"sound_kill_spy" // Kill a spy
+	"sound_kill_spy"	// Kill a spy
 	{
 		"1"	"saxton_hale/saxton_hale_132_kill_spie.wav"
 		"2"	"saxton_hale/saxton_hale_responce_kill_spy1.wav"
 		"3"	"saxton_hale/saxton_hale_responce_kill_spy2.wav"
 	}
-	"sound_kill_buildable" // Destory a building
+	"sound_kill_buildable"	// Destory a building
 	{
 		"1"	"saxton_hale/saxton_hale_132_kill_toy.wav"
 	}
-	"sound_stabbed" // When backstabbed
+	"sound_stabbed"	// When backstabbed
 	{
 		"1"	"saxton_hale/saxton_hale_132_stub_1.wav"
 		"2"	"saxton_hale/saxton_hale_132_stub_2.wav"
 		"3"	"saxton_hale/saxton_hale_132_stub_3.wav"
 		"4"	"saxton_hale/saxton_hale_132_stub_4.wav"
 	}
-	"sound_marketed" // When market gardened
+	"sound_marketed"	// When market gardened
 	{
 		"1"	"saxton_hale/saxton_hale_responce_market1.wav"
 		"2"	"saxton_hale/saxton_hale_responce_market2.wav"
 	}
-	"sound_cabered" // When hit by a caber explosion
+	"sound_cabered"	// When hit by a caber explosion
 	{
 		"1"	"saxton_hale/saxton_hale_responce_caber1.wav"
 		"2"	"saxton_hale/saxton_hale_responce_caber2.wav"
 		"3"	"saxton_hale/saxton_hale_responce_caber3.wav"
 	}
-	"sound_telefraged" // When someone teleports into the boss
+	"sound_telefraged"	// When someone teleports into the boss
 	{
 		"1"	"saxton_hale/saxton_hale_responce_telefrag.wav"
 	}
-	"sound_ignited" // When someone ignites the boss
-	{
-		"1"	"saxton_hale/saxton_hale_responce_ignite1.wav"
-		"2"	"saxton_hale/saxton_hale_responce_ignite2.wav"
-		"3"	"saxton_hale/saxton_hale_responce_ignite3.wav"
-		"4"	"saxton_hale/saxton_hale_responce_ignite4.wav"
-	}
 
-	"sound_precache" // Sound to prepare for use not done by a plugin
+	"sound_precache"	// Sound to prepare for use not done by a plugin
 	{
 	}
-	"mod_precache" // Model to prepare for use not done by a plugin
+	"mod_precache"	// Model to prepare for use not done by a plugin
 	{
 	}
-	"mod_download" // Files of .mdl, .dx80.vtx, .dx90.vtx, .sw.vtx, .vvd
+	"mod_download"	// .mdl, .dx80.vtx, .dx90.vtx, .sw.vtx, .vvd Files
 	{
 		"1"	"models/player/saxton_hale/saxton_hale"
 	}
-	"mat_download" // Files of .vtf, .vmt
+	"mat_download"	// .vtf and .vmt Files
 	{
 		"1"	"materials/models/player/saxton_hale/eye"
 		"2"	"materials/models/player/saxton_hale/hale_body"
@@ -230,7 +224,7 @@
 		"4"	"materials/models/player/saxton_hale/hale_head"
 		"5"	"materials/models/player/saxton_hale/hale_misc"
 	}
-	"download" // Other files to download
+	"download"	// Other files to download
 	{
 		"1"	"materials/models/player/saxton_hale/eyeball_l.vmt"
 		"2"	"materials/models/player/saxton_hale/eyeball_r.vmt"
@@ -301,10 +295,6 @@
 		"68"	"sound/saxton_hale/saxton_hale_responce_caber2.wav"
 		"69"	"sound/saxton_hale/saxton_hale_responce_caber3.wav"
 		"70"	"sound/saxton_hale/saxton_hale_responce_telefrag.wav"
-		"71"	"sound/saxton_hale/saxton_hale_responce_ignite1.wav"
-		"72"	"sound/saxton_hale/saxton_hale_responce_ignite2.wav"
-		"73"	"sound/saxton_hale/saxton_hale_responce_ignite3.wav"
-		"74"	"sound/saxton_hale/saxton_hale_responce_ignite4.wav"
 	}
 }
 ```
