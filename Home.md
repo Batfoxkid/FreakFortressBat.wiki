@@ -20,7 +20,7 @@ The edit allows being able to modify the boss's weapon quality and level, a very
 Official FF2 already blocks bosses with `"blocked"`. This edit also blocks bosses using `"donator"`, `"admin"`, and `"owner"`. This is for boss selector plugins to be able to allow choosing a boss but with the required admin flags/permissions.
 
 ### Increased Number of Abilities
-Max number of abilities is increased from 14 to 64. **The number are not accurate and I do not recommend going overboard or going half way near the limit.**
+Max number of abilities is increased from 14 to 64. **The numbers are not accurate and I do not recommend going even half way near the limit.**
 
 # Core Changes:
 ## Main code is also the same but a few edits and issues:
