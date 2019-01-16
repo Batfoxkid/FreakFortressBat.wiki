@@ -28,15 +28,3 @@ Played whenever the boss teleported into from someone using a Engineer's telepor
 		"1"	"saxton_hale/saxton_hale_responce_telefrag.wav"
 	}
 ```
-## Ignited | sound_ignited
-### However this may not work right now.
-Played whenever the boss gets ignited, plays to the boss and the attacker, example shown below:
-```
-	"sound_ignited" // When someone ignites the boss
-	{
-		"1"	"saxton_hale/saxton_hale_responce_ignite1.wav"
-		"2"	"saxton_hale/saxton_hale_responce_ignite2.wav"
-		"3"	"saxton_hale/saxton_hale_responce_ignite3.wav"
-		"4"	"saxton_hale/saxton_hale_responce_ignite4.wav"
-	}
-```
