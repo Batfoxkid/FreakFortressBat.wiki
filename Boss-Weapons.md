@@ -1,5 +1,5 @@
 The edit does apply new and different changes but mostly the same. A few edits for detail but nothing game breaking, but it is recommended that you do (advising you don't already have a cluster of different bosses).
-
+### _TODO: Outdated, rewrite everything_
 
 ## Triple Damage:
 ### You can ignore this if you have set ff2_triplewep to 1.
