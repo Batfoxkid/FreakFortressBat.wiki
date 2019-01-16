@@ -38,10 +38,10 @@ The lacks support for swapping in/out of Freak Fortress in the Game Title with [
 This edit adds admin commands for loading/reload charsets (boss packs), custom weapons, certain sub-plugins, and FF2 itself (not recommended), all without changing the map. Also includes rage testing commands such has infinite rage or setting a rage number.
 
 ### Custom Weapons
-Weapons are indeed still hard-coded but also done by config too, similar to [Shadow93's edit](https://github.com/shadow93/FreakFortressBBG) but the option to use hard-coded weapons along-side config weapons. A list of hard-coded custom weapons will soon be listed here, but on this [Steam group](https://steamcommunity.com/groups/GamersFreakFortress/discussions/0/1742220359692769421/) is where you can get them currently.
+Weapons are indeed still hard-coded but also done by config too, similar to [SHADoW's edit](https://github.com/shadow93/FreakFortressBBG) but the option to use hard-coded weapons along-side config weapons. A list of hard-coded custom weapons will soon be listed here, but on this [Steam group](https://steamcommunity.com/groups/GamersFreakFortress/discussions/0/1742220359692769421/) is where you can get them currently.
 
 ### Killstreak
-This edit gives players a killstreak based on damage done which is also a feature from Shadow93's edit and a superior to [this plugin](https://forums.alliedmods.net/showthread.php?t=263264).
+This edit gives players a killstreak based on damage done which is also a feature from SHADoW's edit and a superior to [this plugin](https://forums.alliedmods.net/showthread.php?t=263264).
 
 ### Updater
 This edit does not have support for automatic updating due to me not setting up a webserver.
