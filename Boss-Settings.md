@@ -19,3 +19,6 @@ Overrides
 	"ff2_owner_boss"	"z"	// Root flag allows selecting owner-ranked bosses
 }
 ```
+
+## No First Round:
+`"nofirst"` setting helps some bosses who may have problems or may not work as intended during the first round of FF2. This prevents the boss being selected or by random during arena rounds.
