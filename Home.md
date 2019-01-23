@@ -10,6 +10,9 @@ The edit includes a `"crit"` setting for bosses if they can random crit. This al
 ### Self-Knockback:
 The edit has the option to allow bosses to take knockback from their own weapons like the Rocket Launcher. To enable, set ff2_selfknockback to 1 or `"knockback" "1"` on a boss. This edit automatically applies `Wearer never takes falling damage` to boss weapons due to this feature allowing bosses to also take fall damage as well. However this is not an important feature you need to worry about if you choose not to use this feature. Just make sure the boss maintains at least one weapon that has `Wearer never takes falling damage` attribute. **Note: Bosses taking fall damage problem _might_ be solved, still recommend doing the above.**
 
+### No First Round:
+The edit includes a `"nofirst"` setting for bosses if they can be chosen while in arena rounds. This helps some bosses who may not work correctly during the first round of FF2.
+
 ### Strange Rank:
 The edit applies a random strange rank to the boss's weapon. This feature is in beta and may not work 100% right. You can set the strange rank by `"rank"` in the boss's weapon. The different rank names are shown [here](https://wiki.teamfortress.com/wiki/Strange#Ranks). However non-damaging weapons aren't supported yet.
 
