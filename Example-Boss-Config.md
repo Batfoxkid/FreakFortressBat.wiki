@@ -213,7 +213,7 @@
 	"mod_precache"	// Model to prepare for use not done by a plugin
 	{
 	}
-	"mod_download"	// .mdl, .dx80.vtx, .dx90.vtx, .sw.vtx, .vvd Files
+	"mod_download"	// .mdl, .dx80.vtx, .dx90.vtx, .sw.vtx, .vvd Files (.phy too if there's one)
 	{
 		"1"	"models/player/saxton_hale/saxton_hale"
 	}
