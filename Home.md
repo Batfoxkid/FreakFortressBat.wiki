@@ -1,5 +1,4 @@
 # Boss Changes:
-## Bosses are mostly the same just a few important and cosmetic notes about extra stuff:
 
 ### Triple Damage:
 The edit has the option to get rid of the extra damage dealt to players when the initial damage is below 160. This means weapons like the Bat or Knife is not tripled so damage may be a bit short. Public bosses probably already have settings to counter the triple damage, so you may to add `"triple" "1"` to their boss settings. However you can choose leave ff2_triplewep on if you want to keep it.
@@ -29,16 +28,12 @@ Max number of abilities is increased from 14 to 64. **The numbers are not accura
 This edit allows bosses when their `"version"` is set to 99. This is used for bosses who only operate correctly under this fork. Official FF2 versions will block bosses with this, so only use it for bosses who are dependent on what the fork has
 
 # Core Changes:
-## Main code is also the same but a few edits and issues:
 
 ### Data Filepath
 This edit moves files such as characters.cfg, doors.cfg, and maps.cfg from configs/freak_fortress_2/ to data/freak_fortress_2/. **This is required for the edit to work!**
 
 ### Sniper Damage
 Instead of hard-coding the Sniper Rifle damage, I let it be adjustable through cvars. Which means being able to customize how much damage you want and other plugins, [such as this](https://github.com/bcserv/mapconfigs). This also applies for Huntsman damage as-well but a serperate cvar.
-
-### Game Description
-The lacks support for swapping in/out of Freak Fortress in the Game Title with [SteamTools](https://builds.limetech.org/?p=steamtools) as it may always show "Freak Fortress..."
 
 ### Developer Commands
 This edit adds admin commands for loading/reload charsets (boss packs), custom weapons, certain sub-plugins, and FF2 itself (not recommended), all without changing the map. Also includes rage testing commands such has infinite rage or setting a rage number.
