@@ -14,6 +14,15 @@ The Eureka Effect cvar has been adjusted to when it's disabled, a Eureka Effect 
 ### Updater | ff2_updater 1
 Updater being on or off won't affect anything due to not having webserver to host the update.
 
+### Old Jump | ff2_oldjump 1
+Enabled by default due to how the popular [Dynamic Defaults](https://forums.alliedmods.net/showthread.php?t=258090) runs.
+
+### Last Player Glow | ff2_last_player_glow 1
+Allowed to select how many players left before outlining everyone rather then last player or not.
+
+### Control Point Unlock & Timer Players Start | ff2_point_alive 5 & ff2_countdown_players 1
+Maximum value allowed is 34 players. (32 being max players allowed in TF2 plus console/TVs)
+
 ## Added Cvars:
 ### Triple Damage | ff2_triplewep 1
 **No this is not the +210% damage bonus,** this enables/disables extra damage dealt to players when initial damage is lower than 160. This is shown in Bats, Knifes, other ranged weapons, and setting a damage penalty too low. This is enabled by default due to many public bosses already adjusting to this, `"triple"` to set per-boss.
@@ -78,4 +87,13 @@ Enable or disable advanced music menu and commands.
 ### Song Info | ff2_song_info 0
 -1 to never show current playing song, even if the boss has listed name and artist.                  
 0 to only show if the boss has listed name and artist.                                               
-1 to always show, if the boss has missing name and artist, show `Unknown Song - Unknown Artist`      
+1 to always show, if the boss has missing name and artist, show `Unknown Song - Unknown Artist`
+
+### Random Companion | ff2_companion_random 0
+Select a random player to be a companion instead the next person.
+
+### Minimum Companions | ff2_companion_min 4
+Minimum number of players on the server before allowing companions to be selected.
+
+### Restore Companion Points | ff2_companion_restore 0
+Enable or disable companions keeping their queue points, even after a round.
