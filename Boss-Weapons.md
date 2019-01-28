@@ -14,7 +14,6 @@ Setting the crit chance is by attribute "No random critical hits" or the hidden 
 This edit applies "Wearer never takes falling damage" to the boss's weapons, no matter if there is defined attributes already. This solves an issue with fall damage if ff2_selfknockback or `"knockback"` is on. However due to recent updates, this may be fixed but it's still recommend to maintain at-least one `"Wearer never takes falling damage"` attribute on a boss weapon.
 
 ## Strange Ranks, Qualities, and Levels:
-### This is a cosmetic feature
 You can apply a strange rank, a different weapon quality, and/or level. Strange rank is done by setting the strange kills on the weapon, leading to the weapon's name change.
 
 To set the rank have `"rank"` in the boss's weapon, similar to `"index"` and `"show"`, set the number in rank to a number 0 to 21 like the ranks [here](https://wiki.teamfortress.com/wiki/Strange#Ranks) with 21 being a random rank (which is default).
