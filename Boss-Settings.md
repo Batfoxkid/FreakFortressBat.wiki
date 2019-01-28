@@ -1,7 +1,7 @@
 The edit applies more settings to bosses like FF2's triple damage or hidden boss for certain players.
 
 ## Triple Damage:
-You can choose to enable or disable triple damage when initial damage is lower than 160, which was FF2's "Hidden" feature for Bats, Knifes, and other weapons. A simple `"triple" "#"` with # being 1 or 0 toggling on or off. However this is not needed all the time because default is whatever ff2_tripledmg is set to, but this is recommend when sharing a boss to another server as they may have their settings different (or just another fork/official FF2).
+You can choose to enable or disable triple damage when initial damage is lower than 160, which was FF2's "Hidden" feature for Bats, Knifes, and other weapons. A simple `"triple" "#"` with # being 1 or 0 toggling on or off. However this is not needed all the time because default is whatever ff2_tripledmg is set to, but this is recommend when making a public boss to set triple on due to official FF2 always having this on without an option to turn off.
 
 ## Random Crits:
 You can choose to enable or disable bosses being able to random crit. `"crits"` will define if this will happen, otherwise, it's whatever ff2_crits is. This is generally recommend for knifes has they can't random crit and if `"crits"` is disabled, backstabs aren't crit boosted making in some cases Dead Ringer spies, damage resisting weapons, or damage vs players attribute allowing to players survive a backstab.
@@ -22,3 +22,6 @@ Overrides
 
 ## No First Round:
 `"nofirst"` setting helps some bosses who may have problems or may not work as intended during the first round of FF2. This prevents the boss being selected or by random during arena rounds.
+
+## Fork-Only Boss:
+`"version"` setting allows `"99"` to be played. This is for bosses who only operate correctly under this fork and using `"version"` setting because official FF2 uses it already to defer between FF2 1.10.X and 2.0.
