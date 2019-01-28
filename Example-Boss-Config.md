@@ -102,6 +102,9 @@
 		"2"	"saxton_hale/saxton_hale_responce_fail2.wav"
 		"3"	"saxton_hale/saxton_hale_responce_fail3.wav"
 	}
+	"sound_ability_serverwide"	// Global ability sounds
+	{
+	}
 	"sound_ability"	// Ability Sounds
 	{
 		"1"	"saxton_hale/saxton_hale_responce_rage1.wav"
