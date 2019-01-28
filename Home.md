@@ -25,6 +25,9 @@ Official FF2 already blocks bosses with `"blocked"`. This edit also blocks bosse
 ### Increased Number of Abilities
 Max number of abilities is increased from 14 to 64. **The numbers are not accurate and I do not recommend going even half way near the limit.**
 
+### Fork-Only Bosses
+This edit allows bosses when their `"version"` is set to 99. This is used for bosses who only operate correctly under this fork. Official FF2 versions will block bosses with this, so only use it for bosses who are dependent on what the fork has
+
 # Core Changes:
 ## Main code is also the same but a few edits and issues:
 
