@@ -22,4 +22,6 @@ Level is self-explanatory and simple, have `"level"` between 0 and 101. If you k
 
 Quality mostly changes the color of the weapon name as shown in the picture below. Have `"quality"` in the weapon and set the number corresponding to the picture below. Unusual is default as the edit does not change the default like most other due to the nature of new weapon rages having unusual quality the only option.
 
-![](https://i.imgur.com/53erbdK.png)
+![](https://i.imgur.com/53erbdK.png "Team Fortress 2 Weapon Qualities")
+## Colors, Alpha, and Model:
+This edit allows weapons to be colored, have a transparency, and a world model for each world view. `"red"`, `"blue"`, `"green"`, `"alpha"` sets them on a 0-255 format. `"worldmodel"`, `"pyrovision"`, `"halloweenvision"`, and `"romevision"` sets the model (use models/... in the filepath). **Note that if one is missing, it won't default to** `"worldmodel"` **and it does not set to precache itself!**
