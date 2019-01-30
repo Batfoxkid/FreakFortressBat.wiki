@@ -10,7 +10,7 @@
 	"maxspeed"		"340"	// Max Health at 340 HU, Near-Death Heath at 410 HU (+70 of defined "maxspeed")
 	"sound_block_vo"	"1"	// No standard Soldier lines
 	"companion"		""	// Solo Boss
-	"ragedamage"		"1900"	// Needs to take 1900 damage for 100% "RAGE" ability
+	"ragedamage"		"(((253.6+n)*((n-1)^0.6127)+1444"	// Damage to full rage based on players
 	"blocked"		"0"	// Playable/Not A Companion
 	"hidden"		"0"	// Visible selection
 	"triple"		"2"	// Would not matter in this boss
