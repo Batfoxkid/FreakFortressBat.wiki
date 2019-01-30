@@ -15,55 +15,67 @@ The edit includes a `"nofirst"` setting for bosses if they can be chosen while i
 ### Strange Rank:
 The edit applies a random strange rank to the boss's weapon. This feature is in beta and may not work 100% right. You can set the strange rank by `"rank"` in the boss's weapon. The different rank names are shown [here](https://wiki.teamfortress.com/wiki/Strange#Ranks "Strange-Ranks"). However non-damaging weapons aren't supported yet.
 
-### Weapon Level/Quality
+### Weapon Level/Quality:
 The edit allows being able to modify the boss's weapon quality and level, a very minor feature. `"level"` overrides the boss's strange rank if `"rank"` is left undefined. `"quality"` is also simple, the qualities are shown in TF2's files.
 
-### Blocked Bosses
+### Blocked Bosses:
 Official FF2 already blocks bosses with `"blocked"`. This edit also blocks bosses using `"donator"`, `"admin"`, and `"owner"`. This is for boss selector plugins to be able to allow choosing a boss but with the required admin flags/permissions.
 
-### Increased Number of Abilities
+### Increased Number of Abilities:
 Max number of abilities is increased from 14 to 64. **The numbers are not accurate and I do not recommend going even half way near the limit.**
 
-### Fork-Only Bosses
-This edit allows bosses when their `"version"` is set to 99. This is used for bosses who only operate correctly under this fork. Official FF2 versions will block bosses with this, so only use it for bosses who are dependent on what the fork has
+### Fork-Only Bosses:
+This edit allows bosses when their `"version"` is set to 99. This is used for bosses who only operate correctly under this fork. Official FF2 versions will block bosses with this, so only use it for bosses who are dependent on what the fork has.
+
+### No First-Round Bosses:
+This edit allows bosses to not be played during the first round of FF2. This helps when some bosses may have bugs when their played in the first round. `"nofirst"` blocks bosses from being selected by random or the boss selection menu during arena rounds.
+
+### Ragedamage Options:
+This edit has two settings to `"ragedamage"`, infinite rage by having `"ragedamage "0"` and disabled rage and HUD by having `"ragedamage "-1"`
+
+### Max Health Speed Options:
+This edit has two more settings to `"maxspeed"`, frozen in place by having `"maxspeed "-1"` and not having FF2 manage the speed by `"maxspeed" "-1"`
+
+### Rage Minimum, Maximum, and Mode:
+This edit allows bosses to have a different way of using their rage by adjusting the minimum amount required to rage, maximum amount of rage to have, and how the rage is used.
+
+### Control Point and Countdown Timer Settings
+This edit allows bosses to adjust the control point and countdown timer settings, similar to cvars. (Of course this will not be companion compatible due to the nature of this.) `"pointtype"`, `"pointdelay"`, `"pointalive"`, `"pointtime"`, `"countdownhealth"`, `"countdownalive"`, and `"countdowntime"` respectively.
 
 # Core Changes:
 
-### Data Filepath
+### Data Filepath:
 This edit moves files such as characters.cfg, doors.cfg, and maps.cfg from configs/freak_fortress_2/ to data/freak_fortress_2/. **This is required for the edit to work!**
 
-### Sniper Damage
+### Sniper Damage:
 Instead of hard-coding the Sniper Rifle damage, I let it be adjustable through cvars. Which means being able to customize how much damage you want and other plugins, [such as this](https://github.com/bcserv/mapconfigs "Sourcemod plugin that allows you to have per map config files. Support for map prefix configs (example: dm_.cfg)"). This also applies for Huntsman damage as-well but a serperate cvar.
 
-### Developer Commands
+### Developer Commands:
 This edit adds admin commands for loading/reload charsets (boss packs), custom weapons, certain sub-plugins, and FF2 itself (not recommended), all without changing the map. Also includes rage testing commands such has infinite rage or setting a rage number.
 
-### Custom Weapons
+### Custom Weapons:
 Weapons are indeed still hard-coded but also done by config too, similar to [SHADoW's edit](https://github.com/shadow93/FreakFortressBBG "Fork formally used by Big Bang Gamers prior to its closing in November 2016.") but the option to use hard-coded weapons along-side config weapons. A list of hard-coded custom weapons will soon be listed here, but on this [Steam group](https://steamcommunity.com/groups/GamersFreakFortress/discussions/0/1742220359692769421/ "Gamers Freak Fortress-Weapon Stats") is where you can get them currently.
 
-### Killstreak
+### Killstreak:
 This edit gives players a killstreak based on damage done which is also a feature from SHADoW's edit and a superior to [this plugin](https://forums.alliedmods.net/showthread.php?t=263264 "[BOTH] Streaker (Increase killstreak count)").
 
-### Updater
+### Updater:
 This edit does not have support for automatic updating due to me not setting up a webserver.
 
-### Increased Number of Bosses
+### Increased Number of Bosses:
 This edit increases the limit of bosses in a pack from 64 to 150.
 
-### Ullapool Caber
+### Ullapool Caber:
 This edit changes how the Caber works, instead of multiable denotations, one single high-damage explosion is done (similar to Market Gardener or Backstab)
 
-### Wall Climb
+### Wall Climb:
 This edit does put the [wall climb plugin](https://forums.alliedmods.net/showthread.php?p=2281610 "[TF2] Player Climb (v1.5, 6-6-2015)") into it's code. However it can be adjusted, via cvars, or disabled entirely.
 
-### Accurate Health on Start
-There is a bug were players from spectator can join RED in setup and the boss's HP is not adjusted to there arrival. Same thing when a player disconnects. This edit recreates the boss right before the round start, nothing should be affected (eg. round start abilities) except the max health is readjusted.
+### Boss Preferences Menu:
+This edit has a built-in boss selection and toggle menu, along with a companion toggle aswell. The GUI is similar to those of [Eggman's Boss Selector](https://forums.alliedmods.net/showthread.php?t=197273 "[FF2] [Plugin] Boss Selection"), [jasonfrog's Boss Toggler](https://forums.alliedmods.net/showthread.php?t=210797 "[FF2] [Plugin] Boss Toggle v1.0.1 (2013/04/13)"), and [SHADoW NiNE TR3S's Boss Preferences](https://forums.alliedmods.net/showthread.php?t=273191 "[FF2] [Plugin] Boss Preferences"). There are many options and cvars designed for this menu, most will not work on outside plugins unless they are designed for it.
 
-### Boss Preferences Menu
-This edit has a built-in boss selection and toggle menu, along with a companion toggle aswell. The GUI is similar to those of [Eggman's Boss Selector](https://forums.alliedmods.net/showthread.php?t=197273 "[FF2] [Plugin] Boss Selection"), [jasonfrog's Boss Toggler](https://forums.alliedmods.net/showthread.php?t=210797 "[FF2] [Plugin] Boss Toggle v1.0.1 (2013/04/13)"), and [SHADoW NiNE TR3S's Boss Preferences](https://forums.alliedmods.net/showthread.php?t=273191 "[FF2] [Plugin] Boss Preferences").
-
-### Reworked Music System
+### Reworked Music System:
 This edit reworks the Music system allowing the song name and artist to be shown in chat or in the menu. The menu also includes options to skip, toggle, and view list of songs. This can be disabled by ff2_advanced_music cvar and/or ff2_song_name.
 
-### Improved Voice System
+### Improved Voice System:
 This edit adds more voicelines to be disabled if ff2_voice is toggled off for the player. This also removes the menu and toggle on or off instead if ff2_advanced_music cvar is enabled.
