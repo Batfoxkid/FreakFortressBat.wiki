@@ -10,7 +10,7 @@
 	"maxspeed"		"340"	// Max Health at 340 HU, Near-Death Heath at 410 HU (+70 of defined "maxspeed")
 	"sound_block_vo"	"1"	// No standard Soldier lines
 	"companion"		""	// Solo Boss
-	"ragedamage"		"(((253.6+n)*((n-1)^0.6127)+1444"	// Damage to full rage based on players
+	"ragedamage"		"(253.6+n)*((n-1)^0.6127)+1444"	// Damage taken for full rage based on players
 	"blocked"		"0"	// Playable/Not A Companion
 	"hidden"		"0"	// Visible selection
 	"triple"		"2"	// Would not matter in this boss
@@ -19,7 +19,18 @@
 	"donator"		"0"	// No Donator permission needed
 	"admin"			"0"	// No Admin permission needed
 	"owner"			"0"	// No Owner permission needed
-	"version"		"1"	// Operates under official FF2 too
+	"version"		"99"	// Only operates under the fork
+	"nofirst"		"0"	// Works on the first boss round
+	"ragemin"		"100"	// 100% rage to use
+	"ragemax"		"100"	// 100% rage is max amount
+	"ragemode"		"0"	// Reset to zero on rage
+	"pointtype"		"-1"	// Use server default
+	"pointdelay"		"-9999"	// Use server default
+	"pointalive"		"-1"	// Use server default
+	"pointtime"		"-9999"	// Use server default
+	"countdownhealth"	"-1"	// Use server default
+	"countdownalive"	"-1"	// Use server default
+	"countdowntime"		"-1"	// Use server default
 
 	"description_en"	"Saxton Hale:\nThe Special Guest from VS Saxton Hale Mode!\nBrave Jump: alt-fire, look up and stand up.\nWeightdown: in midair, look down and crouch.\nRage (stun): call for medic when the Rage Meter is full."	// English
 	"description_ru"	"Сакстон Хейл:\nОсобый Гость из VS Saxton Hale Mode!\nСупер Прыжок: альт.огонь, посмотри наверх и встань.\nСупер-падение: в воздухе смотри вниз и присядь.\nЯрость (оглушение): сделай насмешку, когда Счетчик Ярости полон."	// Russian
@@ -32,6 +43,10 @@
 		"rank"		"20"	// "Hale's Own" Strange Rank
 		"quality"	"5"	// Unusual Quality Color
 		"level"		"101"	// Level 101, but "rank" is defined, so it overrides this
+		"red"		"255"	// Full Red Color
+		"blue"		"255"	// Full Blue Color
+		"green"		"255"	// Full Green Color
+		"alpha"		"255"	// Full Visibility
 	}
 
 	"ability1"	// Ability Number: 1
