@@ -2,7 +2,10 @@ This edit adjusts cvars every now and then so updating might be a pain. [This](h
 
 ## Removed Cvars:
 ### Caber Detonations | ff2_caber_detonations 5
-This has been removed due to the change in how the Ullapool Caber works, a one-shot high-damage explosion.
+This has been removed due to the change in how the Ullapool Caber works, a one-shot high-damage explosion.]
+
+### First Round | ff2_first_round -1
+This also has been removed due to it being deprecated for quite some time now.
 
 ## Adjusted Cvars:
 ### Short Circuit Stun | ff2_circuit_stun 0
@@ -20,8 +23,11 @@ Enabled by default due to how the popular [Dynamic Defaults](https://forums.alli
 ### Last Player Glow | ff2_last_player_glow 1
 Allowed to select how many players left before outlining everyone rather then last player or not.
 
-### Control Point Unlock & Timer Players Start | ff2_point_alive 5 & ff2_countdown_players 1
+### Control Point Alive & Countdown Players | ff2_point_alive 5 & ff2_countdown_players 1
 Maximum value allowed is 34 players. (32 being max players allowed in TF2 plus console/TVs)
+
+### Control Point Type | ff2_point_type 0
+Allowed to select both ff2_point_time and ff2_point_alive.
 
 ## Added Cvars:
 ### Triple Damage | ff2_triplewep 1
@@ -97,3 +103,9 @@ Minimum number of players on the server before allowing companions to be selecte
 
 ### Restore Companion Points | ff2_companion_restore 0
 Enable or disable companions keeping their queue points, even after a round.
+
+### Control Point Time | ff2_point_time 45
+The initial time before the control point is unlocked.
+
+### Low Player Count Stabs | ff2_low_stab 0
+Increase the damage of backstabs, market gardens, and ullapool caber explosions when theirs low amount of players on the server.
