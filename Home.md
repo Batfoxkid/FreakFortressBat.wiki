@@ -13,7 +13,7 @@ The edit has the option to allow bosses to take knockback from their own weapons
 The edit includes a `"nofirst"` setting for bosses if they can be chosen while in arena rounds. This helps some bosses who may not work correctly during the first round of FF2.
 
 ### Strange Rank:
-The edit applies a random strange rank to the boss's weapon. This feature is in beta and may not work 100% right. You can set the strange rank by `"rank"` in the boss's weapon. The different rank names are shown [here](https://wiki.teamfortress.com/wiki/Strange#Ranks). However non-damaging weapons aren't supported yet.
+The edit applies a random strange rank to the boss's weapon. This feature is in beta and may not work 100% right. You can set the strange rank by `"rank"` in the boss's weapon. The different rank names are shown [here](https://wiki.teamfortress.com/wiki/Strange#Ranks "Strange-Ranks"). However non-damaging weapons aren't supported yet.
 
 ### Weapon Level/Quality
 The edit allows being able to modify the boss's weapon quality and level, a very minor feature. `"level"` overrides the boss's strange rank if `"rank"` is left undefined. `"quality"` is also simple, the qualities are shown in TF2's files.
@@ -33,16 +33,16 @@ This edit allows bosses when their `"version"` is set to 99. This is used for bo
 This edit moves files such as characters.cfg, doors.cfg, and maps.cfg from configs/freak_fortress_2/ to data/freak_fortress_2/. **This is required for the edit to work!**
 
 ### Sniper Damage
-Instead of hard-coding the Sniper Rifle damage, I let it be adjustable through cvars. Which means being able to customize how much damage you want and other plugins, [such as this](https://github.com/bcserv/mapconfigs). This also applies for Huntsman damage as-well but a serperate cvar.
+Instead of hard-coding the Sniper Rifle damage, I let it be adjustable through cvars. Which means being able to customize how much damage you want and other plugins, [such as this](https://github.com/bcserv/mapconfigs "Sourcemod plugin that allows you to have per map config files. Support for map prefix configs (example: dm_.cfg)"). This also applies for Huntsman damage as-well but a serperate cvar.
 
 ### Developer Commands
 This edit adds admin commands for loading/reload charsets (boss packs), custom weapons, certain sub-plugins, and FF2 itself (not recommended), all without changing the map. Also includes rage testing commands such has infinite rage or setting a rage number.
 
 ### Custom Weapons
-Weapons are indeed still hard-coded but also done by config too, similar to [SHADoW's edit](https://github.com/shadow93/FreakFortressBBG) but the option to use hard-coded weapons along-side config weapons. A list of hard-coded custom weapons will soon be listed here, but on this [Steam group](https://steamcommunity.com/groups/GamersFreakFortress/discussions/0/1742220359692769421/) is where you can get them currently.
+Weapons are indeed still hard-coded but also done by config too, similar to [SHADoW's edit](https://github.com/shadow93/FreakFortressBBG "Fork formally used by Big Bang Gamers prior to its closing in November 2016.") but the option to use hard-coded weapons along-side config weapons. A list of hard-coded custom weapons will soon be listed here, but on this [Steam group](https://steamcommunity.com/groups/GamersFreakFortress/discussions/0/1742220359692769421/ "Gamers Freak Fortress-Weapon Stats") is where you can get them currently.
 
 ### Killstreak
-This edit gives players a killstreak based on damage done which is also a feature from SHADoW's edit and a superior to [this plugin](https://forums.alliedmods.net/showthread.php?t=263264).
+This edit gives players a killstreak based on damage done which is also a feature from SHADoW's edit and a superior to [this plugin](https://forums.alliedmods.net/showthread.php?t=263264 "[BOTH] Streaker (Increase killstreak count)").
 
 ### Updater
 This edit does not have support for automatic updating due to me not setting up a webserver.
@@ -54,13 +54,13 @@ This edit increases the limit of bosses in a pack from 64 to 150.
 This edit changes how the Caber works, instead of multiable denotations, one single high-damage explosion is done (similar to Market Gardener or Backstab)
 
 ### Wall Climb
-This edit does put the [wall climb plugin](https://forums.alliedmods.net/showthread.php?t=267898) into it's code. However it can be adjusted, via cvars, or disabled entirely.
+This edit does put the [wall climb plugin](https://forums.alliedmods.net/showthread.php?p=2281610 "[TF2] Player Climb (v1.5, 6-6-2015)") into it's code. However it can be adjusted, via cvars, or disabled entirely.
 
 ### Accurate Health on Start
 There is a bug were players from spectator can join RED in setup and the boss's HP is not adjusted to there arrival. Same thing when a player disconnects. This edit recreates the boss right before the round start, nothing should be affected (eg. round start abilities) except the max health is readjusted.
 
 ### Boss Preferences Menu
-This edit has a built-in boss selection and toggle menu, along with a companion toggle aswell. The GUI is similar to those of [Eggman's Boss Selector](https://forums.alliedmods.net/showthread.php?t=197273), [jasonfrog's Boss Toggler](https://forums.alliedmods.net/showthread.php?t=210797), and [SHADoW NiNE TR3S's Boss Preferences](https://forums.alliedmods.net/showthread.php?t=273191).
+This edit has a built-in boss selection and toggle menu, along with a companion toggle aswell. The GUI is similar to those of [Eggman's Boss Selector](https://forums.alliedmods.net/showthread.php?t=197273 "[FF2] [Plugin] Boss Selection"), [jasonfrog's Boss Toggler](https://forums.alliedmods.net/showthread.php?t=210797 "FF2 [Plugin] Boss Toggle v1.0.1 (2013/04/13)"), and [SHADoW NiNE TR3S's Boss Preferences](https://forums.alliedmods.net/showthread.php?t=273191 "[FF2] [Plugin] Boss Preferences").
 
 ### Reworked Music System
 This edit reworks the Music system allowing the song name and artist to be shown in chat or in the menu. The menu also includes options to skip, toggle, and view list of songs. This can be disabled by ff2_advanced_music cvar and/or ff2_song_name.
