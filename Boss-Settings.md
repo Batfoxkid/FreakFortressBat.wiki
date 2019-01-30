@@ -8,13 +8,13 @@ Added an option to adjust `"ragedamage"` with a formula, similar to how `"health
 Added an option to freeze the boss in place by setting it to 0 or -1 to disable FF2's speed management entirely.
 
 ## Added Settings:
-### Triple Damage | "triple" "0"
+### Triple Damage | "triple"
 You can choose to enable or disable triple damage when initial damage is lower than 160, which was FF2's "Hidden" feature for Bats, Knifes, and other weapons. A simple `"triple" "#"` with # being 1 or 0 toggling on or off. However this is not needed all the time because default is whatever ff2_tripledmg is set to, but this is recommend when making a public boss to set triple on due to official FF2 always having this on without an option to turn off.
 
-### Random Crits | "crits" "0"
+### Random Crits | "crits"
 You can choose to enable or disable bosses being able to random crit. `"crits"` will define if this will happen, otherwise, it's whatever ff2_crits is. This is generally recommend for knifes has they can't random crit and if `"crits"` is disabled, backstabs aren't crit boosted making in some cases Dead Ringer spies, damage resisting weapons, or damage vs players attribute allowing to players survive a backstab.
 
-### Self-Knockback | "knockback" "0"
+### Self-Knockback | "knockback"
 You can choose to enable or disable bosses being able to rocket jump or take any form of knockback by their own weapons. `"knockback"` is the setting with ff2_selfknockback being default. It's recommended that you make sure that weapon replacing abilities maintain at-least one weapon with `Wearer never takes falling damage` attribute, otherwise the boss will take fall damage. If your not using this, then making sure the attribute is on is not a huge case.  **Note: Bosses taking fall damage problem _might_ be solved, still recommend doing the above.**
 
 ### Blocked Bosses | "donator" "0" "admin" "0" "owner" "0" "hidden" "0"
