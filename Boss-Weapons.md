@@ -24,7 +24,7 @@ Quality mostly changes the color of the weapon name as shown in the picture belo
 
 ![](https://i.imgur.com/53erbdK.png "Team Fortress 2 Weapon Qualities")
 ## Colors, Alpha, and Model:
-This edit allows weapons to be colored, have a transparency, and a world model for each world view. `"red"`, `"blue"`, `"green"`, `"alpha"` sets them on a 0-255 format. `"worldmodel"`, `"pyrovision"`, `"halloweenvision"`, and `"romevision"` sets the model (use models/... in the filepath). **Note that if one is missing, it won't default to** `"worldmodel"` **and it does not set to precache itself!**
+This edit allows weapons to be colored, have a transparency, and a world model for each world view. `"red"`, `"blue"`, `"green"`, `"alpha"` sets them on a 0-255 format. `"worldmodel"`, `"pyrovision"`, `"halloweenvision"`, and `"romevision"` sets the model (use models/... in the filepath). **Note that if one is missing, it won't default to** `"worldmodel"` **and it does not precache itself! Use** `"mod_precache"`
 
 ## Override:
 This edit allows weapons to not use the default attributes given, like the `+210% damage bonus` and such. `"override"` being on does remove the strange rank unless `"rank"` is defined. This is useful to make nicer looking attributes on weapons, rather than having the damage bonus and damage penalty at the same time.
