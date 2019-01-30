@@ -108,4 +108,4 @@ Enable or disable companions keeping their queue points, even after a round.
 The initial time before the control point is unlocked.
 
 ### Low Player Count Stabs | ff2_low_stab 0
-Increase the damage of backstabs, market gardens, and ullapool caber explosions when theirs low amount of players on the server.
+Increase the damage of backstabs, market gardens, and ullapool caber explosions when there's low amount of players on the server.
