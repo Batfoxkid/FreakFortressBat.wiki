@@ -39,8 +39,14 @@ This edit has two more settings to `"maxspeed"`, frozen in place by having `"max
 ### Rage Minimum, Maximum, and Mode:
 This edit allows bosses to have a different way of using their rage by adjusting the minimum amount required to rage, maximum amount of rage to have, and how the rage is used.
 
-### Control Point and Countdown Timer Settings
+### Control Point and Countdown Timer Settings:
 This edit allows bosses to adjust the control point and countdown timer settings, similar to cvars. (Of course this will not be companion compatible due to the nature of this.) `"pointtype"`, `"pointdelay"`, `"pointalive"`, `"pointtime"`, `"countdownhealth"`, `"countdownalive"`, and `"countdowntime"` respectively.
+
+### Cosmetic Boss Weapon Options:
+This edit adds many settings for boss weapons, including the color, alpha, and world models. `"red"`, `"blue"`, `"green"`, `"alpha"`, `"worldmodel"`, `"pyrovision"`, `"halloweenvision"`, and `"romevision"`.
+
+### Override Base Attributes:
+This edit includes an option to `"override"` the base attributes that FF2 gives, such as the damage bonus and capture rate. `"override"` will also remove the strange rank unless `"rank"` is defined. 
 
 # Core Changes:
 
