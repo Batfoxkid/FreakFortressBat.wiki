@@ -40,11 +40,12 @@ Note: Most boss settings are not required, they don't need to be in the config a
 	{
 		"name"			"tf_weapon_shovel"	// Weapon is a shovel
 		"index"			"5"	// But looks like fists
-		"show"			"0"	// World not matter here, fists don't have a model
-		"attributes"		"28 ; 0.2"	// Default attributes with -80% critical hit chance
+		"show"			"0"	// Would not matter here, fists don't have a model
+		"attributes"		"28 ; 0.2"	// -80% critical hit chance
 		"rank"			"20"	// "Hale's Own" Strange Rank
 		"quality"		"5"	// Unusual Quality Color
 		"level"			"101"	// Level 101, but "rank" is defined, so it overrides this
+		"override"		"0"	// Use default attributes
 		"red"			"255"	// Full Red Color
 		"blue"			"255"	// Full Blue Color
 		"green"			"255"	// Full Green Color
