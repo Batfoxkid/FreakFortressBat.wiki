@@ -1,3 +1,4 @@
+Note: Most boss settings are not required, they don't need to be in the config at all
 ```
 "character"
 {
