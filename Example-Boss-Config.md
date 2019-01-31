@@ -85,62 +85,62 @@ Note: Most boss settings are not required, they don't need to be in the config a
 
 	"sound_begin"	// Introduction sound in setup time
 	{
-		"1"	"saxton_hale/saxton_hale_responce_start1.wav"
-		"2"	"saxton_hale/saxton_hale_responce_start2.wav"
-		"3"	"saxton_hale/saxton_hale_responce_start3.wav"
-		"4"	"saxton_hale/saxton_hale_responce_start4.wav"
-		"5"	"saxton_hale/saxton_hale_responce_start5.wav"
-		"6"	"saxton_hale/saxton_hale_132_start_1.wav"
-		"7"	"saxton_hale/saxton_hale_132_start_2.wav"
-		"8"	"saxton_hale/saxton_hale_132_start_3.wav"
-		"9"	"saxton_hale/saxton_hale_132_start_4.wav"
-		"10"	"saxton_hale/saxton_hale_132_start_5.wav"
+		"1"		"saxton_hale/saxton_hale_responce_start1.wav"
+		"2"		"saxton_hale/saxton_hale_responce_start2.wav"
+		"3"		"saxton_hale/saxton_hale_responce_start3.wav"
+		"4"		"saxton_hale/saxton_hale_responce_start4.wav"
+		"5"		"saxton_hale/saxton_hale_responce_start5.wav"
+		"6"		"saxton_hale/saxton_hale_132_start_1.wav"
+		"7"		"saxton_hale/saxton_hale_132_start_2.wav"
+		"8"		"saxton_hale/saxton_hale_132_start_3.wav"
+		"9"		"saxton_hale/saxton_hale_132_start_4.wav"
+		"10"		"saxton_hale/saxton_hale_132_start_5.wav"
 	}
 	"sound_kspree"	// Getting 3 kills within a certain time
 	{
-		"1"	"saxton_hale/saxton_hale_responce_spree1.wav"
-		"2"	"saxton_hale/saxton_hale_responce_spree1.wav"
-		"3"	"saxton_hale/saxton_hale_responce_spree2.wav"
-		"4"	"saxton_hale/saxton_hale_responce_spree3.wav"
-		"5"	"saxton_hale/saxton_hale_responce_spree4.wav"
-		"6"	"saxton_hale/saxton_hale_responce_spree5.wav"
-		"7"	"saxton_hale/saxton_hale_responce_3.wav"
-		"8"	"saxton_hale/saxton_hale_132_kspree_1.wav"
-		"9"	"saxton_hale/saxton_hale_132_kspree_2.wav"
+		"1"		"saxton_hale/saxton_hale_responce_spree1.wav"
+		"2"		"saxton_hale/saxton_hale_responce_spree1.wav"
+		"3"		"saxton_hale/saxton_hale_responce_spree2.wav"
+		"4"		"saxton_hale/saxton_hale_responce_spree3.wav"
+		"5"		"saxton_hale/saxton_hale_responce_spree4.wav"
+		"6"		"saxton_hale/saxton_hale_responce_spree5.wav"
+		"7"		"saxton_hale/saxton_hale_responce_3.wav"
+		"8"		"saxton_hale/saxton_hale_132_kspree_1.wav"
+		"9"		"saxton_hale/saxton_hale_132_kspree_2.wav"
 	}
 	"sound_win"	// Win by control point or killing everyone
 	{
-		"1"	"saxton_hale/saxton_hale_responce_win1.wav"
-		"2"	"saxton_hale/saxton_hale_responce_win2.wav"
+		"1"		"saxton_hale/saxton_hale_responce_win1.wav"
+		"2"		"saxton_hale/saxton_hale_responce_win2.wav"
 	}
 	"sound_fail"	// Lose by control point or time up (if ff2_countdown_result is 1)
 	{
-		"1"	"saxton_hale/saxton_hale_responce_lose1.wav"
-		"2"	"saxton_hale/saxton_hale_responce_lose2.wav"
+		"1"		"saxton_hale/saxton_hale_responce_lose1.wav"
+		"2"		"saxton_hale/saxton_hale_responce_lose2.wav"
 	}
 	"sound_death"	// Lose by death
 	{
-		"1"	"saxton_hale/saxton_hale_responce_fail1.wav"
-		"2"	"saxton_hale/saxton_hale_responce_fail2.wav"
-		"3"	"saxton_hale/saxton_hale_responce_fail3.wav"
+		"1"		"saxton_hale/saxton_hale_responce_fail1.wav"
+		"2"		"saxton_hale/saxton_hale_responce_fail2.wav"
+		"3"		"saxton_hale/saxton_hale_responce_fail3.wav"
 	}
 	"sound_ability_serverwide"	// Global ability sounds
 	{
 	}
 	"sound_ability"	// Ability Sounds
 	{
-		"1"	"saxton_hale/saxton_hale_responce_rage1.wav"
-		"2"	"saxton_hale/saxton_hale_responce_rage2.wav"
-		"3"	"saxton_hale/saxton_hale_responce_rage3.wav"
-		"4"	"saxton_hale/saxton_hale_responce_rage4.wav"
-		"5"	"saxton_hale/saxton_hale_132_jump_1.wav"
-		"slot5"	"1" // Ability Slot 1
-		"6"	"saxton_hale/saxton_hale_132_jump_2.wav"
-		"slot6"	"1" // Ability Slot 1
-		"7"	"saxton_hale/saxton_hale_responce_jump1.wav"
-		"slot7"	"1" // Ability Slot 1
-		"8"	"saxton_hale/saxton_hale_responce_jump2.wav"
-		"slot8"	"1" // Ability Slot 1
+		"1"		"saxton_hale/saxton_hale_responce_rage1.wav"
+		"2"		"saxton_hale/saxton_hale_responce_rage2.wav"
+		"3"		"saxton_hale/saxton_hale_responce_rage3.wav"
+		"4"		"saxton_hale/saxton_hale_responce_rage4.wav"
+		"5"		"saxton_hale/saxton_hale_132_jump_1.wav"
+		"slot5"		"1" // Ability Slot 1
+		"6"		"saxton_hale/saxton_hale_132_jump_2.wav"
+		"slot6"		"1" // Ability Slot 1
+		"7"		"saxton_hale/saxton_hale_responce_jump1.wav"
+		"slot7"		"1" // Ability Slot 1
+		"8"		"saxton_hale/saxton_hale_responce_jump2.wav"
+		"slot8"		"1" // Ability Slot 1
 	}
 	"sound_full_rage"	// When rage is 100%
 	{
@@ -153,83 +153,90 @@ Note: Most boss settings are not required, they don't need to be in the config a
 	}
 	"sound_lastman"	// One player remaining
 	{
-		"1"	"saxton_hale/saxton_hale_132_last.wav"
-		"2"	"saxton_hale/saxton_hale_responce_2.wav"
-		"3"	"saxton_hale/saxton_hale_responce_lastman1.wav"
-		"4"	"saxton_hale/saxton_hale_responce_lastman2.wav"
-		"5"	"saxton_hale/saxton_hale_responce_lastman3.wav"
-		"6"	"saxton_hale/saxton_hale_responce_lastman4.wav"
-		"7"	"saxton_hale/saxton_hale_responce_lastman5.wav"
+		"1"		"saxton_hale/saxton_hale_132_last.wav"
+		"2"		"saxton_hale/saxton_hale_responce_2.wav"
+		"3"		"saxton_hale/saxton_hale_responce_lastman1.wav"
+		"4"		"saxton_hale/saxton_hale_responce_lastman2.wav"
+		"5"		"saxton_hale/saxton_hale_responce_lastman3.wav"
+		"6"		"saxton_hale/saxton_hale_responce_lastman4.wav"
+		"7"		"saxton_hale/saxton_hale_responce_lastman5.wav"
 	}
 	"sound_hit"	// Killed a player
 	{
 	}
 	"sound_kill_scout"	// Kill a scout
 	{
-		"1"	"saxton_hale/saxton_hale_132_kill_scout.wav"
+		"1"		"saxton_hale/saxton_hale_132_kill_scout.wav"
 	}
 	"sound_kill_soldier"	// Kill a soldier
 	{
 	}
 	"sound_kill_pyro"	// Kill a pyro
 	{
-		"1"	"saxton_hale/saxton_hale_132_kill_w_and_m1.wav"
+		"1"		"saxton_hale/saxton_hale_132_kill_w_and_m1.wav"
 	}
 	"sound_kill_demoman"	// Kill a demoman
 	{
-		"1"	"saxton_hale/saxton_hale_132_kill_demo.wav"
+		"1"		"saxton_hale/saxton_hale_132_kill_demo.wav"
 	}
 	"sound_kill_heavy"	// Kill a heavy
 	{
-		"1"	"saxton_hale/saxton_hale_132_kill_heavy.wav"
+		"1"		"saxton_hale/saxton_hale_132_kill_heavy.wav"
 	}
 	"sound_kill_engineer"	// Kill a engineer
 	{
-		"1"	"saxton_hale/saxton_hale_132_kill_engie_1.wav"
-		"2"	"saxton_hale/saxton_hale_132_kill_engie_2.wav"
-		"3"	"saxton_hale/saxton_hale_responce_kill_eggineer1.wav"
-		"4"	"saxton_hale/saxton_hale_responce_kill_eggineer2.wav"
+		"1"		"saxton_hale/saxton_hale_132_kill_engie_1.wav"
+		"2"		"saxton_hale/saxton_hale_132_kill_engie_2.wav"
+		"3"		"saxton_hale/saxton_hale_responce_kill_eggineer1.wav"
+		"4"		"saxton_hale/saxton_hale_responce_kill_eggineer2.wav"
 	}
 	"sound_kill_medic"	// Kill a medic
 	{
-		"1"	"saxton_hale/saxton_hale_responce_kill_medic.wav"
+		"1"		"saxton_hale/saxton_hale_responce_kill_medic.wav"
 	}
 	"sound_kill_sniper"	// Kill a sniper
 	{
-		"1"	"saxton_hale/saxton_hale_responce_kill_sniper1.wav"
-		"2"	"saxton_hale/saxton_hale_responce_kill_sniper2.wav"
+		"1"		"saxton_hale/saxton_hale_responce_kill_sniper1.wav"
+		"2"		"saxton_hale/saxton_hale_responce_kill_sniper2.wav"
 	}
 	"sound_kill_spy"	// Kill a spy
 	{
-		"1"	"saxton_hale/saxton_hale_132_kill_spie.wav"
-		"2"	"saxton_hale/saxton_hale_responce_kill_spy1.wav"
-		"3"	"saxton_hale/saxton_hale_responce_kill_spy2.wav"
+		"1"		"saxton_hale/saxton_hale_132_kill_spie.wav"
+		"2"		"saxton_hale/saxton_hale_responce_kill_spy1.wav"
+		"3"		"saxton_hale/saxton_hale_responce_kill_spy2.wav"
 	}
 	"sound_kill_buildable"	// Destory a building
 	{
-		"1"	"saxton_hale/saxton_hale_132_kill_toy.wav"
+		"1"		"saxton_hale/saxton_hale_132_kill_toy.wav"
 	}
 	"sound_stabbed"	// When backstabbed
 	{
-		"1"	"saxton_hale/saxton_hale_132_stub_1.wav"
-		"2"	"saxton_hale/saxton_hale_132_stub_2.wav"
-		"3"	"saxton_hale/saxton_hale_132_stub_3.wav"
-		"4"	"saxton_hale/saxton_hale_132_stub_4.wav"
+		"1"		"saxton_hale/saxton_hale_132_stub_1.wav"
+		"2"		"saxton_hale/saxton_hale_132_stub_2.wav"
+		"3"		"saxton_hale/saxton_hale_132_stub_3.wav"
+		"4"		"saxton_hale/saxton_hale_132_stub_4.wav"
 	}
 	"sound_marketed"	// When market gardened
 	{
-		"1"	"saxton_hale/saxton_hale_responce_market1.wav"
-		"2"	"saxton_hale/saxton_hale_responce_market2.wav"
+		"1"		"saxton_hale/saxton_hale_responce_market1.wav"
+		"2"		"saxton_hale/saxton_hale_responce_market2.wav"
 	}
 	"sound_cabered"	// When hit by a caber explosion
 	{
-		"1"	"saxton_hale/saxton_hale_responce_caber1.wav"
-		"2"	"saxton_hale/saxton_hale_responce_caber2.wav"
-		"3"	"saxton_hale/saxton_hale_responce_caber3.wav"
+		"1"		"saxton_hale/saxton_hale_responce_caber1.wav"
+		"2"		"saxton_hale/saxton_hale_responce_caber2.wav"
+		"3"		"saxton_hale/saxton_hale_responce_caber3.wav"
 	}
 	"sound_telefraged"	// When someone teleports into the boss
 	{
-		"1"	"saxton_hale/saxton_hale_responce_telefrag.wav"
+		"1"		"saxton_hale/saxton_hale_responce_telefrag.wav"
+	}
+	"sound_bgm"	// Background Music
+	{
+		"path1"		""
+		"time1"		""
+		"name1"		""
+		"artist1"	""
 	}
 
 	"sound_precache"	// Sound to prepare for use not done by a plugin
@@ -240,87 +247,87 @@ Note: Most boss settings are not required, they don't need to be in the config a
 	}
 	"mod_download"	// .mdl, .dx80.vtx, .dx90.vtx, .sw.vtx, .vvd Files (.phy too if there's one)
 	{
-		"1"	"models/player/saxton_hale/saxton_hale"
+		"1"		"models/player/saxton_hale/saxton_hale"
 	}
 	"mat_download"	// .vtf and .vmt Files
 	{
-		"1"	"materials/models/player/saxton_hale/eye"
-		"2"	"materials/models/player/saxton_hale/hale_body"
-		"3"	"materials/models/player/saxton_hale/hale_egg"
-		"4"	"materials/models/player/saxton_hale/hale_head"
-		"5"	"materials/models/player/saxton_hale/hale_misc"
+		"1"		"materials/models/player/saxton_hale/eye"
+		"2"		"materials/models/player/saxton_hale/hale_body"
+		"3"		"materials/models/player/saxton_hale/hale_egg"
+		"4"		"materials/models/player/saxton_hale/hale_head"
+		"5"		"materials/models/player/saxton_hale/hale_misc"
 	}
 	"download"	// Other files to download
 	{
-		"1"	"materials/models/player/saxton_hale/eyeball_l.vmt"
-		"2"	"materials/models/player/saxton_hale/eyeball_r.vmt"
-		"3"	"materials/models/player/saxton_hale/hale_body_normal.vtf"
-		"4"	"materials/models/player/saxton_hale/hale_misc_normal.vtf"
-		"5"	"sound/saxton_hale/saxton_hale_responce_start1.wav"
-		"6"	"sound/saxton_hale/saxton_hale_responce_start2.wav"
-		"7"	"sound/saxton_hale/saxton_hale_responce_start3.wav"
-		"8"	"sound/saxton_hale/saxton_hale_responce_start4.wav"
-		"9"	"sound/saxton_hale/saxton_hale_responce_start5.wav"
-		"10"	"sound/saxton_hale/saxton_hale_132_start_1.wav"
-		"11"	"sound/saxton_hale/saxton_hale_132_start_2.wav"
-		"12"	"sound/saxton_hale/saxton_hale_132_start_3.wav"
-		"13"	"sound/saxton_hale/saxton_hale_132_start_4.wav"
-		"14"	"sound/saxton_hale/saxton_hale_132_start_5.wav"
-		"15"	"sound/saxton_hale/saxton_hale_responce_spree1.wav"
-		"16"	"sound/saxton_hale/saxton_hale_responce_spree2.wav"
-		"17"	"sound/saxton_hale/saxton_hale_responce_spree3.wav"
-		"18"	"sound/saxton_hale/saxton_hale_responce_spree4.wav"
-		"19"	"sound/saxton_hale/saxton_hale_responce_spree5.wav"
-		"20"	"sound/saxton_hale/saxton_hale_responce_3.wav"
-		"21"	"sound/saxton_hale/saxton_hale_132_kspree_1.wav"
-		"22"	"sound/saxton_hale/saxton_hale_132_kspree_2.wav"
-		"23"	"sound/saxton_hale/saxton_hale_responce_win1.wav"
-		"24"	"sound/saxton_hale/saxton_hale_responce_win2.wav"
-		"25"	"sound/saxton_hale/saxton_hale_responce_lose1.wav"
-		"26"	"sound/saxton_hale/saxton_hale_responce_lose2.wav"
-		"27"	"sound/saxton_hale/saxton_hale_responce_fail1.wav"
-		"28"	"sound/saxton_hale/saxton_hale_responce_fail2.wav"
-		"29"	"sound/saxton_hale/saxton_hale_responce_fail3.wav"
-		"30"	"sound/saxton_hale/saxton_hale_responce_rage1.wav"
-		"31"	"sound/saxton_hale/saxton_hale_responce_rage2.wav"
-		"32"	"sound/saxton_hale/saxton_hale_responce_rage3.wav"
-		"33"	"sound/saxton_hale/saxton_hale_responce_rage4.wav"
-		"34"	"sound/saxton_hale/saxton_hale_132_jump_1.wav"
-		"35"	"sound/saxton_hale/saxton_hale_132_jump_2.wav"
-		"36"	"sound/saxton_hale/saxton_hale_responce_jump1.wav"
-		"37"	"sound/saxton_hale/saxton_hale_responce_jump2.wav"
-		"38"	"sound/saxton_hale/saxton_hale_132_last.wav"
-		"39"	"sound/saxton_hale/saxton_hale_responce_2.wav"
-		"40"	"sound/saxton_hale/saxton_hale_responce_lastman1.wav"
-		"41"	"sound/saxton_hale/saxton_hale_responce_lastman2.wav"
-		"42"	"sound/saxton_hale/saxton_hale_responce_lastman3.wav"
-		"43"	"sound/saxton_hale/saxton_hale_responce_lastman4.wav"
-		"44"	"sound/saxton_hale/saxton_hale_responce_lastman5.wav"
-		"45"	"sound/saxton_hale/saxton_hale_132_kill_scout.wav"
-		"46"	"sound/saxton_hale/saxton_hale_132_kill_w_and_m1.wav"
-		"47"	"sound/saxton_hale/saxton_hale_132_kill_demo.wav"
-		"48"	"sound/saxton_hale/saxton_hale_132_kill_heavy.wav"
-		"49"	"sound/saxton_hale/saxton_hale_132_kill_engie_1.wav"
-		"50"	"sound/saxton_hale/saxton_hale_132_kill_engie_2.wav"
-		"51"	"sound/saxton_hale/saxton_hale_responce_kill_eggineer1.wav"
-		"52"	"sound/saxton_hale/saxton_hale_responce_kill_eggineer2.wav"
-		"53"	"sound/saxton_hale/saxton_hale_responce_kill_medic.wav"
-		"54"	"sound/saxton_hale/saxton_hale_responce_kill_sniper1.wav"
-		"55"	"sound/saxton_hale/saxton_hale_responce_kill_sniper2.wav"
-		"56"	"sound/saxton_hale/saxton_hale_132_kill_spie.wav"
-		"57"	"sound/saxton_hale/saxton_hale_responce_kill_spy1.wav"
-		"58"	"sound/saxton_hale/saxton_hale_responce_kill_spy2.wav"
-		"59"	"sound/saxton_hale/saxton_hale_132_kill_toy.wav"
-		"60"	"sound/saxton_hale/saxton_hale_132_stub_1.wav"
-		"61"	"sound/saxton_hale/saxton_hale_132_stub_2.wav"
-		"62"	"sound/saxton_hale/saxton_hale_132_stub_3.wav"
-		"63"	"sound/saxton_hale/saxton_hale_132_stub_4.wav"
-		"65"	"sound/saxton_hale/saxton_hale_responce_market1.wav"
-		"66"	"sound/saxton_hale/saxton_hale_responce_market2.wav"
-		"67"	"sound/saxton_hale/saxton_hale_responce_caber1.wav"
-		"68"	"sound/saxton_hale/saxton_hale_responce_caber2.wav"
-		"69"	"sound/saxton_hale/saxton_hale_responce_caber3.wav"
-		"70"	"sound/saxton_hale/saxton_hale_responce_telefrag.wav"
+		"1"		"materials/models/player/saxton_hale/eyeball_l.vmt"
+		"2"		"materials/models/player/saxton_hale/eyeball_r.vmt"
+		"3"		"materials/models/player/saxton_hale/hale_body_normal.vtf"
+		"4"		"materials/models/player/saxton_hale/hale_misc_normal.vtf"
+		"5"		"sound/saxton_hale/saxton_hale_responce_start1.wav"
+		"6"		"sound/saxton_hale/saxton_hale_responce_start2.wav"
+		"7"		"sound/saxton_hale/saxton_hale_responce_start3.wav"
+		"8"		"sound/saxton_hale/saxton_hale_responce_start4.wav"
+		"9"		"sound/saxton_hale/saxton_hale_responce_start5.wav"
+		"10"		"sound/saxton_hale/saxton_hale_132_start_1.wav"
+		"11"		"sound/saxton_hale/saxton_hale_132_start_2.wav"
+		"12"		"sound/saxton_hale/saxton_hale_132_start_3.wav"
+		"13"		"sound/saxton_hale/saxton_hale_132_start_4.wav"
+		"14"		"sound/saxton_hale/saxton_hale_132_start_5.wav"
+		"15"		"sound/saxton_hale/saxton_hale_responce_spree1.wav"
+		"16"		"sound/saxton_hale/saxton_hale_responce_spree2.wav"
+		"17"		"sound/saxton_hale/saxton_hale_responce_spree3.wav"
+		"18"		"sound/saxton_hale/saxton_hale_responce_spree4.wav"
+		"19"		"sound/saxton_hale/saxton_hale_responce_spree5.wav"
+		"20"		"sound/saxton_hale/saxton_hale_responce_3.wav"
+		"21"		"sound/saxton_hale/saxton_hale_132_kspree_1.wav"
+		"22"		"sound/saxton_hale/saxton_hale_132_kspree_2.wav"
+		"23"		"sound/saxton_hale/saxton_hale_responce_win1.wav"
+		"24"		"sound/saxton_hale/saxton_hale_responce_win2.wav"
+		"25"		"sound/saxton_hale/saxton_hale_responce_lose1.wav"
+		"26"		"sound/saxton_hale/saxton_hale_responce_lose2.wav"
+		"27"		"sound/saxton_hale/saxton_hale_responce_fail1.wav"
+		"28"		"sound/saxton_hale/saxton_hale_responce_fail2.wav"
+		"29"		"sound/saxton_hale/saxton_hale_responce_fail3.wav"
+		"30"		"sound/saxton_hale/saxton_hale_responce_rage1.wav"
+		"31"		"sound/saxton_hale/saxton_hale_responce_rage2.wav"
+		"32"		"sound/saxton_hale/saxton_hale_responce_rage3.wav"
+		"33"		"sound/saxton_hale/saxton_hale_responce_rage4.wav"
+		"34"		"sound/saxton_hale/saxton_hale_132_jump_1.wav"
+		"35"		"sound/saxton_hale/saxton_hale_132_jump_2.wav"
+		"36"		"sound/saxton_hale/saxton_hale_responce_jump1.wav"
+		"37"		"sound/saxton_hale/saxton_hale_responce_jump2.wav"
+		"38"		"sound/saxton_hale/saxton_hale_132_last.wav"
+		"39"		"sound/saxton_hale/saxton_hale_responce_2.wav"
+		"40"		"sound/saxton_hale/saxton_hale_responce_lastman1.wav"
+		"41"		"sound/saxton_hale/saxton_hale_responce_lastman2.wav"
+		"42"		"sound/saxton_hale/saxton_hale_responce_lastman3.wav"
+		"43"		"sound/saxton_hale/saxton_hale_responce_lastman4.wav"
+		"44"		"sound/saxton_hale/saxton_hale_responce_lastman5.wav"
+		"45"		"sound/saxton_hale/saxton_hale_132_kill_scout.wav"
+		"46"		"sound/saxton_hale/saxton_hale_132_kill_w_and_m1.wav"
+		"47"		"sound/saxton_hale/saxton_hale_132_kill_demo.wav"
+		"48"		"sound/saxton_hale/saxton_hale_132_kill_heavy.wav"
+		"49"		"sound/saxton_hale/saxton_hale_132_kill_engie_1.wav"
+		"50"		"sound/saxton_hale/saxton_hale_132_kill_engie_2.wav"
+		"51"		"sound/saxton_hale/saxton_hale_responce_kill_eggineer1.wav"
+		"52"		"sound/saxton_hale/saxton_hale_responce_kill_eggineer2.wav"
+		"53"		"sound/saxton_hale/saxton_hale_responce_kill_medic.wav"
+		"54"		"sound/saxton_hale/saxton_hale_responce_kill_sniper1.wav"
+		"55"		"sound/saxton_hale/saxton_hale_responce_kill_sniper2.wav"
+		"56"		"sound/saxton_hale/saxton_hale_132_kill_spie.wav"
+		"57"		"sound/saxton_hale/saxton_hale_responce_kill_spy1.wav"
+		"58"		"sound/saxton_hale/saxton_hale_responce_kill_spy2.wav"
+		"59"		"sound/saxton_hale/saxton_hale_132_kill_toy.wav"
+		"60"		"sound/saxton_hale/saxton_hale_132_stub_1.wav"
+		"61"		"sound/saxton_hale/saxton_hale_132_stub_2.wav"
+		"62"		"sound/saxton_hale/saxton_hale_132_stub_3.wav"
+		"63"		"sound/saxton_hale/saxton_hale_132_stub_4.wav"
+		"65"		"sound/saxton_hale/saxton_hale_responce_market1.wav"
+		"66"		"sound/saxton_hale/saxton_hale_responce_market2.wav"
+		"67"		"sound/saxton_hale/saxton_hale_responce_caber1.wav"
+		"68"		"sound/saxton_hale/saxton_hale_responce_caber2.wav"
+		"69"		"sound/saxton_hale/saxton_hale_responce_caber3.wav"
+		"70"		"sound/saxton_hale/saxton_hale_responce_telefrag.wav"
 	}
 }
 ```
