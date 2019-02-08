@@ -88,3 +88,11 @@ This edit adds more voicelines to be disabled if ff2_voice is toggled off for th
 
 ### Custom HUD:
 This edit adds the ability to change center text HUDs into game_text_tf entities has HUD replacements, ff2_text_game cvar controls this. ff2_text_msg controls what's normally hint texts into annotations or game_text_tf entities as well. ff2_text_name determines to show the player's or boss's name in messages and ff2_text_ghost determines to show a ghost icon instead of default killstreak icon.
+
+### Shield Block Settings:
+This edit allows to choose the method of how Razorbacks and Demo-shields react when being hit. ff2_shield_type determines this.                                                               
+0 does nothing                                                              
+1 destroys the shield and take no damage from the boss                                                              
+2 destroys the shield and take no damage from the boss or minions if the player could not survive it normally.                                                              
+3 gives resistances on ranged attacks with a HP gauge before breaking (50% max resistance, 1000 HP), melee hits from the boss or minions destroys this outright, gives no damage, and one second speed boost.                                                              
+4 gives resistances on all attacks with a HP gauge before breaking (25% max resistance, 500 HP), will break outright if the player can't survive a hit normally, gives no damage on it breaking destroyed.     
