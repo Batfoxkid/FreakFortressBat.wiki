@@ -123,9 +123,9 @@ Sets to show the attacker's and victim's name in message texts. Will show player
 Sets to show the ghost icon instead of the killstreak icon instead. "ghost" setting on bosses will determine this too.
 
 ### Shield Type | ff2_shield_type 1
-Sets how the Razorback and Demo-shields will react upon being hit.
-0 does nothing
-1 destroys the shield and take no damage from the boss
-2 destroys the shield and take no damage from the boss or minions if the player could not survive it normally.
-3 gives resistances on ranged attacks with a HP gauge before breaking (50% max resistance, 1000 HP), melee hits from the boss or minions destroys this outright, gives no damage, and one second speed boost.
-4 gives resistances on all attacks with a HP gauge before breaking (25% max resistance, 500 HP), will break outright if the player can't survive a hit normally, gives no damage on it breaking destroyed.
+Sets how the Razorback and Demo-shields will react upon being hit.                                                              
+0 does nothing                                                              
+1 destroys the shield and take no damage from the boss                                                              
+2 destroys the shield and take no damage from the boss or minions if the player could not survive it normally.                                                              
+3 gives resistances on ranged attacks with a HP gauge before breaking (50% max resistance, 1000 HP), melee hits from the boss or minions destroys this outright, gives no damage, and one second speed boost.                                                              
+4 gives resistances on all attacks with a HP gauge before breaking (25% max resistance, 500 HP), will break outright if the player can't survive a hit normally, gives no damage on it breaking destroyed.                                                              
