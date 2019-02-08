@@ -109,3 +109,23 @@ The initial time before the control point is unlocked.
 
 ### Low Player Count Stabs | ff2_low_stab 0
 Increase the damage of backstabs, market gardens, and ullapool caber explosions when there's low amount of players on the server.
+
+### Game Texts | ff2_text_game 0
+Sets to use game_text_tf entities as a replacement to center text HUDs, setting to 2 will also include the timer and intro message.
+
+### Message Texts | ff2_text_msg 0
+Sets to use annotations or game_text_tf entities as a replacement to hint texts. 1 for annotations, 2 for game_text_tf entities.
+
+### Name Texts | ff2_text_names 0
+Sets to show the attacker's and victim's name in message texts. Will show player name if it is a player and the boss name if the player is the boss.
+
+### Ghost Texts | ff2_text_ghost 0
+Sets to show the ghost icon instead of the killstreak icon instead. "ghost" setting on bosses will determine this too.
+
+### Shield Type | ff2_shield_type 1
+Sets how the Razorback and Demo-shields will react upon being hit.
+0 does nothing
+1 destroys the shield and take no damage from the boss
+2 destroys the shield and take no damage from the boss or minions if the player could not survive it normally.
+3 gives resistances on ranged attacks with a HP gauge before breaking (50% max resistance, 1000 HP), melee hits from the boss or minions destroys this outright, gives no damage, and one second speed boost.
+4 gives resistances on all attacks with a HP gauge before breaking (25% max resistance, 500 HP), will break outright if the player can't survive a hit normally, gives no damage on it breaking destroyed.
