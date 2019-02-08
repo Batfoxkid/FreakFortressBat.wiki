@@ -48,3 +48,6 @@ Sets the control point settings similar to the cvars.
 
 ### Countdown Health, Alive, Time | "countdownhealth" "countdownalive" "countdowntime"
 Sets the countdown timer settings also similar to the cvars.
+
+### Ghost Icon | "ghost"
+`"ghost"` sets if the boss has a ghost icon if game_text_tf entities is being used and the boss HP or intro is shown.
