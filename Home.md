@@ -85,3 +85,6 @@ This edit reworks the Music system allowing the song name and artist to be shown
 
 ### Improved Voice System:
 This edit adds more voicelines to be disabled if ff2_voice is toggled off for the player. This also removes the menu and toggle on or off instead if ff2_advanced_music cvar is enabled.
+
+### Custom HUD:
+This edit adds the ability to change center text HUDs into game_text_tf entities has HUD replacements, ff2_text_game cvar controls this. ff2_text_msg controls what's normally hint texts into annotations or game_text_tf entities as well. ff2_text_name determines to show the player's or boss's name in messages and ff2_text_ghost determines to show a ghost icon instead of default killstreak icon.
