@@ -40,7 +40,13 @@ This shows how much damage is multiplied towards the Sniper Rifle while not bein
 Basically the same thing but when the Sniper Rifle is being mini-crit boosted.
 
 ### Huntsman Damage | ff2_bow_dmg 1.25
-Again, basically the same thing but with the Huntsman. And the Huntsman is always crit-boosted anyways.
+Again, basically the same thing but with the Huntsman. And the Huntsman is normally crit-boosted anyways.
+
+### Huntsman Damage | ff2_bow_dmg_non 0.0
+Sets the non-critical damage of the Huntsman. If this value is non-zero, it'll will strip the Huntsman of normally being crit-boosted.
+
+### Huntsman Damage | ff2_bow_dmg_mini 0.0
+Sets the mini-crit damage of the Huntsman. If this value is non-zero, the Huntsman will only be mini-crit boosted unless ff2_bow_dmg_non is also non-zero.
 
 ### Sniper Wall Climb Delay | ff2_sniper_climb_delay 1.56
 How much time before the Sniper can swing his melee again. Setting this to zero will disable wall climbing completely.
@@ -128,4 +134,15 @@ Sets how the Razorback and Demo-shields will react upon being hit.
 1 destroys the shield and take no damage from the boss                                                              
 2 destroys the shield and take no damage from the boss or minions if the player could not survive it normally.                                                              
 3 gives resistances on ranged attacks with a HP gauge before breaking (50% max resistance, 1000 HP), melee hits from the boss or minions destroys this outright, gives no damage, and one second speed boost.                                                              
-4 gives resistances on all attacks with a HP gauge before breaking (25% max resistance, 500 HP), will break outright if the player can't survive a hit normally, gives no damage on it breaking destroyed.                                                              
+4 gives resistances on all attacks with a HP gauge before breaking (25% max resistance, 500 HP), will break outright if the player can't survive a hit normally, gives no damage on it breaking destroyed.
+
+### Countdown OVERTIME! | ff2_countdown_overtime 0
+Sets if the round will go to OVERTIME! if a player is currently capturing the control point. This is also affected by the cvar tf_overtime_nag for repeating OVERTIME! announcements.
+
+### Debug Messages | ff2_debug_msg 0
+Flags for sending messages to players, specific role, server, and/or a log when ff2_debug is enabled. Messages are limited to 8 lines every 100ms, any more lines aren't played until the 100ms is over, helps is some cases like start music making an announcement to every player that has music playing. Available targets to be sent include:
+1 sent to non-admin players
+2 sent to admin players (eg. ff2_debuger override)
+4 sent to the server
+8 sent to logs/freak_fortress_2/ff2_debug.log
+You can customize flags, for example having ff2_debug_msg set to 11 means it'll send to all players and to the log file.
