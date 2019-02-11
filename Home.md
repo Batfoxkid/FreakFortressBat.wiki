@@ -40,7 +40,7 @@ This edit has two more settings to `"maxspeed"`, frozen in place by having `"max
 This edit allows bosses to have a different way of using their rage by adjusting the minimum amount required to rage, maximum amount of rage to have, and how the rage is used.
 
 ### Control Point and Countdown Timer Settings:
-This edit allows bosses to adjust the control point and countdown timer settings, similar to cvars. (Of course this will not be companion compatible due to the nature of this.) `"pointtype"`, `"pointdelay"`, `"pointalive"`, `"pointtime"`, `"countdownhealth"`, `"countdownalive"`, and `"countdowntime"` respectively.
+This edit allows bosses to adjust the control point and countdown timer settings, similar to cvars. (Of course this will not be companion compatible due to the nature of this.) `"pointtype"`, `"pointdelay"`, `"pointalive"`, `"pointtime"`, `"countdownhealth"`, `"countdownalive"`, `"countdowntime"`, `"countdownovertime"` respectively.
 
 ### Cosmetic Boss Weapon Options:
 This edit adds many settings for boss weapons, including the color, alpha, and world models. `"red"`, `"blue"`, `"green"`, `"alpha"`, `"worldmodel"`, `"pyrovision"`, `"halloweenvision"`, and `"romevision"`.
@@ -56,8 +56,8 @@ This edit moves files such as characters.cfg, doors.cfg, and maps.cfg from confi
 ### Sniper Damage:
 Instead of hard-coding the Sniper Rifle damage, I let it be adjustable through cvars. Which means being able to customize how much damage you want and other plugins, [such as this](https://github.com/bcserv/mapconfigs "Sourcemod plugin that allows you to have per map config files. Support for map prefix configs (example: dm_.cfg)"). This also applies for Huntsman damage as-well but a serperate cvar.
 
-### Developer Commands:
-This edit adds admin commands for loading/reload charsets (boss packs), custom weapons, certain sub-plugins, and FF2 itself (not recommended), all without changing the map. Also includes rage testing commands such has infinite rage or setting a rage number.
+### Developer and Debug, Commands and Outputs:
+This edit adds admin commands for loading/reload charsets (boss packs), custom weapons, certain sub-plugins, and FF2 itself (not recommended), all without changing the map. Also includes rage testing commands such has infinite rage or setting a rage number. This edit also adds debug cvars for checking specific events that FF2 does.
 
 ### Custom Weapons:
 Weapons are indeed still hard-coded but also done by config too, similar to [SHADoW's edit](https://github.com/shadow93/FreakFortressBBG "Fork formally used by Big Bang Gamers prior to its closing in November 2016.") but the option to use hard-coded weapons along-side config weapons. A list of hard-coded custom weapons will soon be listed here, but on this [Steam group](https://steamcommunity.com/groups/GamersFreakFortress/discussions/0/1742220359692769421/ "Gamers Freak Fortress-Weapon Stats") is where you can get them currently.
@@ -95,4 +95,7 @@ This edit allows to choose the method of how Razorbacks and Demo-shields react w
 1 destroys the shield and take no damage from the boss                                                              
 2 destroys the shield and take no damage from the boss or minions if the player could not survive it normally.                                                              
 3 gives resistances on ranged attacks with a HP gauge before breaking (50% max resistance, 1000 HP), melee hits from the boss or minions destroys this outright, gives no damage, and one second speed boost.                                                              
-4 gives resistances on all attacks with a HP gauge before breaking (25% max resistance, 500 HP), will break outright if the player can't survive a hit normally, gives no damage on it breaking destroyed.     
+4 gives resistances on all attacks with a HP gauge before breaking (25% max resistance, 500 HP), will break outright if the player can't survive a hit normally, gives no damage on it breaking destroyed.
+
+### OVERTIME!:
+This edit adds the option to extend the round into OVERTIME! when the countdown timer ends and a player or the boss is currently capturing the control point.
