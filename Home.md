@@ -34,7 +34,7 @@ This edit allows bosses to not be played during the first round of FF2. This hel
 This edit has two settings to `"ragedamage"`, infinite rage by having `"ragedamage "0"` and disabled rage and HUD by having `"ragedamage "-1"`
 
 ### Max Health Speed Options:
-This edit has two more settings to `"maxspeed"`, frozen in place by having `"maxspeed "-1"` and not having FF2 manage the speed by `"maxspeed" "-1"`
+This edit has two more settings to `"maxspeed"`, frozen in place by having `"maxspeed "0"` and not having FF2 manage the speed by `"maxspeed" "-1"`
 
 ### Rage Minimum, Maximum, and Mode:
 This edit allows bosses to have a different way of using their rage by adjusting the minimum amount required to rage, maximum amount of rage to have, and how the rage is used.
