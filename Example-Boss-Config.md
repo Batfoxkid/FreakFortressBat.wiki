@@ -32,6 +32,8 @@ Note: Most boss settings are not required, they don't need to be in the config a
 	"countdownhealth"	"2000"	// Below 2000 HP cancels the timer
 	"countdownalive"	"1"	// 1 player alive before starting the timer
 	"countdowntime"		"120"	// 2 minute-timer
+	"countdownovertime"	"0"	// Doesn't go into OVERTIME!
+	"ghost"			"0"	// Doesn't use a ghost icon
 
 	"description_en"	"Saxton Hale:\nThe Special Guest from VS Saxton Hale Mode!\nBrave Jump: alt-fire, look up and stand up.\nWeightdown: in midair, look down and crouch.\nRage (stun): call for medic when the Rage Meter is full."	// English
 	"description_ru"	"Сакстон Хейл:\nОсобый Гость из VS Saxton Hale Mode!\nСупер Прыжок: альт.огонь, посмотри наверх и встань.\nСупер-падение: в воздухе смотри вниз и присядь.\nЯрость (оглушение): сделай насмешку, когда Счетчик Ярости полон."	// Russian
