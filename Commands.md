@@ -42,7 +42,7 @@ _Sets_ the rage of a boss player.
 _Adds_ the rage of a boss player.
 
 ### Set Infinite Rage | ff2_setinfiniterage, hale_setinfiniterage | Cheats Flag
-Applies a boss player 100% rage always, even after a rage or any draining abilities.
+Sets the rage of a boss player to 100% every 100 ms.
 
 ### Skip Song | ff2_skipsong, ff2skipsong, hale_skipsong, haleskipsong | No Flags
 Plays a different boss theme. Only usable if ff2_advanced_music is enabled. Works the same as Shuffle Song if the boss only has one theme.
