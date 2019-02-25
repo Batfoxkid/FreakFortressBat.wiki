@@ -2,7 +2,7 @@ The edit applies more settings to bosses like FF2's triple damage or hidden boss
 
 ## Adjusted Settings:
 ### Ragedamage | "ragedamage" "1900"
-Added an option to adjust `"ragedamage"` with a formula, similar to how `"health_formula"` works, or the option to apply infinite rage by setting it to 0 or disable the HUD and raging complete by setting it to -1.
+Added an option to adjust `"ragedamage"` with a formula, similar to how `"health_formula"` works, or the option to apply infinite rage by setting it to 1 or disable the HUD and raging completely by setting it to -1.
 
 ### Max Health Speed | "maxspeed" "340"
 Added an option to freeze the boss in place by setting it to 0 or -1 to disable FF2's speed management entirely.
