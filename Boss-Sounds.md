@@ -45,7 +45,7 @@ Played when the round ends, no matter the outcome of the round:
 	}
 ```
 ## Specific Outtro Music | sound_outtromusic_win, sound_outtromusic_lose, sound_outtromusic_stalemate, 
-Played when the round ends, has a specific outcome, If sound_outtromusic_stalemate is missing in a case of a stalemate, sound_outtromusic_lose is played. If sound_outtromusic_win or sound_outtromusic_lose is missing, sound_outtromusic will play.
+Played when the round ends, has a specific outcome, If sound_outtromusic_stalemate is missing in a case of a stalemate, sound_outtromusic_lose is played. If sound_outtromusic_win or sound_outtromusic_lose is missing, sound_outtromusic will play:
 ```
 	"sound_outtromusic_win" // Played when the boss wins
 	{
