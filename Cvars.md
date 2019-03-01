@@ -1,4 +1,4 @@
-This edit adjusts cvars every now and then so updating might be a pain. [This](https://forums.alliedmods.net/showthread.php?t=188756) plugin may help. But I'll make sure to note a cvar addition or change in releases. Note that everything will be in cfg/sourcemod/FreakFortress2.cfg so make sure you save a backup when you update the plugin so the new version can generate any new cvars.
+This edit adjusts cvars every now and then so updating might be a pain. [This](https://forums.alliedmods.net/showthread.php?t=188756 "[ANY] Cvar Configs Updater (1.4) [05-May-2018]") plugin may help. But I'll make sure to note a cvar addition or change in releases. Note that everything will be in cfg/sourcemod/FreakFortress2.cfg so make sure you save a backup when you update the plugin so the new version can generate any new cvars.
 
 ## Removed Cvars:
 ### Caber Detonations | ff2_caber_detonations 5
@@ -18,7 +18,7 @@ The Eureka Effect cvar has been adjusted to when it's disabled, a Eureka Effect 
 Updater being on or off won't affect anything due to not having webserver to host the update.
 
 ### Old Jump | ff2_oldjump 1
-Enabled by default due to how the popular [Dynamic Defaults](https://forums.alliedmods.net/showthread.php?t=258090) runs.
+Enabled by default due to how the popular [Dynamic Defaults]([FF2] [Abilities] Dynamic Defaults v1.3.2 (many new adds!)) runs.
 
 ### Last Player Glow | ff2_last_player_glow 1
 Allowed to select how many players left before outlining everyone rather then last player or not.
@@ -55,7 +55,7 @@ How much time before the Sniper can swing his melee again. Setting this to zero 
 How much damage is taken/required to wall climb. This is affected by Bushwaka and _probably_ the Tribalman's Shiv bleed.
 
 ### Hard-code Custom Weapons | ff2_hardcodewep 0
-By default hard-coded weapons will be applied first, followed by everything in [weapons.cfg](https://github.com/Batfoxkid/FreakFortressBat/blob/master/addons/sourcemod/data/freak_fortress_2/weapons.cfg). Disable this if you only want whats defined in weapons.cfg
+By default hard-coded weapons will be applied first, followed by everything in [weapons.cfg](https://github.com/Batfoxkid/FreakFortressBat/blob/master/addons/sourcemod/data/freak_fortress_2/weapons.cfg "FreakFortressBat/weapons.cfg at master"). Disable this if you only want whats defined in weapons.cfg
 
 ### Boss Self-Knockback | ff2_selfknockback 0
 This allows bosses to be able to rocket jump, grenade jump, or receive any kind of knockback done by their own weapons. However if this is enabled, the bosses can take falling damage. This edit automatically applies "Wearer never takes falling damage" to boss weapons. So make sure your bosses have at least one weapon with the attribute if you have a weapon replacing ability. **Note: Bosses taking fall damage problem _might_ be solved, still recommend doing the above.**
