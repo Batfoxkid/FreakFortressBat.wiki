@@ -16,7 +16,7 @@ This edit applies "Wearer never takes falling damage" to the boss's weapons, no 
 ## Strange Ranks, Qualities, and Levels:
 You can apply a strange rank, a different weapon quality, and/or level. Strange rank is done by setting the strange kills on the weapon, leading to the weapon's name change.
 
-To set the rank have `"rank"` in the boss's weapon, similar to `"index"` and `"show"`, set the number in rank to a number 0 to 21 like the ranks [here](https://wiki.teamfortress.com/wiki/Strange#Ranks) with 21 being a random rank (which is default).
+To set the rank have `"rank"` in the boss's weapon, similar to `"index"` and `"show"`, set the number in rank to a number 0 to 21 like the ranks [here](https://wiki.teamfortress.com/wiki/Strange#Ranks "Strange-Ranks") with 21 being a random rank (which is default).
 
 Level is self-explanatory and simple, have `"level"` between 0 and 101. If you know that Strange rank with override the level, your right, but if `"rank"` is left undefined and `"level"` is defined, strange rank will not occur leaving to whatever level you set it to.
 
