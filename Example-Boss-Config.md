@@ -324,12 +324,12 @@ Note: Most boss settings are not required, they don't need to be in the config a
 		"61"		"sound/saxton_hale/saxton_hale_132_stub_2.wav"
 		"62"		"sound/saxton_hale/saxton_hale_132_stub_3.wav"
 		"63"		"sound/saxton_hale/saxton_hale_132_stub_4.wav"
-		"65"		"sound/saxton_hale/saxton_hale_responce_market1.wav"
-		"66"		"sound/saxton_hale/saxton_hale_responce_market2.wav"
-		"67"		"sound/saxton_hale/saxton_hale_responce_caber1.wav"
-		"68"		"sound/saxton_hale/saxton_hale_responce_caber2.wav"
-		"69"		"sound/saxton_hale/saxton_hale_responce_caber3.wav"
-		"70"		"sound/saxton_hale/saxton_hale_responce_telefrag.wav"
+		"64"		"sound/saxton_hale/saxton_hale_responce_market1.wav"
+		"65"		"sound/saxton_hale/saxton_hale_responce_market2.wav"
+		"66"		"sound/saxton_hale/saxton_hale_responce_caber1.wav"
+		"67"		"sound/saxton_hale/saxton_hale_responce_caber2.wav"
+		"68"		"sound/saxton_hale/saxton_hale_responce_caber3.wav"
+		"69"		"sound/saxton_hale/saxton_hale_responce_telefrag.wav"
 	}
 }
 ```
