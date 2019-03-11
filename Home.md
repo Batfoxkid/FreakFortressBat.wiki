@@ -78,7 +78,7 @@ This edit changes how the Caber works, instead of multiable denotations, one sin
 This edit does put the [wall climb plugin](https://forums.alliedmods.net/showthread.php?p=2281610 "[TF2] Player Climb (v1.5, 6-6-2015)") into it's code. However it can be adjusted, via cvars, or disabled entirely.
 
 ### Boss Preferences Menu:
-This edit has a built-in boss selection and toggle menu, along with a companion toggle aswell. The GUI is similar to those of [Eggman's Boss Selector](https://forums.alliedmods.net/showthread.php?t=197273 "[FF2] [Plugin] Boss Selection"), [jasonfrog's Boss Toggler](https://forums.alliedmods.net/showthread.php?t=210797 "[FF2] [Plugin] Boss Toggle v1.0.1 (2013/04/13)"), and [SHADoW NiNE TR3S's Boss Preferences](https://forums.alliedmods.net/showthread.php?t=273191 "[FF2] [Plugin] Boss Preferences"). There are many options and cvars designed for this menu, most will not work on outside plugins unless they are designed for it.
+This edit has a built-in boss selection and toggle menu, along with a companion toggle aswell. The GUI is similar to those of [Eggman's Boss Selector](https://forums.alliedmods.net/showthread.php?t=197273 "[FF2] [Plugin] Boss Selection"), [jasonfrog's Boss Toggler](https://forums.alliedmods.net/showthread.php?t=210797 "[FF2] [Plugin] Boss Toggle v1.0.1 (2013/04/13)"), and [SHADoW NiNE TR3S's Boss Preferences](https://forums.alliedmods.net/showthread.php?t=273191 "[FF2] [Plugin] Boss Preferences"). There are many options and cvars designed for this menu including keeping a boss selection until disconnect, seeing boss description before confirming selection, etc.
 
 ### Reworked Music System:
 This edit reworks the Music system allowing the song name and artist to be shown in chat or in the menu. The menu also includes options to skip, toggle, and view list of songs. This can be disabled by ff2_advanced_music cvar and/or ff2_song_name.
@@ -99,3 +99,6 @@ This edit allows to choose the method of how Razorbacks and Demo-shields react w
 
 ### OVERTIME!:
 This edit adds the option to extend the round into OVERTIME! when the countdown timer ends and a player or the boss is currently capturing the control point.
+
+### Healing HUD:
+This edit adds the option to show healing done towards teammates (excluding overheal) in the same place of player's damage done. This also counts for spectating another player.
