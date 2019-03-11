@@ -60,8 +60,11 @@ By default hard-coded weapons will be applied first, followed by everything in [
 ### Boss Self-Knockback | ff2_selfknockback 0
 This allows bosses to be able to rocket jump, grenade jump, or receive any kind of knockback done by their own weapons. However if this is enabled, the bosses can take falling damage. This edit automatically applies "Wearer never takes falling damage" to boss weapons. So make sure your bosses have at least one weapon with the attribute if you have a weapon replacing ability. **Note: Bosses taking fall damage problem _might_ be solved, still recommend doing the above.**
 
-### Damage to Killstreak | ff2_dmg_kstreak 195
-This applies how much damage is needed to increase a player's killstreak. However this isn't accurate so recommended keeping at a low number.
+### Damage to Killstreak | ff2_dmg_kstreak 250
+This applies how much damage is needed to increase a player's killstreak.
+
+### Damage to Airstrike Head | ff2_dmg_airstrike 250
+This applies how much damage is needed to increase a player's head count for the Airstrike.
 
 ### Strange Weapon | ff2_strangewep 1
 Enable or disable weapons having a strange score, however boss weapons with a defined rank will ignore this cvar.
