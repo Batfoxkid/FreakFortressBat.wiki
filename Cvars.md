@@ -159,5 +159,5 @@ How many times a boss can lose before being slayed outright. Player winner is cr
 ### RPS Divide | ff2_rps_divide 0
 Disable or enable dividing ff2_rps_limit with the current boss's health when he first lost a RPS. Player winner is credited for the damage. Note this will not take effect when the boss's health is too low and ff2_rps_divide is too high.
 
-### Healing HUD | ff2_hud_heal
+### Healing HUD | ff2_hud_heal 0
 Show healing done towards teammates (not overheal) in the damage counter HUD. This will not appear until the player has healed a single point. This also includes whoever your currently spectating.
