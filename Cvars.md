@@ -146,3 +146,18 @@ Flags for sending messages to players, specific role, server, and/or a log when 
 4 sent to the server
 8 sent to logs/freak_fortress_2/ff2_debug.log
 You can customize flags, for example having ff2_debug_msg set to 11 means it'll send to all players and to the log file.
+
+### Boss Description | ff2_boss_desc 0
+To show the boss's description before choosing the boss in the Boss Preference menu.
+
+### RPS Points | | ff2_rps_points 0
+How much queue points for teammates or minions to win/lose of the outcome of a RPS. This won't take affect if cvar is set to zero or one of the players does not have the queue points to bet.
+
+### RPS Limit | ff2_rps_limit 0
+How many times a boss can lose before being slayed outright. Player winner is credited for the remaining boss health on slain.
+
+### RPS Divide | ff2_rps_divide 0
+Disable or enable dividing ff2_rps_limit with the current boss's health when he first lost a RPS. Player winner is credited for the damage. Note this will not take effect when the boss's health is too low and ff2_rps_divide is too high.
+
+### Healing HUD | ff2_hud_heal
+Show healing done towards teammates (not overheal) in the damage counter HUD. This will not appear until the player has healed a single point. This also includes whoever your currently spectating.
