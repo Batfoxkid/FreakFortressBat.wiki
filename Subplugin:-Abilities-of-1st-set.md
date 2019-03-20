@@ -1,4 +1,8 @@
-# This only for 1.18!
+Plugin:		ff2_1st_set_abilities
+Name:		Freak Fortress 2: Abilities of 1st set
+Author:		RainBolt Dash
+Description:	FF2: Abilities used by Seeldier, Seeman, Demopan, CBS, and Ninja Spy
+Version:	1.11.0
 
 # Rages
 
