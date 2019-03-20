@@ -1,4 +1,4 @@
-```
+```php
 Plugin:		default_abilities
 Name:		Freak Fortress 2: Default Abilities
 Author:		RainBolt Dash
@@ -10,7 +10,7 @@ Version:	1.11.0
 
 ## Brave Jump
 0. Ability slot (Needs to be 1)
-```
+```sourcepawn
 	"name"		"charge_bravejump"
 	"arg0"		"1"	// Ability Slot		Slot Integers	0
 	"arg1"		"1.5"	// Charge Time		Positive Floats	1.5
@@ -22,7 +22,7 @@ Version:	1.11.0
 
 ## Teleport
 0. Ability slot (Needs to be 1)
-```
+```sourcepawn
 	"name"		"charge_teleport"
 	"arg0"		"1"	// Ability Slot		Slot Integers		0
 	"arg1"		"4.0"	// Charge Time		Positive Floats		1.5
@@ -33,7 +33,7 @@ Version:	1.11.0
 
 ## Weightdown
 0. Ability slot (Needs to be 3)
-```
+```sourcepawn
 	"name"		"charge_weightdown"
 	"arg0"		"3"	// Ability Slot	Slot Integers	0
 	"plugin_name"	"default_abilities"
@@ -56,7 +56,7 @@ Version:	1.11.0
 11. Maximum duration of stun
 12. Additional duration per player stunned (after 1st player)
 13. Duration for stunning only one player
-```
+```sourcepawn
 	"name"		"rage_stun"
 	"arg0"		"0"		// Ability Slot		Slot Integers		0
 	"arg1"		"5.0"		// Initial Duration	Positive Floats		5.0
@@ -74,11 +74,28 @@ Version:	1.11.0
 	"arg13"		"-1.0"		// Solo Rage Duration	Positive Floats		arg1
 	"plugin_name"	"default_abilities"
 ```
+```sourcepawn
+	// Stun Flags
+	// Slowdown:		0x0001
+	// Bonk Stuck:		0x0002
+	// Limit Movement:	0x0004
+	// Cheer Sound:		0x0008
+	// No Sound or Effect:	0x0020
+	// Thirdperson:		0x0040
+	// Ghost Effect:	0x0080
+	// Sound:		0x0100
+
+	// Loser State:		0x0061
+	// Ghost Scare:		0x00c0
+	// Small Bonk:		0x0041
+	// Normal Bonk:		0x0002
+	// Big Bonk:		0x000a
+```
 
 ## Über
 0. Ability slot
 1. Minimum duration of Übercharge
-```
+```sourcepawn
 	"name"		"rage_uber"
 	"arg0"		"0"	// Ability Slot	Slot Integers	0
 	"arg1"		"5.0"	// Duration	Positive Floats	5.0
