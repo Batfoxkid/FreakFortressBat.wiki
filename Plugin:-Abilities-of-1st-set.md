@@ -88,7 +88,7 @@ Version:	1.11.0
 0. Ability slot (Needs to be 3)
 ```
 	"name"		"special_democharge"
-	"arg0"		"3"	// Ability Slot	Slot Integers		0
+	"arg0"		"3"	// Ability Slot	Slot Integers	0
 	"buttonmode"	"2"
 	"plugin_name"	"ff2_1st_set_abilities"
 ```
