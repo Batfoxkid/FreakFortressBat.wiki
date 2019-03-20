@@ -1,0 +1,86 @@
+```
+Plugin:		default_abilities
+Name:		Freak Fortress 2: Default Abilities
+Author:		RainBolt Dash
+Description:	FF2: Common abilities used by all bosses
+Version:	1.11.0
+```
+***
+# Charges
+
+## Brave Jump
+0. Ability slot (Needs to be 1)
+```
+	"name"		"charge_bravejump"
+	"arg0"		"1"	// Ability Slot		Slot Integers	0
+	"arg1"		"1.5"	// Charge Time		Positive Floats	1.5
+	"arg2"		"5.0"	// Cooldown		Positive Floats	5.0
+	"arg3"		"1.0"	// Multiplier		Positive Floats	1.0
+	"arg4"		""	// Vertical Jump	Bool Integers	ff2_old_jump
+	"plugin_name"	"default_abilities"
+```
+
+## Teleport
+0. Ability slot (Needs to be 1)
+```
+	"name"		"charge_teleport"
+	"arg0"		"1"	// Ability Slot		Slot Integers		0
+	"arg1"		"4.0"	// Charge Time		Positive Floats		1.5
+	"arg2"		"45.0"	// Cooldown		Positive Floats		5.0
+	"arg3"		""	// Particle Effect	Particle Strings	
+	"plugin_name"	"default_abilities"
+```
+
+## Weightdown
+0. Ability slot (Needs to be 3)
+```
+	"name"		"charge_weightdown"
+	"arg0"		"3"	// Ability Slot	Slot Integers	0
+	"plugin_name"	"default_abilities"
+```
+
+# Rages
+
+## Stun
+0. Ability slot
+1. Initial duration of stuns
+2. Distance of stun
+3. Stun flags
+4. Slowdown effect (not applicable to all stuns)
+5. Play stun sound effect to bosses (not applicable to all stuns)
+6. Particle effect on victim
+7. Allow stuns to work on Übercharges `0: None` `1: Quickfix` `2: Über` `3: Both`
+8. Can players of the same team be stunned
+9. Remove parachutes on victims
+10. Delay before stunning (includes finding players in range)
+11. Maximum duration of stun
+12. Additional duration per player stunned (after 1st player)
+13. Duration for stunning only one player
+```
+	"name"		"rage_stun"
+	"arg0"		"0"		// Ability Slot		Slot Integers		0
+	"arg1"		"5.0"		// Initial Duration	Positive Floats		5.0
+	"arg2"		"-1.0"		// Distance		Positive Floats		ragedist
+	"arg3"		""		// Stun Flags		Flags			TF_STUNFLAGS_GHOSTSCARE|TF_STUNFLAG_NOSOUNDOREFFECT
+	"arg4"		"0.0"		// Slowdown		≤ 1.0 Floats		0.0
+	"arg5"		"1"		// Sound to Boss	Bool Integers		1
+	"arg6"		"yikes_fx"	// Particle Effect	Particle Strings	yikes_fx
+	"arg7"		"0"		// Attack Übers		Flag Integers		0
+	"arg8"		"-1"		// Friendly Fire	Bool Integers		mp_friendlyfire
+	"arg9"		""		// Remove Parachute	Bool Integers		ff2_base_jumper_stun
+	"arg10"		"0.0"		// Delay		Positive Floats		0.0
+	"arg11"		"-1.0"		// Max Duration		Positive Floats		arg1
+	"arg12"		"0.0"		// Add Duration		Any Floats		0.0
+	"arg13"		"-1.0"		// Solo Rage Duration	Positive Floats		arg1
+	"plugin_name"	"default_abilities"
+```
+
+## Über
+0. Ability slot
+1. Minimum duration of Übercharge
+```
+	"name"		"rage_uber"
+	"arg0"		"0"	// Ability Slot	Slot Integers	0
+	"arg1"		"5.0"	// Duration	Positive Floats	5.0
+	"plugin_name"	"default_abilities"
+```
