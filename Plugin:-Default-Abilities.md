@@ -43,9 +43,26 @@ Version:	1.11.0
 
 ## Stun
 0. Ability slot
-1. Initial duration of stuns
+1. Initial duration of stun
 2. Distance of stun
 3. Stun flags
+```sourcepawn
+TF_STUNFLAG:
+Slowdown	0x0001
+Bonk Stuck	0x0002
+Limit Movement	0x0004
+Cheer Sound	0x0008
+No Sound/Effect	0x0020
+Thirdperson	0x0040
+Ghost Effect	0x0080
+Sound		0x0100
+TF_STUNFLAGS:
+Loser State	0x0061
+Ghost Scare	0x00c0
+Small Bonk	0x0041
+Normal Bonk	0x0002
+Big Bonk	0x000a
+```
 4. Slowdown effect (not applicable to all stuns)
 5. Play stun sound effect to bosses (not applicable to all stuns)
 6. Particle effect on victim
@@ -61,7 +78,7 @@ Version:	1.11.0
 	"arg0"		"0"		// Ability Slot		Slot Integers		0
 	"arg1"		"5.0"		// Initial Duration	Positive Floats		5.0
 	"arg2"		"-1.0"		// Distance		Positive Floats		ragedist
-	"arg3"		""		// Stun Flags		Flags			TF_STUNFLAGS_GHOSTSCARE|TF_STUNFLAG_NOSOUNDOREFFECT
+	"arg3"		"0x00c0"	// Stun Flags		Flags			TF_STUNFLAGS_GHOSTSCARE|TF_STUNFLAG_NOSOUNDOREFFECT
 	"arg4"		"0.0"		// Slowdown		≤ 1.0 Floats		0.0
 	"arg5"		"1"		// Sound to Boss	Bool Integers		1
 	"arg6"		"yikes_fx"	// Particle Effect	Particle Strings	yikes_fx
@@ -74,22 +91,39 @@ Version:	1.11.0
 	"arg13"		"-1.0"		// Solo Rage Duration	Positive Floats		arg1
 	"plugin_name"	"default_abilities"
 ```
-```sourcepawn
-	// Stun Flags
-	// Slowdown:		0x0001
-	// Bonk Stuck:		0x0002
-	// Limit Movement:	0x0004
-	// Cheer Sound:		0x0008
-	// No Sound or Effect:	0x0020
-	// Thirdperson:		0x0040
-	// Ghost Effect:	0x0080
-	// Sound:		0x0100
 
-	// Loser State:		0x0061
-	// Ghost Scare:		0x00c0
-	// Small Bonk:		0x0041
-	// Normal Bonk:		0x0002
-	// Big Bonk:		0x000a
+## Sentry Stun
+0. Ability slot
+1. Duration of stun
+2. Distance of stun
+3. Building Health Multiplier
+4. Building Ammo Multiplier
+5. Building Rocket Multiplier
+6. Particle effect on building
+7. Affected buildings
+```c#
+0 - NONE
+1 - Sentry
+2 - Dispenser
+3 - Teleporter
+4 - Sentry + Dispenser
+5 - Sentry + Teleporter
+6 - Dispenser + Teleporter
+7 - ALL
+```
+8. Friendly Fire
+```sourcepawn
+	"name"		"rage_stunsg"
+	"arg0"		"0"		// Ability Slot		Slot Integers		0
+	"arg1"		"5.0"		// Duration		Positive Floats		5.0
+	"arg2"		"-1.0"		// Distance		Positive Floats		ragedist
+	"arg3"		"1.0"		// Building Health	Positive Floats		1.0
+	"arg4"		"1.0"		// Building Ammo	Positive Floats		1.0
+	"arg5"		"1.0"		// Building Rockets	Positive Floats 	1.0
+	"arg6"		"yikes_fx"	// Particle Effect	Particle Strings	yikes_fx
+	"arg7"		"1"		// Affected Buildings	Integer Flags		1
+	"arg8"		"-1"		// Friendly Fire	Bool Integers		mp_friendlyfire
+	"plugin_name"	"default_abilities"
 ```
 
 ## Über
