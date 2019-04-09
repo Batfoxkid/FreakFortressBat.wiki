@@ -58,7 +58,7 @@ How much damage is taken/required to wall climb. This is affected by Bushwaka an
 By default hard-coded weapons will be applied first, followed by everything in [weapons.cfg](https://github.com/Batfoxkid/FreakFortressBat/blob/master/addons/sourcemod/data/freak_fortress_2/weapons.cfg "FreakFortressBat/weapons.cfg at master"). Disable this if you only want whats defined in weapons.cfg
 
 ### Boss Self-Knockback | ff2_selfknockback 0
-This allows bosses to be able to rocket jump, grenade jump, or receive any kind of knockback done by their own weapons. However if this is enabled, the bosses can take falling damage. This edit automatically applies "Wearer never takes falling damage" to boss weapons. So make sure your bosses have at least one weapon with the attribute if you have a weapon replacing ability. **Note: Bosses taking fall damage problem _might_ be solved, still recommend doing the above.**
+This allows bosses to be able to rocket jump, grenade jump, or receive any kind of knockback done by their own weapons. The boss can't be hurt by itself unless the damage will kill the boss.
 
 ### Damage to Killstreak | ff2_dmg_kstreak 250
 This applies how much damage is needed to increase a player's killstreak.
@@ -164,3 +164,21 @@ Disable or enable dividing ff2_rps_limit with the current boss's health when he 
 
 ### Healing HUD | ff2_hud_heal 0
 Show healing done towards teammates (not overheal) in the damage counter HUD. This will not appear until the player has healed a single point. This also includes whoever your currently spectating.
+
+### Game Description | ff2_steam_tools 1
+Enable or disable showing the `Freak Fortress 2 (Unofficial 1.X.X)` using Steam Tools if available.
+
+### Theme | ff2_theme 0
+Allowing specific bosses with `"theme"` using a flag type system. For example:
+```sourcepawn
+Cvar | Setting
+ 0   |  0
+ 1   |  0, 1
+ 2   |  0, 2
+ 3   |  0, 1, 2
+ 4   |  0, 3
+ 5   |  0, 1, 3
+ 6   |  0, 2, 3
+ 7   |  0, 1, 2, 3
+ 8   |  0, 4
+```
