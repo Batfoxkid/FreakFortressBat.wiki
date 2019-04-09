@@ -1,4 +1,4 @@
-```php
+```
 Plugin:		ffbat_defaults
 Name:		Unofficial Freak Fortress 2: New Defaults
 Author:		Many many people
