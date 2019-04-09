@@ -100,5 +100,8 @@ This edit allows to choose the method of how Razorbacks and Demo-shields react w
 ### OVERTIME!:
 This edit adds the option to extend the round into OVERTIME! when the countdown timer ends and a player or the boss is currently capturing the control point.
 
+### Rock, Paper, Scissors
+This edit adds options for be able to bet queue points against teammates and minions, be able to slay the boss after a certain amount of loses, and to divide the boss's health by a certain amount.
+
 ### Healing HUD:
 This edit adds the option to show healing done towards teammates (excluding overheal) in the same place of player's damage done. This also counts for spectating another player.
