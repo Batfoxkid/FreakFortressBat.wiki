@@ -7,7 +7,7 @@ The edit has the option to get rid of the extra damage dealt to players when the
 The edit includes a `"crit"` setting for bosses if they can random crit. This allows the ability to give some bosses random crits. ff2_crits control what's the default setting if bosses don't have a defined `"crit"` setting.
 
 ### Self-Knockback:
-The edit has the option to allow bosses to take knockback from their own weapons like the Rocket Launcher. To enable, set ff2_selfknockback to 1 or `"knockback" "1"` on a boss. This edit automatically applies `Wearer never takes falling damage` to boss weapons due to this feature allowing bosses to also take fall damage as well. However this is not an important feature you need to worry about if you choose not to use this feature. Just make sure the boss maintains at least one weapon that has `Wearer never takes falling damage` attribute. **Note: Bosses taking fall damage problem _might_ be solved, still recommend doing the above.**
+The edit has the option to allow bosses to take knockback from their own weapons like the Rocket Launcher. To enable, set ff2_selfknockback to 1 or `"knockback" "1"` on a boss. The boss can not hurt itself through this, however it can kill himself if the damage is higher than it's current health.
 
 ### No First Round:
 The edit includes a `"nofirst"` setting for bosses if they can be chosen while in arena rounds. This helps some bosses who may not work correctly during the first round of FF2.
