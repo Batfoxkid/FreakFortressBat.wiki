@@ -3,7 +3,7 @@ Plugin:		ffbat_defaults
 Name:		Unofficial Freak Fortress 2: New Defaults
 Author:		Many many people
 Description:	FF2: Combined subplugin of default abilties
-Version:	0.2.0
+Version:	0.3.0
 ```
 ***
 # Rages
@@ -105,7 +105,7 @@ Usually activated by arg0 being 0 (rage) or -1 (lifeloss). Being a one-time affe
 	"name"		"rage_overlay"
 	"arg0"		"0"	// Ability Slot	Slot Integers			0
 	"arg1"		""	// Overlay	Partial Filepath Strings	
-	"arg2"		"1.0"	// Duration	Positive Float			1.0
+	"arg2"		"6.0"	// Duration	Positive Float			6.0
 	"plugin_name"	"ffbat_defaults"
 ```
 
@@ -246,9 +246,19 @@ Usually activated by arg0 being a positive number or not using arg0 at all. Gene
 3. Remove the player's ragdoll
 ```sourcepawn
 	"name"		"special_dropprop"
-	"arg1"		""			// Prop Model		Full Filepath Strings	
-	"arg2"		"0"			// Duration		Positive Float		0
-	"arg3"		"0"			// Remove Ragdoll	Bool Integers		0
+	"arg1"		""	// Prop Model		Full Filepath Strings	
+	"arg2"		"0"	// Duration		Positive Float		0
+	"arg3"		"0"	// Remove Ragdoll	Bool Integers		0
+	"plugin_name"	"ffbat_defaults"
+```
+
+## Model Projectile Replace
+1. Projectile [classname](https://developer.valvesoftware.com/wiki/List_of_Team_Fortress_2_Entities#Dynamically_spawned_entities "List of Team Fortress 2 Entities - Valve Developer Community")
+2. Projectile model replacement
+```sourcepawn
+	"name"		"model_projectile_replace"
+	"arg1"		""	// Projectile Classname		Classname Strings	
+	"arg2"		""	// Projectile Model		Full Filepath Strings	
 	"plugin_name"	"ffbat_defaults"
 ```
 
@@ -268,18 +278,18 @@ Usually activated by arg0 being a positive number or not using arg0 at all. Gene
 5. Distance above the victim to spawn
 ```sourcepawn
 	"name"		"spawn_many_objects_on_death"
-	"arg1"		""			// Object Classname	Classname Strings
-	"arg2"		""			// Object Model		Full Filepath Strings	
-	"arg3"		"0"			// Model Skin		Positive Integers	0
-	"arg4"		"14"			// Object Count		Positive Integers	14
-	"arg5"		"30.0"			// Object Distance	Positive Float		30.0
+	"arg1"		""	// Object Classname	Classname Strings	
+	"arg2"		""	// Object Model		Full Filepath Strings	
+	"arg3"		"0"	// Model Skin		Positive Integers	0
+	"arg4"		"14"	// Object Count		Positive Integers	14
+	"arg5"		"30.0"	// Object Distance	Positive Float		30.0
 	"plugin_name"	"ffbat_defaults"
 
 	"name"		"spawn_many_objects_on_kill"
-	"arg1"		""			// Object Classname	Classname Strings
-	"arg2"		""			// Object Model		Full Filepath Strings	
-	"arg3"		"0"			// Model Skin		Positive Integers	0
-	"arg4"		"14"			// Object Count		Positive Integers	14
-	"arg5"		"30.0"			// Object Distance	Positive Float		30.0
+	"arg1"		""	// Object Classname	Classname Strings	
+	"arg2"		""	// Object Model		Full Filepath Strings	
+	"arg3"		"0"	// Model Skin		Positive Integers	0
+	"arg4"		"14"	// Object Count		Positive Integers	14
+	"arg5"		"30.0"	// Object Distance	Positive Float		30.0
 	"plugin_name"	"ffbat_defaults"
 ```
