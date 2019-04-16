@@ -1,4 +1,4 @@
-Note: Most boss settings are not required, they don't need to be in the config at all
+TODO
 ```
 "character"
 {
@@ -38,7 +38,7 @@ Note: Most boss settings are not required, they don't need to be in the config a
 	"description_en"	"Saxton Hale:\nThe Special Guest from VS Saxton Hale Mode!\nBrave Jump: alt-fire, look up and stand up.\nWeightdown: in midair, look down and crouch.\nRage (stun): call for medic when the Rage Meter is full."	// English
 	"description_ru"	"Сакстон Хейл:\nОсобый Гость из VS Saxton Hale Mode!\nСупер Прыжок: альт.огонь, посмотри наверх и встань.\nСупер-падение: в воздухе смотри вниз и присядь.\nЯрость (оглушение): сделай насмешку, когда Счетчик Ярости полон."	// Russian
 
-	"weapon1"
+	"weapon1"	// Weapon Number 1
 	{
 		"name"			"tf_weapon_shovel"	// Weapon is a shovel
 		"index"			"5"	// But looks like fists
@@ -58,25 +58,59 @@ Note: Most boss settings are not required, they don't need to be in the config a
 		"romevision"		""	// No custom rome vision model weapon
 	}
 
-	"ability1"	// Ability Number: 1
+	"ability1"	// Ability Number 1
 	{
-		"name"	"charge_weightdown"	// Ability Name: Weightdown
-		"arg0"	"3"	// Ability Slot: Weighdown
-		"plugin_name"	"default_abilities"	// Ability Plugin: Defaults
+		"name"		"dynamic_jump"	// Ability Name
+
+		"arg1"		"1.5"	// Charge Time			Positive Float		1.5
+		"arg2"		"5.0"	// Cooldown			Positive Float		5.0
+		"arg3"		"0"	// Disabled			Bool Integers		0
+		"arg4"		"0"	// Uses				Positive Integers	Infinite
+		"arg5"		"3.0"	// Initial Cooldown		Positive Float		3.0
+		"arg6"		"100.0"	// Damage for Super DUPER Jump	Positive Float		100.0
+		"arg7"		"0"	// Block Vertical Force		Bool Integers		0
+		"arg8"		"1.0"	// Strength			Positive Float		1.0
+		"arg9"		"0"	// Use RELOAD			Bool Integers		0
+		"arg10"		"0"	// No Weighdown cooldown	Bool Integers		0
+
+		"arg17"		"Super DUPER Jump ready! Look up, press and release ALT-FIRE."				// Super DUPER Jump	HUD Strings	
+		"arg18"		"Super Jump is not ready. %.1f seconds remaining."					// Not Ready		HUD Strings	
+		"arg19"		"Super Jump is ready. %.0f percent charged.\nLook up, press and release ALT-FIRE."	// Ready		HUD Strings	
+
+		"plugin_name"	"ff2_dynamic_defaults"	// Ability Plugin
 	}
-	"ability2"	// Ability Number: 2
+	"ability2"	// Ability Number 2
 	{
-		"name"	"charge_bravejump"	// Ability Name: Brave Jump
-		"arg0"	"1"	// Ability Slot: Passive
-		"arg1"	"1.5"	// Ability Argument 1: 1.5 seconds to charge to 100%
-		"arg2"	"5"	// Ability Argument 2: 5 seconds cooldown
-		"plugin_name"	"default_abilities"	// Ability Plugin: Defaults
+		"name"		"dynamic_weighdown"	// Ability Name
+
+		"arg1"		"0"	// Disabled	Bool Integers		0
+		"arg2"		"0"	// Uses		Positive Integers	Infinite
+		"arg3"		"1.0"	// Gravity	Positive Float		1.0
+
+		"arg19"		"You have used weighdown!"	// Usage	Chat Strings	
+		
+		"plugin_name"	"ff2_dynamic_defaults"	// Ability Plugin
 	}
-	"ability3"	// Ability Number: 3
+	"ability3"	// Ability Number 3
 	{
-		"name"	"rage_stun"	// Ability Name: Stun Players
-		"arg1"	"5.0"	// Ability Argument 1: 5 seconds
-		"plugin_name"	"default_abilities"	// Ability Plugin: Defaults
+		"name"		"rage_stun"	// Ability Name
+
+		"arg0"		"0"		// Ability Slot		Slot Integers		0
+		"arg1"		"1.5"		// Initial Duration	Positive Floats		5.0
+		"arg2"		"800.0"		// Distance		Positive Floats		ragedist
+		"arg3"		"0x00c0"	// Stun Flags		Flags			TF_STUNFLAGS_GHOSTSCARE|TF_STUNFLAG_NOSOUNDOREFFECT
+		"arg4"		"0.25"		// Slowdown		≤ 1.0 Floats		0.0
+		"arg5"		"1"		// Sound to Boss	Bool Integers		1
+		"arg6"		"yikes_fx"	// Particle Effect	Particle Strings	yikes_fx
+		"arg7"		"0"		// Attack Übers		Flag Integers		0
+		"arg8"		"0"		// Friendly Fire	Bool Integers		mp_friendlyfire
+		"arg9"		"0"		// Remove Parachute	Bool Integers		ff2_base_jumper_stun
+		"arg10"		"0.5"		// Delay		Positive Floats		0.0
+		"arg11"		"7.5"		// Max Duration		Positive Floats		arg1
+		"arg12"		"0.75"		// Add Duration		Any Floats		0.0
+		"arg13"		"2.0"		// Solo Rage Duration	Positive Floats		arg1
+
+		"plugin_name"	"ffbat_defaults"	// Plugin Name
 	}
 	"ability4"	// Ability Number: 4
 	{
