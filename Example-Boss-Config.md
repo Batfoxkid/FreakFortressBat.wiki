@@ -1,4 +1,4 @@
-TODO
+Note: Not all boss settings need to be in the config
 ```
 "character"
 {
@@ -6,12 +6,12 @@ TODO
 	"class"			"3"	// Soldier
 	"model"			"models/player/saxton_hale/saxton_hale.mdl"	// Model Filepath
 	"ragedist"		"800"	// "RAGE" Ability Range
-	"health_formula"	"(((760.8+n)*(n-1))^1.0341)+2046"	// Health based on players
+	"health_formula"	"(((760.8+n)*(n-1))^1.0341)+2046"	// Health based on player count
 	"lives"			"1"	// One Life
 	"maxspeed"		"340"	// Max Health at 340 HU, Near-Death Heath at 410 HU (+70 of defined "maxspeed")
 	"sound_block_vo"	"1"	// No standard Soldier lines
 	"companion"		""	// Solo Boss
-	"ragedamage"		"(253.6+n)*((n-1)^0.6127)+1444"	// Damage taken for full rage based on players
+	"ragedamage"		"(253.6+n)*((n-1)^0.6127)+1444"	// Damage taken for full rage based on player count
 	"blocked"		"0"	// Playable/Not A Companion
 	"hidden"		"0"	// Visible selection
 	"triple"		"1"	// Would not matter in this boss
@@ -35,7 +35,7 @@ TODO
 	"countdownovertime"	"0"	// Doesn't go into OVERTIME!
 	"ghost"			"0"	// Doesn't use a ghost icon
 
-	"description_en"	"Saxton Hale:\nThe Special Guest from VS Saxton Hale Mode!\nBrave Jump: alt-fire, look up and stand up.\nWeightdown: in midair, look down and crouch.\nRage (stun): call for medic when the Rage Meter is full."	// English
+	"description_en"	"Saxton Hale:\nThe Special Guest from VS Saxton Hale Mode!\Super Jump: alt-fire, look up and stand up.\nWeigh-down: in midair, look down and crouch.\nRage (stun): call for medic when the Rage Meter is full."	// English
 	"description_ru"	"Сакстон Хейл:\nОсобый Гость из VS Saxton Hale Mode!\nСупер Прыжок: альт.огонь, посмотри наверх и встань.\nСупер-падение: в воздухе смотри вниз и присядь.\nЯрость (оглушение): сделай насмешку, когда Счетчик Ярости полон."	// Russian
 
 	"weapon1"	// Weapon Number 1
@@ -112,11 +112,19 @@ TODO
 
 		"plugin_name"	"ffbat_defaults"	// Plugin Name
 	}
-	"ability4"	// Ability Number: 4
+	"ability4"	// Ability Number 4
 	{
-		"name"	"rage_stunsg"	// Ability Name: Stun Sentries
-		"arg1"	"7.0"	// Ability Argument 1: 7 seconds
-		"plugin_name"	"default_abilities"	// Ability Plugin: Defaults
+		"name"		"rage_stunsg"	// Ability Name
+		"arg0"		"0"		// Ability Slot		Slot Integers		0
+		"arg1"		"5.0"		// Duration		Positive Floats		5.0
+		"arg2"		"-1.0"		// Distance		Positive Floats		ragedist
+		"arg3"		"1.0"		// Building Health	Positive Floats		1.0
+		"arg4"		"1.0"		// Building Ammo	Positive Floats		1.0
+		"arg5"		"1.0"		// Building Rockets	Positive Floats 	1.0
+		"arg6"		"yikes_fx"	// Particle Effect	Particle Strings	yikes_fx
+		"arg7"		"1"		// Affected Buildings	Integer Flags		1
+		"arg8"		"-1"		// Friendly Fire	Bool Integers		mp_friendlyfire
+		"plugin_name"	"ffbat_defaults"	// Plugin Name
 	}
 
 	"sound_begin"	// Introduction sound in setup time
@@ -267,12 +275,28 @@ TODO
 	{
 		"1"		"saxton_hale/saxton_hale_responce_telefrag.wav"
 	}
+	"sound_intromusic"	// Played instantly in round setup
+	{
+	}
+	"sound_outtromusic"	// Played if any of the below outtromusic is unused
+	{
+	}
+	"sound_outtromusic_win"	// Played when the boss wins
+	{
+	}
+	"sound_outtromusic_lose"	// Played when the boss loses (Stalemate too if below is unused)
+	{
+	}
+	"sound_outtromusic_stalemate"	// Played when the boss goes into a stalemate
+	{
+	}
 	"sound_bgm"	// Background Music
 	{
 		"path1"		""
 		"time1"		""
 		"name1"		""
 		"artist1"	""
+		"life1"		""
 	}
 
 	"sound_precache"	// Sound to prepare for use not done by a plugin
