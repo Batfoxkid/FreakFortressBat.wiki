@@ -117,13 +117,13 @@ Note: Not all boss settings need to be in the config
 		"name"		"rage_stunsg"	// Ability Name
 		"arg0"		"0"		// Ability Slot		Slot Integers		0
 		"arg1"		"5.0"		// Duration		Positive Floats		5.0
-		"arg2"		"-1.0"		// Distance		Positive Floats		ragedist
+		"arg2"		"800.0"		// Distance		Positive Floats		ragedist
 		"arg3"		"1.0"		// Building Health	Positive Floats		1.0
 		"arg4"		"1.0"		// Building Ammo	Positive Floats		1.0
 		"arg5"		"1.0"		// Building Rockets	Positive Floats 	1.0
 		"arg6"		"yikes_fx"	// Particle Effect	Particle Strings	yikes_fx
 		"arg7"		"1"		// Affected Buildings	Integer Flags		1
-		"arg8"		"-1"		// Friendly Fire	Bool Integers		mp_friendlyfire
+		"arg8"		"0"		// Friendly Fire	Bool Integers		mp_friendlyfire
 		"plugin_name"	"ffbat_defaults"	// Plugin Name
 	}
 
