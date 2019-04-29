@@ -62,12 +62,12 @@ Note: Not all boss settings need to be in the config
 	{
 		"name"		"dynamic_jump"	// Ability Name
 
-		"arg1"		"1.5"	// Charge Time			Positive Float		1.5
-		"arg2"		"5.0"	// Cooldown			Positive Float		5.0
+		"arg1"		"1.5"	// Charge Time			Positive Float		0.0
+		"arg2"		"5.0"	// Cooldown			Positive Float		0.0
 		"arg3"		"0"	// Disabled			Bool Integers		0
-		"arg4"		"0"	// Uses				Positive Integers	Infinite
-		"arg5"		"3.0"	// Initial Cooldown		Positive Float		3.0
-		"arg6"		"100.0"	// Damage for Super DUPER Jump	Positive Float		100.0
+		"arg4"		"0"	// Uses				Positive Integers	999999999
+		"arg5"		"3.0"	// Initial Cooldown		Positive Float		0.0
+		"arg6"		"100.0"	// Damage for Super DUPER Jump	Positive Float		0.0
 		"arg7"		"0"	// Block Vertical Force		Bool Integers		0
 		"arg8"		"1.0"	// Strength			Positive Float		1.0
 		"arg9"		"0"	// Use RELOAD			Bool Integers		0
@@ -84,7 +84,7 @@ Note: Not all boss settings need to be in the config
 		"name"		"dynamic_weighdown"	// Ability Name
 
 		"arg1"		"0"	// Disabled	Bool Integers		0
-		"arg2"		"0"	// Uses		Positive Integers	Infinite
+		"arg2"		"0"	// Uses		Positive Integers	999999999
 		"arg3"		"1.0"	// Gravity	Positive Float		1.0
 
 		"arg19"		"You have used weighdown!"	// Usage	Chat Strings	
