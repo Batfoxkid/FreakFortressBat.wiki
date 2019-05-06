@@ -1,5 +1,3 @@
-The edit does apply new and different changes but mostly the same. A few edits for detail but nothing game breaking, but it is recommended that you do (advising you don't already have a cluster of different bosses).
-
 ## Triple Damage:
 Weapons automatically triple in damage when their initial damage is below 160 in public FF2, this mostly effects bats, knifes, and ranged weapons. There are settings to adjust this however globally by ff2_triplewep cvar, per-boss by `"triple"` setting, or per-weapon by damage modifiers.
 
