@@ -1,6 +1,3 @@
-This edit adds some extra sounds for bosses to play.
-
-
 ## Market Garden | sound_marketed
 Played whenever the boss gets market gardened:
 ```
