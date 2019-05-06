@@ -3,7 +3,7 @@ Plugin:		ffbat_defaults
 Name:		Unofficial Freak Fortress 2: New Defaults
 Author:		Many many people
 Description:	FF2: Combined subplugin of default abilties
-Version:	0.3.0
+Version:	0.3.2
 ```
 ***
 # Rages
@@ -58,6 +58,43 @@ Usually activated by arg0 being 0 (rage) or -1 (lifeloss). Being a one-time affe
 	"name"		"rage_explosive_dance"
 	"arg0"		"0"	// Ability Slot	Slot Integers		0
 	"arg1"		""	// Sound Effect	Filepath Strings	
+	"plugin_name"	"ffbat_defaults"
+```
+
+## Instant Teleport
+0. Ability slot
+1. Self-stun duration
+2. Can to teleport to the same team
+3. Stun flags
+```sourcepawn
+TF_STUNFLAG:
+Slowdown	0x0001
+Bonk Stuck	0x0002
+Limit Movement	0x0004
+Cheer Sound	0x0008
+No Sound/Effect	0x0020
+Thirdperson	0x0040
+Ghost Effect	0x0080
+Sound		0x0100
+TF_STUNFLAGS:
+Loser State	0x0061
+Ghost Scare	0x00c0
+Small Bonk	0x0041
+Normal Bonk	0x0002
+Big Bonk	0x000a
+```
+4. Slowdown effect (not applicable to all stuns)
+5. Play stun sound effect to player (not applicable to all stuns)
+6. Particle effect on boss
+```sourcepawn
+	"name"		"rage_instant_teleport"
+	"arg0"		"0"		// Ability Slot		Slot Integers		0
+	"arg1"		"2.0"		// Stun duration	Positive Float		2.0
+	"arg2"		"0"		// Friendly teleport	Bool Integers		0
+	"arg3"		"0x00c0"	// Stun Flags		Flags			TF_STUNFLAGS_GHOSTSCARE|TF_STUNFLAG_NOSOUNDOREFFECT
+	"arg4"		"0.0"		// Slowdown		≤ 1.0 Floats		0.0
+	"arg5"		"1"		// Sound to Player	Bool Integers		1
+	"arg6"		""		// Particle Effect	Particle Strings	
 	"plugin_name"	"ffbat_defaults"
 ```
 
