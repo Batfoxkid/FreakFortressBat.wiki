@@ -1,5 +1,3 @@
-This edit adjusted various commands for admins and players, self-explanatory.
-
 ## Adjusted Commands:
 ### Reload Subplugins | ff2_reload_subplugins | Rcon Flag
 Adds the option to only reload a certain subplugin. To do this, type the filename of the subplugin you want to reload (except the .ff2 part).
@@ -11,7 +9,7 @@ Changes the menu to have toggle (instead of on and off), skip song, and track li
 The menu only appears if ff2_advanced_music cvar is disabled, otherwise it will toggle on or off.
 
 ## Added Commands:
-### Boss Menu | ff2_boss, ff2boss, hale_boss, haleboss, setboss | No Flags
+### Boss Menu | ff2_boss, ff2boss, hale_boss, haleboss | No Flags
 Opens up a menu with options to select a random boss, toggle being a boss, toggle being a companion, or selecting a specific boss (that their allowed to play). To set this command as a specific admin permission requirement, place ff2_boss in [admin_overrides.cfg](https://wiki.alliedmods.net/Overriding_Command_Access_(SourceMod) "Overriding Command Access (SourceMod)"). Bosses marked as "donator", "admin", or "owner" need permissions of ff2_donator_boss, ff2_admin_boss, or ff2_owner_boss, also use admin_overrides.cfg for this. Can also select a boss through the command and typing out the boss's name. Only accessible if ff2_boss_select is enabled.
 
 ### Toggle Menu | ff2_toggle, ff2toggle, hale_toggle, haletoggle | No Flags
@@ -36,13 +34,19 @@ Reloads the boss pack, doors.cfg, and weapons.cfg. You get the idea.
 Reloads FF2 itself. However I recommend not using this as it can cause some weird effects for the duration of the map. Like custom weapons breaking, Sniper Rifle damage straight and no outline, glitched music, etc.
 
 ### Set Rage | ff2_setrage, hale_setrage | Cheats Flag
-_Sets_ the rage of a boss player.
+_Sets_ the rage of a boss player. Turns of StatTrak for the round when used.
 
 ### Add Rage | ff2_addrage, hale_addrage | Cheats Flag
-_Adds_ the rage of a boss player.
+_Adds_ the rage of a boss player. Turns of StatTrak for the round when used.
 
 ### Set Infinite Rage | ff2_setinfiniterage, hale_setinfiniterage | Cheats Flag
-Sets the rage of a boss player to 100% every 100 ms.
+Sets the rage of a boss player to 100% every 100 ms. Turns of StatTrak for the round when turned on.
+
+### ff2_setcharge, hale_setcharge | Cheats Flag
+_Sets_ the charge of a boss's slot. Turns of StatTrak for the round when used.
+
+### ff2_addcharge, hale_addcharge | Cheats Flag
+_Adds_ the charge of a boss's slot. Turns of StatTrak for the round when used.
 
 ### Skip Song | ff2_skipsong, ff2skipsong, hale_skipsong, haleskipsong | No Flags
 Plays a different boss theme. Only usable if ff2_advanced_music is enabled. Works the same as Shuffle Song if the boss only has one theme.
