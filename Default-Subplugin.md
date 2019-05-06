@@ -264,9 +264,21 @@ Usually activated by arg0 being a positive number or not using arg0 at all. Gene
 
 ## Demo Charge
 0. Ability slot
+1. Charge duration
+2. Charge cooldown
+3. Charge delay
+4. RAGE cost
+5. Minimum RAGE to use arg4
+6. Maximum RAGE to use arg4
 ```sourcepawn
 	"name"		"special_democharge"
 	"arg0"		"3"	// Ability Slot	Slot Integers	0
+	"arg1"		"0.25"	// Duration	Positive Floats	0.25
+	"arg2"		"0.0"	// Cooldown	Positive Floats	0.0
+	"arg3"		"0.0"	// Delay	Positive Floats	0.0
+	"arg4"		"0.4"	// Cost		Positive Floats	0.4
+	"arg5"		"10.0"	// Minimum Rage	Positive Floats	10.0
+	"arg6"		"90.0"	// Maximum Rage	Positive Floats	90.0
 	"buttonmode"	"2"
 	"plugin_name"	"ffbat_defaults"
 ```
