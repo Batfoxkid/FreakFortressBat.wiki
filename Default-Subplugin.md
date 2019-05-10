@@ -12,10 +12,26 @@ Usually activated by arg0 being 0 (rage) or -1 (lifeloss). Being a one-time affe
 ## Christian Brutal Sniper Bow Rage
 0. Ability slot
 1. Weapon attributes
+2. Maximum amount of ammo
+3. Ammo per player alive
+4. Maximum clip size
+5. Weapon classname
+6. Weapon index
+7. Weapon level
+8. Weapon quality
+9. Set as active weapon
 ```sourcepawn
 	"name"		"rage_cbs_bowrage"
 	"arg0"		"0"							// Ability Slot		Slot Integers		0
 	"arg1"		"2 ; 3.0 ; 6 ; 0.5 ; 37 ; 0.0 ; 214 ; 333 ; 280 ; 19"	// Weapon Attributes	Attribute Strings	2 ; 3.0 ; 6 ; 0.5 ; 37 ; 0.0 ; 214 ; 333 ; 280 ; 19
+	"arg2"		"9"							// Max Ammo		Positive Integers	9
+	"arg3"		"1.0"							// Ammo	Per Player	Positive Floats		1.0
+	"arg4"		"1"							// Max Clip		Positive Integers	1
+	"arg5"		"tf_weapon_compound_bow"				// Weapon Classname	Classname Strings	tf_weapon_compound_bow
+	"arg6"		"1005"							// Weapon Index		Weapon Index Integers	1005
+	"arg7"		"101"							// Weapon Level		Positive Integers	101
+	"arg8"		"5"							// Weapon Quality	Weapon Quality Integers	5
+	"arg9"		"0"							// Set Active Weapon	Bool Integers		1
 	"plugin_name"	"ffbat_defaults"
 ```
 
@@ -136,7 +152,7 @@ Big Bonk	0x000a
 
 ## Overlay
 0. Ability slot
-1. Filepath of overlay
+1. Filepath of overlay (Already includes `materials/`)
 2. Duration of overlay
 ```sourcepawn
 	"name"		"rage_overlay"
