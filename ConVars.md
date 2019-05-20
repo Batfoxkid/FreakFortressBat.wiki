@@ -88,7 +88,7 @@ This applies how much damage is needed to increase a player's head count for the
 This applies how much damage is needed to increase a player's killstreak.
 
 ### Hard-code Custom Weapons | `ff2_hardcodewep 1`
-By default weapons in [weapons.cfg](https://github.com/Batfoxkid/FreakFortressBat/blob/master/addons/sourcemod/data/freak_fortress_2/weapons.cfg "FreakFortressBat/weapons.cfg at master") will be applied first, then by hard-coded weapons to weapons left undefined.
+By default weapons in [weapons.cfg](https://github.com/Batfoxkid/FreakFortressBat/blob/master/addons/sourcemod/data/freak_fortress_2/weapons.cfg "FreakFortressBat/weapons.cfg at master · Batfoxkid/FreakFortressBat") will be applied first, then by hard-coded weapons to weapons left undefined.
 ```sourcepawn
 0 - Only use weapons.cfg
 1 - weapons.cfg then hard-coded weapons
