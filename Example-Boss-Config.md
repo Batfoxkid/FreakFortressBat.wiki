@@ -33,7 +33,8 @@ Note: Not all boss settings need to be in the config
 	"countdownalive"	"1"	// 1 player alive before starting the timer
 	"countdowntime"		"120"	// 2 minute-timer
 	"countdownovertime"	"0"	// Doesn't go into OVERTIME!
-	"ghost"			"0"	// Doesn't use a ghost icon
+	"icon"			""	// Uses default killstreak icon
+	"healing"		"0"	// Blocks healing from all sources
 
 	"description_en"	"Saxton Hale:\nThe Special Guest from VS Saxton Hale Mode!\Super Jump: alt-fire, look up and stand up.\nWeigh-down: in midair, look down and crouch.\nRage (stun): call for medic when the Rage Meter is full."	// English
 	"description_ru"	"Сакстон Хейл:\nОсобый Гость из VS Saxton Hale Mode!\nСупер Прыжок: альт.огонь, посмотри наверх и встань.\nСупер-падение: в воздухе смотри вниз и присядь.\nЯрость (оглушение): сделай насмешку, когда Счетчик Ярости полон."	// Russian
@@ -274,6 +275,14 @@ Note: Not all boss settings need to be in the config
 	"sound_telefraged"	// When someone teleports into the boss
 	{
 		"1"		"saxton_hale/saxton_hale_responce_telefrag.wav"
+	}
+	"catch_phrase"	// Played instead of a voiceline
+	{
+	}
+	"catch_replace"	// Replaces a voiceline
+	{
+		"1"		""
+		"vo1"		""
 	}
 	"sound_intromusic"	// Played instantly in round setup
 	{
