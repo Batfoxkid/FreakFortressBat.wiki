@@ -25,6 +25,17 @@ Played whenever the boss teleported into from someone using a Engineer's telepor
 		"1"	"saxton_hale/saxton_hale_responce_telefrag.wav"
 	}
 ```
+## Voiceline Replace | catch_replace
+Replaces a class voiceline played by the player with a custom one:
+```
+	"catch_replace" // Replaces a voiceline
+	{
+		"1"	"freak_fortress_2/cavejohnson_gff/lemons.mp3"
+		"vo1"	"vo/soldier_medic01.mp3"
+		"2"	"freak_fortress_2/cavejohnson_gff/medic.mp3"
+		"vo2"	"vo/soldier_medic02.mp3"
+	}
+```
 ## Intro Music | sound_intromusic
 Played right away when the round setup starts:
 ```
