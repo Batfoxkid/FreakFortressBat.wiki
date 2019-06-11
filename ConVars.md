@@ -1,12 +1,22 @@
 This edit adjusts cvars every now and then so updating might be a pain. [This](https://forums.alliedmods.net/showthread.php?t=188756 "[ANY] Cvar Configs Updater (1.4) [05-May-2018]") plugin may help. But I'll make sure to note a cvar addition or change in releases. Note that everything will be in cfg/sourcemod/FreakFortress2.cfg so make sure you save a backup when you update the plugin so the new version can generate any new cvars. Cvars are in ABC order, use Find (Ctrl + F) to search cvars.
 
-## Removed ConVars:
-### First Round | `ff2_first_round -1`
-This also has been removed due to it being deprecated for quite some time now.
+# Removed ConVars:
+### Companion Toggle | `ff2_companion_toggle 1`
+This was never added but instead was ff2_boss_companion for Unofficial FF2.
 
-## Adjusted ConVars:
+### First Round | `ff2_first_round -1`
+This has been removed due to it being deprecated for quite some time now.
+
+### Updater | `ff2_updater 1`
+Updater support is removed due to errors and Updater being discontinued.
+
+
+# Adjusted ConVars:
 ### Caber Detonations | `ff2_caber_detonations 1`
 This has been adjusted due to the change in how the Ullapool Caber works, a one-shot high-damage explosion. If this is increased to detonate multiple times, the damage is also reduced accordingly.
+
+### Countdown Players | `ff2_countdown_players 1`
+Allowed a decimal for a players alive to players in total.
 
 ### Short Circuit Stun | `ff2_circuit_stun 0`
 Short Circuit Stun is off by default due to the overwhelming power of it. Instead the Short Circuit has a slow effect via attributes.
@@ -14,19 +24,26 @@ Short Circuit Stun is off by default due to the overwhelming power of it. Instea
 ### Eureka Effect | `ff2_enable_eureka 0`
 The Eureka Effect ConVar has been adjusted to when it's disabled, a Eureka Effect without the reload teleport attribute is spawned. Weapon config will override the cvar.
 
+### Health Bar | `ff2_health_bar 1`
+Allowed an option for the health bar to show total health in total rather than health of their current life.
+
 ### Last Player Glow | `ff2_last_player_glow 1`
-Allowed to select how many players left before outlining everyone rather then last player or not.
+Allowed to select how many players left before outlining everyone rather then last player or not, can be a decimal for a players alive to players in total.
 
 ### Old Jump | `ff2_oldjump 1`
 Enabled by default due to how the popular [Dynamic Defaults](https://forums.alliedmods.net/showthread.php?t=258090 "[FF2] [Abilities] Dynamic Defaults v1.3.2 (many new adds!)") runs.
 
-### Control Point Alive & Countdown Players | `ff2_point_alive 5` `ff2_countdown_players 1`
-Maximum value allowed is 34 players. (32 being max players allowed in TF2 plus console/TVs)
+### Control Point Alive | `ff2_point_alive 0.2`
+Adjusted default amount and allowed a decimal for a players alive to players in total.
 
 ### Control Point Type | `ff2_point_type 0`
 Allowed to select both ff2_point_time and ff2_point_alive.
 
-## Added ConVars:
+### Replace Disconnected Boss | `ff2_replace_disconnected_boss 0`
+Default value is disabled because taking the disconnected player's boss selection instead of their own.
+
+
+# Added ConVars:
 ### Advanced Music | `ff2_advanced_music 1`
 Enable or disable advanced music menu and commands.
 
@@ -51,11 +68,17 @@ Log Format:
 ### Boss Selection | `ff2_boss_select 1`
 If anyone is allowed to use the boss menu. If this is turned off, players with or without permission can't access.
 
+### Skip a Turn | `ff2_boss_skip 0`
+Adds an option for players to subtract their queue points by 10 if they have over 10 queue points, mainly for skipping being the boss by a turn.
+
 ### Boss Toogle | `ff2_boss_toggle 1`
 If anyone is allowed to toggle disabling or enabling being the boss. If this is turned off, players will be forced to play. (Except reseting queue points still accessible.)
 
 ### Boss Toggle Message | `ff2_boss_toggle_delay 45`
 The time in seconds to ask new players about setting being the boss on or off from the start of the round.
+
+### Boss vs Boss | `ff2_boss_vs_boss 0`
+Highly experimental alternative gamemode. It's not recommended turning on this ConVar on a live server. The ConVar determines the chance out of 100 will the game uses bosses on both teams with even amount of players on each side.
 
 ### Bot Raging | `ff2_bot_rage 1`
 Sets whether to make the bot use it's rage is at 100%.
@@ -103,6 +126,8 @@ Allows the boss to heal itself or by other players:
 2 - Only by other players
 3 - Allow all sources
 ```
+### Look HUD | `ff2_hud_aiming 0`
+Show your teammates stats by looking at them while alive. ConVar determines how close the player needs to be to see their stats, setting to -1 means no range limit while 0 disables the feature completely.
 
 ### Healing HUD | `ff2_hud_heal 0`
 Show healing done towards teammates (not overheal) in the damage counter HUD. This will not appear until the player has healed a single point unless it's set to 2. This also includes whoever your currently spectating.
@@ -116,7 +141,7 @@ Show StatTrak statistics to the player's HUD.
  2 - Client can see and the spectating player's stats
 ```
 
-### Low Player Count Stabs | `ff2_low_stab 0`
+### Low Player Count Stabs | `ff2_low_stab 1`
 Increase the damage of backstabs, market gardens, and ullapool caber explosions when there's low amount of players on the server.
 
 ### Server Name Change | `ff2_name_change 0`
@@ -161,6 +186,9 @@ Allow Spies to sap bosses and/or minions:
 ### Sapper Cooldown | `ff2_sapper_cooldown 500`
 Amount of damage the Spy needs to deal in order to use his sapper again.
 
+### Sapper Starting | `ff2_sapper_starting 0`
+Amount of damage the Spy needs to deal in order to use his sapper the first time.
+
 ### Boss Self-Knockback | `ff2_selfknockback 0`
 This allows bosses to be able to rocket jump, grenade jump, or receive any kind of knockback done by their own weapons. The boss can't be hurt by itself unless the damage will kill the boss.
 
@@ -186,11 +214,14 @@ How much time before the Sniper can swing his melee again. Setting this to zero 
 ### Sniper Wall Climb Damage | `ff2_sniper_climb_dmg 15.0`
 How much damage is taken/required to wall climb. This is affected by Bushwaka's damage vulnerability and the Tribalman's Shiv bleed.
 
-### Sniper Rifle Damage | `ff2_sniper_dmg 2.5`
+### Sniper Rifle Damage | `ff2_sniper_dmg 2.0`
 This shows how much damage is multiplied towards the Sniper Rifle while not being mini-crit or crit boosted.
 
-### Sniper Rifle Mini-Crit Damage | `ff2_sniper_dmg_mini 2.1`
+### Sniper Rifle Mini-Crit Damage | `ff2_sniper_dmg_mini 2.0`
 Basically the same thing but when the Sniper Rifle is being mini-crit boosted.
+
+### Solo Rage Shaming | `ff2_solo_shame 0`
+Insult the boss when he stuns only one player during a rage with ffbat_defaults subplugin.
 
 ### Song Info | `ff2_song_info 0`
 ```sourcepawn
@@ -213,7 +244,7 @@ Basically the same thing but when the Sniper Rifle is being mini-crit boosted.
 Required amount of players to add/save stats to player's statistics.
 
 ### Game Description | `ff2_steam_tools 1`
-Enable or disable showing the `Freak Fortress 2 (Unofficial 1.X.X)` using Steam Tools if available.
+Enable or disable showing the `Freak Fortress 2 (Unofficial 1.X.X)` or `Freak Fortress 2 x10 (Unofficial 1.X.X)` using Steam Tools if available.
 
 ### Strange Weapon | `ff2_strangewep 1`
 Enable or disable weapons having a strange score, however boss weapons with a defined rank will ignore this cvar.
@@ -227,7 +258,7 @@ Sets to show the ghost icon instead of the killstreak icon instead. "ghost" sett
 ### Message Texts | `ff2_text_msg 0`
 Sets to use annotations or game_text_tf entities as a replacement to hint texts. 1 for annotations, 2 for game_text_tf entities.
 
-### Name Texts | `ff2_text_names 0`
+### Name Texts | `ff2_text_names 1`
 Sets to show the attacker's and victim's name in message texts. Will show player name if it is a player and the boss name if the player is the boss.
 
 ### Theme | `ff2_theme 0`
@@ -244,6 +275,9 @@ ConVar | Boss Setting
   7    |   0, 1, 2, 3
   8    |   0, 4
 ```
+
+### TF2x10 Bosses | `ff2_times_ten 5.0`
+The amount to multiply boss health and ragedamage when TF2x10 is enabled. Backstab, Market Garden, and Ullapool Caber damage is also nerfed by this much.
 
 ### Triple Damage | `ff2_triplewep 1`
 **No, this is not the +210% damage bonus,** this enables/disables extra damage dealt to players when initial damage is lower than 160. This is shown in Bats, Knifes, other ranged weapons, and setting a damage penalty too low. This is enabled by default due to many public bosses already adjusting to this, `"triple"` to set per-boss.
