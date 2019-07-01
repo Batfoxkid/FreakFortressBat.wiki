@@ -62,5 +62,8 @@ Sets the countdown timer settings also similar to the ConVars.
 3 - Can sap both
 ```
 
-### Custom Icon | `"icon"  ## "leaderboard_streak"`
+### Custom Icon | `"icon"  "leaderboard_streak"`
 `"icon"` sets the boss's own icon in game_text_tf entities if it's being used. Not for servers who have this disabled or multi-bosses.
+
+### Multi-Language Names | `"name_"`
+This allows you to set the name of a boss in a specific languages, this will show to players who game's are in the specific language, otherwise it will default to server's language, then `"name"` if also unavailable. `"name"` is still required for bosses for things such as natives.
