@@ -124,6 +124,9 @@ Toggle whether to insult bosses for solo raging (through new stun) a player. Giv
 ### Teleport to Spawn:
 Adds the ability to teleport the boss to spawn when they touch or fall into a hazard. Formatting is similar to [maps.cfg](https://github.com/Batfoxkid/FreakFortressBat/blob/master/addons/sourcemod/data/freak_fortress_2/maps.cfg "FreakFortressBat/maps.cfg at master · Batfoxkid/FreakFortressBat") and [doors.cfg](https://github.com/Batfoxkid/FreakFortressBat/blob/master/addons/sourcemod/data/freak_fortress_2/doors.cfg "FreakFortressBat/doors.cfg at master · Batfoxkid/FreakFortressBat")
 
+### Teammate Statistics:
+Allows to view teammate's damage (or other stats) as if spectating them. ConVar can limit the range of viewing teammate stats.
+
 ### Experimental Boss vs Boss:
 An highly work-in-progress alternative gamemode where the teams are evened and both teams have a boss(es). It is not recommended using this feature on a public server.
 
