@@ -25,7 +25,7 @@ Official FF2 already blocks bosses with `"blocked"`. This edit also blocks bosse
 Max number of abilities is increased from 14 to 64. **The numbers are not accurate and I do not recommend going even half way near the limit.**
 
 ### Fork-Only Bosses:
-Allows bosses when their `"version"` is set to 99. This is used for bosses who only operate correctly under this fork. Official FF2 versions will block bosses with this, so only use it for bosses who are dependent on what the fork has.
+Allows bosses when their `"version"` is set to 99. This is used for bosses who only operate correctly under this fork. Official FF2 versions will block bosses with this, so only use it for bosses who are dependent on what the fork has. You can also specify a specific fork version through `"fversion"`, `"fversion_minor"`, and `"fversion_stable"`.
 
 ### No First-Round Bosses:
 Allows blocking bosses from being played during the first round of FF2. This helps when some bosses may have bugs when their played in the first round. `"nofirst"` blocks bosses from being selected by random or the boss selection menu during arena rounds.
@@ -43,7 +43,7 @@ Allows bosses to have a different way of using their rage by adjusting the minim
 Allows bosses to adjust the control point and countdown timer settings, similar to cvars. (Of course this will not be companion compatible due to the nature of this.) `"pointtype"`, `"pointdelay"`, `"pointalive"`, `"pointtime"`, `"countdownhealth"`, `"countdownalive"`, `"countdowntime"`, `"countdownovertime"` respectively.
 
 ### Cosmetic Boss Weapon Options:
-Adds many settings for boss weapons, including the color, alpha, and world models. `"red"`, `"blue"`, `"green"`, `"alpha"`, `"worldmodel"`, `"pyrovision"`, `"halloweenvision"`, and `"romevision"`.
+Adds many settings for boss weapons, including the color, alpha, and world model. `"red"`, `"blue"`, `"green"`, `"alpha"`, `"worldmodel".
 
 ### Override Base Attributes:
 Includes an option to `"override"` the base attributes that FF2 gives, such as the damage bonus and capture rate. `"override"` will also remove the strange rank unless `"rank"` is defined. 
@@ -122,4 +122,10 @@ Merged all the default subplugins into one. Also adds extra options for bosses s
 Toggle whether to insult bosses for solo raging (through new stun) a player. Gives a similar Pokémon styled message, resulting in either being "Super Effective" or "Not Very Effective".
 
 ### Teleport to Spawn:
-Adds the ability to teleport the boss to spawn when they touch or fall into a hazard. Formatting is similar to [maps.cfg](https://github.com/Batfoxkid/FreakFortressBat/blob/master/addons/sourcemod/data/freak_fortress_2/maps.cfg "FreakFortressBat/maps.cfg at master · Batfoxkid/FreakFortressBat") and [doors.cfg](https://github.com/Batfoxkid/FreakFortressBat/blob/master/addons/sourcemod/data/freak_fortress_2/doors.cfg "FreakFortressBat/doors.cfg at master · Batfoxkid/FreakFortressBat") 
+Adds the ability to teleport the boss to spawn when they touch or fall into a hazard. Formatting is similar to [maps.cfg](https://github.com/Batfoxkid/FreakFortressBat/blob/master/addons/sourcemod/data/freak_fortress_2/maps.cfg "FreakFortressBat/maps.cfg at master · Batfoxkid/FreakFortressBat") and [doors.cfg](https://github.com/Batfoxkid/FreakFortressBat/blob/master/addons/sourcemod/data/freak_fortress_2/doors.cfg "FreakFortressBat/doors.cfg at master · Batfoxkid/FreakFortressBat")
+
+### Experimental Boss vs Boss:
+An highly work-in-progress alternative gamemode where the teams are evened and both teams have a boss(es). It is not recommended using this feature on a public server.
+
+### Spy Disguises:
+When a Spy disguises as a boss, his model will be the same as the boss towards the boss team while keeping the normal disguised model towards the merc team. The Spy will also copy the same voicelines via `catch_phrase`, `sound_block_vo`, etc. This uses romevision and standard vision so it may effect other plugins that uses different visions.
