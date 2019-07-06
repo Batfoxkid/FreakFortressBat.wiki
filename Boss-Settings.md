@@ -2,7 +2,7 @@
 ### Ragedamage | `"ragedamage"  "1900"`
 Added an option to adjust `"ragedamage"` with a formula, similar to how `"health_formula"` works, or the option to apply infinite rage by setting it to 1 or disable the HUD and raging completely by setting it to -1.
 
-### Max Health Speed | `"maxspeed"  "340"`
+### Minimum Speed | `"maxspeed"  "340"`
 Added an option to freeze the boss in place by setting it to 0 or -1 to disable FF2's speed management entirely.
 
 ## Added Settings:
@@ -53,7 +53,7 @@ Sets the control point settings similar to the ConVars.
 ### Countdown Health, Alive, Time | `"countdownhealth"` `"countdownalive"` `"countdowntime"`
 Sets the countdown timer settings also similar to the ConVars.
 
-### Custom Icon | `"sapper"`
+### Sappable | `"sapper"`
 `"sapper"` sets whether Spy sappers can stun the boss and/or minions when used:
 ```sourcepawn
 0 - Disable
