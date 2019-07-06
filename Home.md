@@ -9,9 +9,6 @@ Adds a `"crit"` setting for bosses if they can random crit. This allows the abil
 ### Self-Knockback:
 Adds the option to allow bosses to take knockback from their own weapons like the Rocket Launcher. To enable, set ff2_selfknockback to 1 or `"knockback" "1"` on a boss. The boss can not hurt itself through this, however it can kill himself if the damage is higher than it's current health.
 
-### No First Round:
-Adds a `"nofirst"` setting for bosses if they can be chosen while in arena rounds. This helps some bosses who may not work correctly during the first round of FF2.
-
 ### Strange Rank:
 The edit applies a random strange rank to the boss's weapon. This feature is may not work 100% right and always give Hale's Own rank. You can set the strange rank by `"rank"` in the boss's weapon. The different rank names are shown [here](https://wiki.teamfortress.com/wiki/Strange#Ranks "Strange-Ranks"). However non-damaging weapons aren't supported yet.
 
