@@ -30,7 +30,7 @@ Allows blocking bosses from being played during the first round of FF2. This hel
 ### Ragedamage Options:
 Adds two settings to `"ragedamage"`, infinite rage by having `"ragedamage "0"` and disabled rage and HUD by having `"ragedamage "-1"`
 
-### Max Health Speed Options:
+### Boss Speed Options:
 Adds two more settings to `"maxspeed"`, frozen in place by having `"maxspeed "0"` and not having FF2 manage the speed by `"maxspeed" "-1"`
 
 ### Rage Minimum, Maximum, and Mode:
