@@ -86,7 +86,7 @@ Determines how many bosses are chosen for each side in Boss vs Boss mode. Compan
 ### Merc vs Merc | `ff2_boss_vs_boss_damage 1.0`
 Determines the multiplier of damage dealt between non-bosses in Boss vs Boss mode.
 
-### Boss vs Boss Lose Condition | `ff2_boss_vs_boss_lose 1`
+### Boss vs Boss Lose Condition | `ff2_boss_vs_boss_lose 0`
 Sets how the round will end during a Boss vs Boss mode.
 ```sourcepawn
 0 - All of a team dies (Standard Arena)
