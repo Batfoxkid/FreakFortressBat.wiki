@@ -68,7 +68,7 @@ Sets the countdown timer settings also similar to the ConVars.
 ### Multi-Language Names | `"name_"`
 This allows you to set the name of a boss in a specific languages (similar to `"description_"`), this will show to players who game's are in the specific language, otherwise it will default to server's language, then `"name"` if also unavailable. `"name"` is still required for bosses for things such as natives.
 
-### Boss Team | `"bossteam"`
+### Boss Team | `"bossteam" "0"`
 Allows to assign a boss to a specific team and mercenaries too. If Boss vs Boss mode is enabled, the boss will be forced to that team if unoccupied. This might not work correctly whilst in Boss vs Boss mode and using an outside boss selection plugin.
 ```sourcepawn
 0 - Server Default
@@ -77,5 +77,5 @@ Allows to assign a boss to a specific team and mercenaries too. If Boss vs Boss 
 3 - Only BLU Team
 ```
 
-### No Boss vs Boss | `"noversus"`
+### No Boss vs Boss | `"noversus" "0"`
 Blocks or prevents a boss in Boss vs Boss mode. Setting to 1 blocks the boss from being assigned to the defined "BossTeam" which helps plugins who use the native. Setting to 2 blocks the boss from being played at all while Boss vs Boss is in use. These settings might not work if your using an outside boss selection plugin.
