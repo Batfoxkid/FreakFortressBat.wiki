@@ -124,8 +124,8 @@ Adds the ability to teleport the boss to spawn when they touch or fall into a ha
 ### Teammate Statistics:
 Allows to view teammate's damage (or other stats) as if spectating them. ConVar can limit the range of viewing teammate stats.
 
-### Experimental Boss vs Boss:
-An highly work-in-progress alternative gamemode where the teams are evened and both teams have a boss(es). It is not recommended using this feature on a public server.
+### Boss vs Boss Mode:
+A new alternative gamemode where the teams are evened and both teams have a boss(es). There is many settings to this such as the chance of the mode appearing, how many bosses, mercs fight mercs, etc. There is many compatibly problems with this mode because of subplugins using BossTeam natives or just hardcoding BLU team as the boss team. This also introduces some settings to help boss compatibility with this mode such as forcing the boss's team to maintain a working subplugin.
 
 ### Spy Disguises:
 When a Spy disguises as a boss, his model will be the same as the boss towards the boss team while keeping the normal disguised model towards the merc team. The Spy will also copy the same voicelines via `catch_phrase`, `sound_block_vo`, etc. This uses romevision and standard vision so it may effect other plugins that uses different visions.
