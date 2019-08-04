@@ -78,7 +78,24 @@ If anyone is allowed to toggle disabling or enabling being the boss. If this is 
 The time in seconds to ask new players about setting being the boss on or off from the start of the round.
 
 ### Boss vs Boss | `ff2_boss_vs_boss 0`
-Highly experimental alternative gamemode. It's not recommended turning on this ConVar on a live server. The ConVar determines the chance out of 100 will the game uses bosses on both teams with even amount of players on each side.
+The new alternative gamemode. The ConVar determines the chance out of 100 will the game uses bosses on both teams with even amount of players on each side. This also enables some settings and natives to go along with this, such as the ConVars below:
+
+### Bosses vs Bosses | `ff2_boss_vs_boss_count 1`
+Determines how many bosses are chosen for each side in Boss vs Boss mode. Companions are not counted for.
+
+### Merc vs Merc | `ff2_boss_vs_boss_damage 1.0`
+Determines the multiplier of damage dealt between non-bosses in Boss vs Boss mode.
+
+### Boss vs Boss Lose Condition | `ff2_boss_vs_boss_lose 1`
+Sets how the round will end during a Boss vs Boss mode.
+```sourcepawn
+0 - All of a team dies (Standard Arena)
+1 - All of a team's bosses dies
+2 - All of a team's non-bosses dies
+```
+
+### Boss vs Boss StatTrak | `ff2_boss_vs_boss_stats 0`
+Determines if StatTrak will be counted during a Boss vs Boss round.
 
 ### Bot Raging | `ff2_bot_rage 1`
 Sets whether to make the bot use it's rage is at 100%.
