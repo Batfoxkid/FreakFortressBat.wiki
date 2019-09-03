@@ -7,7 +7,7 @@ Version:	0.5.0
 ```
 ***
 # Rages
-Usually activated by arg0 being 0 (rage) or -1 (lifeloss). Being a one-time affect not usually compatible with other ability slots.
+Usually activated by the slot being 0 (rage) or -1 (lifeloss). Being a one-time affect not usually compatible with other ability slots.
 
 ## Christian Brutal Sniper Bow Rage
 0. Ability slot
