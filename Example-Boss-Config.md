@@ -16,7 +16,7 @@ Note: Not all boss settings need to be in the config
 	"ragedamage"		"(253.6+n)*((n-1)^0.6127)+1444"	// Damage taken for full rage based on player count
 	"blocked"		"0"	// Playable/Not A Companion
 	"hidden"		"0"	// Visible selection
-	"triple"		"1"	// Would not matter in this boss
+	"triple"		"0"	// Would not matter in this boss, damage never falls below 160
 	"crits"			"1"	// Can random crit
 	"knockback"		"0"	// Would also not matter in this boss, no ability for weapon jumps
 	"donator"		"0"	// No Donator permission needed
