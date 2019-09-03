@@ -18,6 +18,9 @@ Opens up a menu with options to turn on or off being in the boss queue. Only usa
 ### Toggle Menu | ff2_companion, ff2companion, hale_companion, halecompanion | No Flags
 Opens up a menu with options to turn on or off being in a companion. Only usable if ff2_boss_companion is enabled.
 
+### HUD Menu | ff2_hud, ff2hud, hale_hud, halehud | No Flags
+Opens up a menu with options to turn on or off specific parts of FF2's HUD or messages.
+
 ### Reload Charset | ff2_reloadcharset | Rcon Flag
 Reloads the boss pack. Simple.
 
@@ -34,19 +37,19 @@ Reloads the boss pack, doors.cfg, and weapons.cfg. You get the idea.
 Reloads FF2 itself. However I recommend not using this as it can cause some weird effects for the duration of the map. Like custom weapons breaking, Sniper Rifle damage straight and no outline, glitched music, etc.
 
 ### Set Rage | ff2_setrage, hale_setrage | Cheats Flag
-_Sets_ the rage of a boss player. Turns of StatTrak for the round when used.
+_Sets_ the rage of a boss player. Turns off StatTrak for the round when used.
 
 ### Add Rage | ff2_addrage, hale_addrage | Cheats Flag
-_Adds_ the rage of a boss player. Turns of StatTrak for the round when used.
+_Adds_ the rage of a boss player. Turns off StatTrak for the round when used.
 
 ### Set Infinite Rage | ff2_setinfiniterage, hale_setinfiniterage | Cheats Flag
-Sets the rage of a boss player to 100% every 100 ms. Turns of StatTrak for the round when turned on.
+Sets the rage of a boss player to 100% every 100 ms. Turns off StatTrak for the round when turned on.
 
-### ff2_setcharge, hale_setcharge | Cheats Flag
-_Sets_ the charge of a boss's slot. Turns of StatTrak for the round when used.
+### Set Charge | ff2_setcharge, hale_setcharge | Cheats Flag
+_Sets_ the charge of a boss's slot. Turns off StatTrak for the round when used.
 
-### ff2_addcharge, hale_addcharge | Cheats Flag
-_Adds_ the charge of a boss's slot. Turns of StatTrak for the round when used.
+### Add Charge | ff2_addcharge, hale_addcharge | Cheats Flag
+_Adds_ the charge of a boss's slot. Turns off StatTrak for the round when used.
 
 ### Skip Song | ff2_skipsong, ff2skipsong, hale_skipsong, haleskipsong | No Flags
 Plays a different boss theme. Only usable if ff2_advanced_music is enabled. Works the same as Shuffle Song if the boss only has one theme.
@@ -56,3 +59,6 @@ Replay the boss theme or another theme. Only usable if ff2_advanced_music is ena
 
 ### Track List | ff2_tracklist, ff2tracklist, hale_tracklist, haletracklist | No Flags
 Opens a menu listing boss songs. Only usable if ff2_advanced_music and ff2_song_info is enabled.
+
+### Make Boss | ff2_makeboss, hale_makeboss | Cheats Flag
+Makes a target to become a boss. There's also args to set their team, what kind of a boss, and boss index. Turns off StatTrak for the round when used.
