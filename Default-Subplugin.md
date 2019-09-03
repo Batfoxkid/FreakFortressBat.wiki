@@ -175,9 +175,9 @@ Big Bonk	0x000a
 2. Duration of overlay
 ```sourcepawn
 "name"		"rage_overlay"
-"slot"		"0"	// Ability Slot	Slot Integers			
-"overlay"	""	// Overlay	Partial Filepath Strings	
-"duration"	"6.0"	// Duration	Positive Float			6.0
+"slot"		"0"	// 0	Ability Slot	Slot Integers			
+"overlay"	""	// 1	Overlay	Partial Filepath Strings	
+"duration"	"6.0"	// 2	Duration	Positive Float			6.0
 "plugin_name"	"ffbat_defaults"
 ```
 
