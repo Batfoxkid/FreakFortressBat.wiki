@@ -129,3 +129,6 @@ A new alternative gamemode where the teams are evened and both teams have a boss
 
 ### Spy Disguises:
 When a Spy disguises as a boss, his model will be the same as the boss towards the boss team while keeping the normal disguised model towards the merc team. The Spy will also copy the same voicelines via `catch_phrase`, `sound_block_vo`, etc. This uses romevision and standard vision so it may effect other plugins that uses different visions.
+
+### HUD Toggle:
+Players are able to toggle certain HUD elements that are shown by FF2. This includes the damage/StatTrak counter, Shield HP/Ubercharge/Sapper/Dead Ringer extras, Backstabs/Goomba/Garden/Caber messages, countdown timer, and boss health.
