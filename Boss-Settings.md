@@ -5,6 +5,9 @@ Added an option to adjust `"ragedamage"` with a formula, similar to how `"health
 ### Minimum Speed | `"maxspeed"  "340"`
 Added an option to freeze the boss in place by setting it to 0 or -1 to disable FF2's speed management entirely.
 
+### Boss Version | `"version"  "1"`
+When set to 99, it prevents the boss from being loaded in on non-Unofficial versions of FF2.
+
 ## Added Settings:
 ### Triple Damage | `"triple"`
 You can choose to enable or disable triple damage when initial damage is lower than 160, which was FF2's "Hidden" feature for Bats, Knifes, and other weapons. A simple `"triple" "#"` with # being 1 or 0 toggling on or off. However this is not needed all the time because default is whatever ff2_tripledmg is set to, but this is recommend when making a public boss to set triple on due to official FF2 always having this on without an option to turn off.
@@ -28,9 +31,6 @@ Overrides
 
 ### No First Round | `"nofirst"  "0"`
 `"nofirst"` setting helps some bosses who may have problems or may not work as intended during the first round of FF2. This prevents the boss being selected or by random during arena rounds.
-
-### Fork-Only Boss | `"version"  "1"`
-`"version"` setting allows `"99"` to be played. This is for bosses who only operate correctly under this fork and using `"version"` setting because official FF2 uses it already to defer between FF2 1.10.X and 2.0.
 
 ### Rage Minimum | `"ragemin"  "100"`
 `"ragemin"` sets the required amount of rage to activate the 'RAGE' ability.
@@ -79,3 +79,6 @@ Allows to assign a boss to a specific team and mercenaries too. If Boss vs Boss 
 
 ### No Boss vs Boss | `"noversus" "0"`
 Blocks or prevents a boss in Boss vs Boss mode. Setting to 1 blocks the boss from being assigned to the defined "BossTeam" which helps plugins who use the native. Setting to 2 blocks the boss from being played at all while Boss vs Boss is in use. These settings might not work if your using an outside boss selection plugin.
+
+### Boss Version | `"fversion"` `"fversion_minor"` `"fversion_stable"`
+Similar to `"version"`, `"version_minor"`, and `"version_stable"` but corresponding to the Unofficial's version.
