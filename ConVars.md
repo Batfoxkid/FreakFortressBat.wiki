@@ -84,7 +84,7 @@ The new alternative gamemode. The ConVar determines the chance out of 100 will t
 Determines how many bosses are chosen for each side in Boss vs Boss mode. Companions are not counted for.
 
 ### Merc vs Merc | `ff2_boss_vs_boss_damage 1.0`
-Determines the multiplier of damage dealt between non-bosses in Boss vs Boss mode.
+Determines the multiplier of damage dealt between non-bosses in Boss vs Boss mode while each team as an alive boss.
 
 ### Boss vs Boss Lose Condition | `ff2_boss_vs_boss_lose 0`
 Sets how the round will end during a Boss vs Boss mode.
