@@ -3,7 +3,7 @@ Plugin:		ffbat_defaults
 Name:		Unofficial Freak Fortress 2: New Defaults
 Author:		Many many people
 Description:	FF2: Combined subplugin of default abilties
-Version:	0.3.2
+Version:	0.5.0
 ```
 ***
 # Rages
@@ -21,26 +21,31 @@ Usually activated by arg0 being 0 (rage) or -1 (lifeloss). Being a one-time affe
 8. Weapon quality
 9. Set as active weapon
 ```sourcepawn
-	"name"		"rage_cbs_bowrage"
-	"arg0"		"0"							// Ability Slot		Slot Integers		0
-	"arg1"		"2 ; 3.0 ; 6 ; 0.5 ; 37 ; 0.0 ; 214 ; 333 ; 280 ; 19"	// Weapon Attributes	Attribute Strings	2 ; 3.0 ; 6 ; 0.5 ; 37 ; 0.0 ; 214 ; 333 ; 280 ; 19
-	"arg2"		"9"							// Max Ammo		Positive Integers	9
-	"arg3"		"1.0"							// Ammo	Per Player	Positive Floats		1.0
-	"arg4"		"1"							// Max Clip		Positive Integers	1
-	"arg5"		"tf_weapon_compound_bow"				// Weapon Classname	Classname Strings	tf_weapon_compound_bow
-	"arg6"		"1005"							// Weapon Index		Weapon Index Integers	1005
-	"arg7"		"101"							// Weapon Level		Positive Integers	101
-	"arg8"		"5"							// Weapon Quality	Weapon Quality Integers	5
-	"arg9"		"0"							// Set Active Weapon	Bool Integers		1
-	"plugin_name"	"ffbat_defaults"
+"name"		"rage_cbs_bowrage"
+"slot"		"0"							// 0	Ability Slot		Slot Integers		
+"attributes"	"2 ; 3.0 ; 6 ; 0.5 ; 37 ; 0.0 ; 214 ; 333 ; 280 ; 19"	// 1	Weapon Attributes	Attribute Strings	2 ; 3.0 ; 6 ; 0.5 ; 37 ; 0.0 ; 214 ; 333 ; 280 ; 19
+"max"		"9"							// 2	Max Ammo		Positive Integers	9
+"ammo"		"1.0"							// 3	Ammo Per Player		Positive Floats		1.0
+"clip"		"1"							// 4	Max Clip		Positive Integers	1
+"classname"	"tf_weapon_compound_bow"				// 5	Weapon Classname	Classname Strings	tf_weapon_compound_bow
+"index"		"1005"							// 6	Weapon Index		Weapon Index Integers	1005
+"level"		"101"							// 7	Weapon Level		Positive Integers	101
+"quality"	"5"							// 8	Weapon Quality		Weapon Quality Integers	5
+"switch"	"1"							// 9	Set Active Weapon	Bool Integers		1
+"plugin_name"	"ffbat_defaults"
 ```
 
 ## Clone Attack
 0. Ability slot
 1. Clones use a custom model
-2. Clones use a weapon
+2. Weapons upon spawning
+```c#
+0 - No Weapons
+1 - Only Defined Weapon
+2 - Their Loadout
+```
 3. Use a different playermodel than boss's model
-4. Clone's class
+4. Clone's class (Default is boss's class)
 5. How many clones per players alive (eg. `3.0 * 4 Alive = Up to 12 Clones`) 0.0 will spawn all dead players
 6. Weapon classname
 7. Weapon index
@@ -50,31 +55,41 @@ Usually activated by arg0 being 0 (rage) or -1 (lifeloss). Being a one-time affe
 11. Health formula (Same as boss formula, n uses players alive) Blank, uses Clone's class max health
 12. Slay minions if the boss dies
 ```sourcepawn
-	"name"		"rage_cloneattack"
-	"arg0"		"0"			// Ability Slot		Slot Integers		0
-	"arg1"		"1"			// Custom Model		Bool Integers		1
-	"arg2"		"1"			// Weapon Mode		Bool Integers		1
-	"arg3"		""			// Player Model		Full Filepath Strings	model
-	"arg4"		""			// Player Class		Classtype Integers	class
-	"arg5"		"0.0"			// Spawn Ratio		Positive Floats		0.0
-	"arg6"		"tf_weapon_bottle"	// Weapon Classname	Classname Strings	tf_weapon_bottle
-	"arg7"		"191"			// Weapon Index		Weapon Index Integers	191
-	"arg8"		"68 ; -1 ; 214 ; 55"	// Weapon Attributes	Attribute Strings	68 ; -1 ; 214 ; 55
-	"arg9"		""			// Weapon Ammo		Positive Integers	-1
-	"arg10"		""			// Weapon Clip		Positive Integers	-1
-	"arg11"		""			// Health Formula	Health Formula		
-	"arg12"		"1"			// Boss Death Kills	Bool Integers		1
-	"plugin_name"	"ffbat_defaults"
+"name"		"rage_cloneattack"
+"slot"		"0"			// 0	Ability Slot		Slot Integers		
+"usemodel"	"1"			// 1	Custom Model		Bool Integers		1
+"weaponmode"	"2"			// 2	Weapon Mode		Integers		2
+"model"		""			// 3	Player Model		Full Filepath Strings	model
+"class"		""			// 4	Player Class		Classtype Integers	class
+"ratio"		"0.0"			// 5	Spawn Ratio		Positive Floats		0.0
+"classname"	"tf_weapon_bottle"	// 6	Weapon Classname	Classname Strings	tf_weapon_bottle
+"index"		"191"			// 7	Weapon Index		Weapon Index Integers	191
+"attributes"	"68 ; -1 ; 214 ; 55"	// 8	Weapon Attributes	Attribute Strings	68 ; -1 ; 214 ; 55
+"ammo"		""			// 9	Weapon Ammo		Positive Integers	-1
+"clip"		""			// 10	Weapon Clip		Positive Integers	-1
+"health"	""			// 11	Health Formula		Health Formula		
+"slay_on_death"	"1"			// 12	Boss Death Kills	Bool Integers		1
+"plugin_name"	"ffbat_defaults"
 ```
 
 ## Explosive Dance
 0. Ability slot
-1. Sound effect played when used (not a global sound)
+1. Local sound effect played when used
+2. Delay between explosions
+3. Amount of explosions before allowing the boss to move again
+4. Damage of explosions
+4. Maximum distance of explosions from the boss
+5. Force the boss to taunt
 ```sourcepawn
-	"name"		"rage_explosive_dance"
-	"arg0"		"0"	// Ability Slot	Slot Integers		0
-	"arg1"		""	// Sound Effect	Filepath Strings	
-	"plugin_name"	"ffbat_defaults"
+"name"		"rage_explosive_dance"
+"slot"		"0"	// 0	Ability Slot	Slot Integers		
+"sound"		""	// 1	Sound Effect	Filepath Strings	
+"delay"		"0.12"	// 2	Delay		Positive Float		0.12
+"count"		"35"	// 3	Amount		Positive Integers	35
+"damage"	"180.0"	// 4	Damage		Any Float		180.0
+"distance"	"350"	// 4	Radius		Positive Integers	350
+"taunt"		"1"	// 5	Force Taunt	Bool Integers		1	
+"plugin_name"	"ffbat_defaults"
 ```
 
 ## Instant Teleport
@@ -103,15 +118,15 @@ Big Bonk	0x000a
 5. Play stun sound effect to player (not applicable to all stuns)
 6. Particle effect on boss
 ```sourcepawn
-	"name"		"rage_instant_teleport"
-	"arg0"		"0"		// Ability Slot		Slot Integers		0
-	"arg1"		"2.0"		// Stun duration	Positive Float		2.0
-	"arg2"		"0"		// Friendly teleport	Bool Integers		0
-	"arg3"		"0x00c0"	// Stun Flags		Flags			TF_STUNFLAGS_GHOSTSCARE|TF_STUNFLAG_NOSOUNDOREFFECT
-	"arg4"		"0.0"		// Slowdown		≤ 1.0 Floats		0.0
-	"arg5"		"1"		// Sound to Player	Bool Integers		1
-	"arg6"		""		// Particle Effect	Particle Strings	
-	"plugin_name"	"ffbat_defaults"
+"name"		"rage_instant_teleport"
+"slot"		"0"		// 0	Ability Slot		Slot Integers		0
+"stun"		"2.0"		// 1	Stun duration		Positive Float		2.0
+"friendly"	"1"		// 2	Friendly teleport	Bool Integers		1
+"flags"		"0x00c0"	// 3	Stun Flags		Flags			0x00c0
+"slowdown"	"0.0"		// 4	Slowdown		Percent Floats		0.0
+"sound"		"1"		// 5	Sound to Player		Bool Integers		1
+"particle"	""		// 6	Particle Effect		Particle Strings	
+"plugin_name"	"ffbat_defaults"
 ```
 
 ## Matrix Attack
@@ -120,12 +135,12 @@ Big Bonk	0x000a
 2. How slow time should be (Do not set to zero)
 3. Time between attacks
 ```sourcepawn
-	"name"		"rage_matrix_attack"
-	"arg0"		"0"	// Ability Slot	Slot Integers	0
-	"arg1"		"1.0"	// Duration	Positive Float	1.0
-	"arg2"		"0.1"	// Timescale	Positive Float	0.1
-	"arg3"		"0.2"	// Attack Delay	Positive Float	0.2
-	"plugin_name"	"ffbat_defaults"
+"name"		"rage_matrix_attack"
+"slot"		"0"	// 0	Ability Slot	Slot Integers	
+"duration"	"1.0"	// 1	Duration	Positive Float	1.0
+"time"		"0.1"	// 2	Timescale	Positive Float	0.1
+"delay"		"0.2"	// 3	Attack Delay	Positive Float	0.2
+"plugin_name"	"ffbat_defaults"
 ```
 
 ## New Weapon
@@ -137,17 +152,21 @@ Big Bonk	0x000a
 5. Weapon ammo
 6. Set as active weapon
 7. Weapon clip
+8. Weapon level
+9. Weapon quality
 ```sourcepawn
-	"name"		"rage_new_weapon"
-	"arg0"		"0"	// Ability Slot		Slot Integers		0
-	"arg1"		""	// Weapon Classname	Classname Strings	
-	"arg2"		"0"	// Weapon Index		Weapon Index Integers	0
-	"arg3"		""	// Weapon Attributes	Attribute Strings	
-	"arg4"		"0"	// Weapon Slot		Weapon Slot Integers	0
-	"arg5"		"0"	// Weapon Ammo		Positive Integers	0
-	"arg6"		"0"	// Set Active Weapon	Bool Integers		0
-	"arg7"		"0"	// Weapon Clip		Positive Integers	0
-	"plugin_name"	"ffbat_defaults"
+"name"		"rage_new_weapon"
+"slot"		"0"	// 0	Ability Slot		Slot Integers		0
+"classname"	""	// 1	Weapon Classname	Classname Strings	
+"index"		"0"	// 2	Weapon Index		Weapon Index Integers	0
+"attribute"	""	// 3	Weapon Attributes	Attribute Strings	
+"weapon_slot"	"0"	// 4	Weapon Slot		Weapon Slot Integers	0
+"ammo"		"0"	// 5	Weapon Ammo		Positive Integers	0
+"switch"	"0"	// 6	Set Active Weapon	Bool Integers		0
+"clip"		"0"	// 7	Weapon Clip		Positive Integers	0
+"level"		"101"	// 8	Weapon Level		Positive Integers	101
+"quality"	"5"	// 9	Weapon Quality		Weapon Quality Integers	5
+"plugin_name"	"ffbat_defaults"
 ```
 
 ## Overlay
@@ -155,17 +174,17 @@ Big Bonk	0x000a
 1. Filepath of overlay (Already includes `materials/`)
 2. Duration of overlay
 ```sourcepawn
-	"name"		"rage_overlay"
-	"arg0"		"0"	// Ability Slot	Slot Integers			0
-	"arg1"		""	// Overlay	Partial Filepath Strings	
-	"arg2"		"6.0"	// Duration	Positive Float			6.0
-	"plugin_name"	"ffbat_defaults"
+"name"		"rage_overlay"
+"slot"		"0"	// Ability Slot	Slot Integers			
+"overlay"	""	// Overlay	Partial Filepath Strings	
+"duration"	"6.0"	// Duration	Positive Float			6.0
+"plugin_name"	"ffbat_defaults"
 ```
 
 ## Stun
 0. Ability slot
 1. Initial duration of stun
-2. Distance of stun
+2. Distance of stun (Default is ragedist)
 3. Stun flags
 ```sourcepawn
 TF_STUNFLAG:
@@ -195,28 +214,28 @@ Big Bonk	0x000a
 12. Additional duration per player stunned (after 1st player)
 13. Duration for stunning only one player
 ```sourcepawn
-	"name"		"rage_stun"
-	"arg0"		"0"		// Ability Slot		Slot Integers		0
-	"arg1"		"5.0"		// Initial Duration	Positive Floats		5.0
-	"arg2"		"-1.0"		// Distance		Positive Floats		ragedist
-	"arg3"		"0x00c0"	// Stun Flags		Flags			TF_STUNFLAGS_GHOSTSCARE|TF_STUNFLAG_NOSOUNDOREFFECT
-	"arg4"		"0.0"		// Slowdown		≤ 1.0 Floats		0.0
-	"arg5"		"1"		// Sound to Boss	Bool Integers		1
-	"arg6"		"yikes_fx"	// Particle Effect	Particle Strings	yikes_fx
-	"arg7"		"0"		// Attack Übers		Flag Integers		0
-	"arg8"		"-1"		// Friendly Fire	Bool Integers		mp_friendlyfire
-	"arg9"		""		// Remove Parachute	Bool Integers		ff2_base_jumper_stun
-	"arg10"		"0.0"		// Delay		Positive Floats		0.0
-	"arg11"		"-1.0"		// Max Duration		Positive Floats		arg1
-	"arg12"		"0.0"		// Add Duration		Any Floats		0.0
-	"arg13"		"-1.0"		// Solo Rage Duration	Positive Floats		arg1
-	"plugin_name"	"ffbat_defaults"
+"name"		"rage_stun"
+"slot"		"0"		// 0	Ability Slot		Slot Integers		
+"duration"	"5.0"		// 1	Initial Duration	Positive Floats		5.0
+"distance"	"-1.0"		// 2	Distance		Positive Floats		ragedist
+"flags"		"0x00c0"	// 3	Stun Flags		Flags			0x00c0
+"slowdown"	"0.0"		// 4	Slowdown		Percent Floats		0.0
+"sound"		"1"		// 5	Sound to Boss		Bool Integers		1
+"particle"	"yikes_fx"	// 6	Particle Effect		Particle Strings	yikes_fx
+"uber"		"0"		// 7	Attack Übers		Flag Integers		0
+"friendly"	"-1"		// 8	Friendly Fire		Bool Integers		mp_friendlyfire
+"basejumper"	""		// 9	Remove Parachute	Bool Integers		ff2_base_jumper_stun
+"delay"		"0.0"		// 10	Delay			Positive Floats		0.0
+"max"		"-1.0"		// 11	Max Duration		Positive Floats		duration/arg1
+"add"		"0.0"		// 12	Add Duration		Any Floats		0.0
+"solo"		"-1.0"		// 13	Solo Rage Duration	Positive Floats		duration/arg1
+"plugin_name"	"ffbat_defaults"
 ```
 
 ## Sentry Stun
 0. Ability slot
 1. Duration of stun
-2. Distance of stun
+2. Distance of stun (Default is ragedist)
 3. Building Health Multiplier
 4. Building Ammo Multiplier
 5. Building Rocket Multiplier
@@ -234,48 +253,47 @@ Big Bonk	0x000a
 ```
 8. Friendly Fire
 ```sourcepawn
-	"name"		"rage_stunsg"
-	"arg0"		"0"		// Ability Slot		Slot Integers		0
-	"arg1"		"5.0"		// Duration		Positive Floats		5.0
-	"arg2"		"-1.0"		// Distance		Positive Floats		ragedist
-	"arg3"		"1.0"		// Building Health	Positive Floats		1.0
-	"arg4"		"1.0"		// Building Ammo	Positive Floats		1.0
-	"arg5"		"1.0"		// Building Rockets	Positive Floats 	1.0
-	"arg6"		"yikes_fx"	// Particle Effect	Particle Strings	yikes_fx
-	"arg7"		"1"		// Affected Buildings	Integer Flags		1
-	"arg8"		"-1"		// Friendly Fire	Bool Integers		mp_friendlyfire
-	"plugin_name"	"ffbat_defaults"
+"name"		"rage_stunsg"
+"slot"		"0"		// 0	Ability Slot		Slot Integers		
+"duration"	"5.0"		// 1	Duration		Positive Floats		5.0
+"distance"	"-1.0"		// 2	Distance		Positive Floats		ragedist
+"health"	"1.0"		// 3	Building Health		Positive Floats		1.0
+"ammo"		"1.0"		// 4	Building Ammo		Positive Floats		1.0
+"rocket"	"1.0"		// 5	Building Rockets	Positive Floats 	1.0
+"particle"	"yikes_fx"	// 6	Particle Effect		Particle Strings	yikes_fx
+"building"	"1"		// 7	Affected Buildings	Integer Flags		1
+"friendly"	"-1"		// 8	Friendly Fire		Bool Integers		mp_friendlyfire
+"plugin_name"	"ffbat_defaults"
 ```
 
 ## Trade Spam
 0. Ability slot
-1. Overlay duration
 ```sourcepawn
-	"name"		"rage_tradespam"
-	"arg0"		"0"	// Ability Slot	Slot Integers	0
-	"arg1"		"5.0"	// Duration	Positive Float	5.0
-	"plugin_name"	"ffbat_defaults"
+"name"		"rage_tradespam"
+"slot"		"0"	// 0	Ability Slot	Slot Integers	
+"plugin_name"	"ffbat_defaults"
 ```
 
 ## Über
 0. Ability slot
 1. Minimum duration of Übercharge
 ```sourcepawn
-	"name"		"rage_uber"
-	"arg0"		"0"	// Ability Slot	Slot Integers	0
-	"arg1"		"5.0"	// Duration	Positive Floats	5.0
-	"plugin_name"	"ffbat_defaults"
+"name"		"rage_uber"
+"slot"		"0"	// 0	Ability Slot	Slot Integers	
+"duration"	"5.0"	// 1	Duration	Positive Floats	5.0
+"plugin_name"	"ffbat_defaults"
 ```
 
 # Specials
-Usually activated by arg0 being a positive number or not using arg0 at all. Generally activated by an event or trigger
+Usually activated by an event or trigger instead by a set slot.
 
 ## Christian Brutal Sniper Multi-Melee
 1. Weapon attributes
 ```sourcepawn
-	"name"		"special_cbs_multimelee"
-	"arg1"		"68 ; 2 ; 2 ; 3.1 ; 275 ; 1 ; 214 ; 34"	// Weapon Attributes	Attribute Strings	68 ; 2 ; 2 ; 3.1 ; 275 ; 1 ; 214 ; 34
-	"plugin_name"	"ffbat_defaults"
+"name"		"special_cbs_multimelee"
+"slot"		"-3"
+"attribute"	"68 ; 2 ; 2 ; 3.1 ; 275 ; 1"	// 1	Weapon Attributes	Attribute Strings	68 ; 2 ; 2 ; 3.1 ; 275 ; 1
+"plugin_name"	"ffbat_defaults"
 ```
 
 ## Demo Charge
@@ -284,25 +302,25 @@ Usually activated by arg0 being a positive number or not using arg0 at all. Gene
 2. Charge cooldown
 3. Charge delay
 4. RAGE cost
-5. Minimum RAGE to use arg4
-6. Maximum RAGE to use arg4
+5. Minimum RAGE to consume any RAGE
+6. Maximum RAGE to consume any RAGE
 ```sourcepawn
-	"name"		"special_democharge"
-	"arg0"		"3"	// Ability Slot	Slot Integers	0
-	"arg1"		"0.25"	// Duration	Positive Floats	0.25
-	"arg2"		"0.0"	// Cooldown	Positive Floats	0.0
-	"arg3"		"0.0"	// Delay	Positive Floats	0.0
-	"arg4"		"0.4"	// Cost		Positive Floats	0.4
-	"arg5"		"10.0"	// Minimum Rage	Positive Floats	10.0
-	"arg6"		"90.0"	// Maximum Rage	Positive Floats	90.0
-	"buttonmode"	"2"
-	"plugin_name"	"ffbat_defaults"
+"name"		"special_democharge"
+"slot"		"3"	// 0	Ability Slot	Slot Integers	
+"duration"	"0.25"	// 1	Duration	Positive Floats	0.25
+"cooldown"	"0.0"	// 2	Cooldown	Positive Floats	0.0
+"delay"		"0.0"	// 3	Delay		Positive Floats	0.0
+"rage"		"0.4"	// 4	Cost		Positive Floats	0.4
+"min"		"10.0"	// 5	Minimum Rage	Positive Floats	10.0
+"max"		"90.0"	// 6	Maximum Rage	Positive Floats	90.0
+"buttonmode"	"2"
+"plugin_name"	"ffbat_defaults"
 ```
 
 ## Dissolve
 ```sourcepawn
-	"name"		"special_dissolve"
-	"plugin_name"	"ffbat_defaults"
+"name"		"special_dissolve"
+"plugin_name"	"ffbat_defaults"
 ```
 
 ## Drop Prop
@@ -310,29 +328,34 @@ Usually activated by arg0 being a positive number or not using arg0 at all. Gene
 2. Prop lifetime duration, 0 is infinite
 3. Remove the player's ragdoll
 ```sourcepawn
-	"name"		"special_dropprop"
-	"arg1"		""	// Prop Model		Full Filepath Strings	
-	"arg2"		"0"	// Duration		Positive Float		0
-	"arg3"		"0"	// Remove Ragdoll	Bool Integers		0
-	"plugin_name"	"ffbat_defaults"
+"name"		"special_dropprop"
+"slot"		"-3"
+"model"		""	// 1	Prop Model	Full Filepath Strings	
+"lifetime"	"0"	// 2	Duration	Positive Float		0
+"noragdoll"	"0"	// 3	Remove Ragdoll	Bool Integers		0
+"plugin_name"	"ffbat_defaults"
 ```
 
 ## Model Projectile Replace
 1. Projectile [classname](https://developer.valvesoftware.com/wiki/List_of_Team_Fortress_2_Entities#Dynamically_spawned_entities "List of Team Fortress 2 Entities - Valve Developer Community")
 2. Projectile model replacement
 ```sourcepawn
-	"name"		"model_projectile_replace"
-	"arg1"		""	// Projectile Classname		Classname Strings	
-	"arg2"		""	// Projectile Model		Full Filepath Strings	
-	"plugin_name"	"ffbat_defaults"
+"name"		"model_projectile_replace"
+"slot"		"-3"
+"projectile"	""	// 1	Projectile Classname	Classname Strings	
+"model"		""	// 2	Projectile Model	Full Filepath Strings	
+"plugin_name"	"ffbat_defaults"
 ```
 
 ## No Animations
 1. Enable model rotating
+2. Enable model animations
 ```sourcepawn
-	"name"		"special_noanims"
-	"arg1"		"0"	// Model Rotating	Bool Integers	0
-	"plugin_name"	"ffbat_defaults"
+"name"		"special_noanims"
+"slot"		"-3"
+"rotate"	"0"	// 1	Model Rotating		Bool Integers	0
+"animation"	"0"	// 2	Model Animations	Bool Integers	0
+"plugin_name"	"ffbat_defaults"
 ```
 
 ## Spawn Many Objects On Death/Kill
@@ -342,19 +365,21 @@ Usually activated by arg0 being a positive number or not using arg0 at all. Gene
 4. Amount of object
 5. Distance above the victim to spawn
 ```sourcepawn
-	"name"		"spawn_many_objects_on_death"
-	"arg1"		""	// Object Classname	Classname Strings	
-	"arg2"		""	// Object Model		Full Filepath Strings	
-	"arg3"		"0"	// Model Skin		Positive Integers	0
-	"arg4"		"14"	// Object Count		Positive Integers	14
-	"arg5"		"30.0"	// Object Distance	Positive Float		30.0
-	"plugin_name"	"ffbat_defaults"
+"name"		"spawn_many_objects_on_death"
+"slot"		"-3"
+"classname"	""	// 1	Object Classname	Classname Strings	
+"model"		""	// 2	Object Model		Full Filepath Strings	
+"skin"		"0"	// 3	Model Skin		Positive Integers	0
+"count"		"14"	// 4	Object Count		Positive Integers	14
+"distance"	"30.0"	// 5	Object Distance		Positive Float		30.0
+"plugin_name"	"ffbat_defaults"
 
-	"name"		"spawn_many_objects_on_kill"
-	"arg1"		""	// Object Classname	Classname Strings	
-	"arg2"		""	// Object Model		Full Filepath Strings	
-	"arg3"		"0"	// Model Skin		Positive Integers	0
-	"arg4"		"14"	// Object Count		Positive Integers	14
-	"arg5"		"30.0"	// Object Distance	Positive Float		30.0
-	"plugin_name"	"ffbat_defaults"
+"name"		"spawn_many_objects_on_kill"
+"slot"		"-3"
+"classname"	""	// 1	Object Classname	Classname Strings	
+"model"		""	// 2	Object Model		Full Filepath Strings	
+"skin"		"0"	// 3	Model Skin		Positive Integers	0
+"count"		"14"	// 4	Object Count		Positive Integers	14
+"distance"	"30.0"	// 5	Object Distance		Positive Float		30.0
+"plugin_name"	"ffbat_defaults"
 ```
