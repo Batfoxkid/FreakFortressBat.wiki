@@ -4,7 +4,7 @@
 Adds the option to get rid of the extra damage dealt to players when the initial damage is below 160. This means weapons like the Bat or Knife is not tripled so damage may be a bit short. Public bosses probably already have settings to counter the triple damage, so you may to add `"triple" "1"` to their boss settings. However you can choose leave ff2_triplewep on if you want to keep it.
 
 ### Random Critical Hits:
-Adds a `"crit"` setting for bosses if they can random crit. This allows the ability to give some bosses random crits. ff2_crits control what's the default setting if bosses don't have a defined `"crit"` setting.
+Adds a `"crits"` setting for bosses if they can random crit. This allows the ability to give some bosses random crits. ff2_crits control what's the default setting if bosses don't have a defined `"crits"` setting.
 
 ### Self-Knockback:
 Adds the option to allow bosses to take knockback from their own weapons like the Rocket Launcher. To enable, set ff2_selfknockback to 1 or `"knockback" "1"` on a boss. The boss can not hurt itself through this, however it can kill himself if the damage is higher than it's current health.
