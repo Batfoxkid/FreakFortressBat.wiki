@@ -1,3 +1,14 @@
+## Music Changes | sound_
+Changes the current theme into something else, works with any `sound_` (excluding sound_bgm, sound_ability, sound_intromusic, sound_outromusic):
+```
+	"sound_lastman" // When one player is left alive
+	{
+		"1"		"freak_fortress_2/cavejohnson_gff/60secs.mp3"
+		"1music"	"60.0"
+		"1name"		"The Part Where He Kills You"
+		"1artist"	"Portal 2 OST"
+	}
+```
 ## Market Garden | sound_marketed
 Played whenever the boss gets market gardened:
 ```
