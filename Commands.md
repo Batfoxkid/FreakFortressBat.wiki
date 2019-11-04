@@ -9,7 +9,7 @@ Changes the menu to have toggle (instead of on and off), skip song, and track li
 The menu only appears if ff2_advanced_music cvar is disabled, otherwise it will toggle on or off.
 
 ## Added Commands:
-### Boss Menu | ff2_boss, ff2boss, hale_boss, haleboss | No Flags
+### Boss Menu | ff2_boss, ff2boss, hale_boss, haleboss, setboss | No Flags
 Opens up a menu with options to select a random boss, toggle being a boss, toggle being a companion, or selecting a specific boss (that their allowed to play). To set this command as a specific admin permission requirement, place ff2_boss in [admin_overrides.cfg](https://wiki.alliedmods.net/Overriding_Command_Access_(SourceMod) "Overriding Command Access (SourceMod)"). Bosses marked as "donator", "admin", or "owner" need permissions of ff2_donator_boss, ff2_admin_boss, or ff2_owner_boss, also use admin_overrides.cfg for this. Can also select a boss through the command and typing out the boss's name. Only accessible if ff2_boss_select is enabled.
 
 ### Toggle Menu | ff2_toggle, ff2toggle, hale_toggle, haletoggle | No Flags
