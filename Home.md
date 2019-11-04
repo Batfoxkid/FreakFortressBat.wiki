@@ -10,7 +10,7 @@ Adds a `"crits"` setting for bosses if they can random crit. This allows the abi
 Adds the option to allow bosses to take knockback from their own weapons like the Rocket Launcher. To enable, set ff2_selfknockback to 1 or `"knockback" "1"` on a boss. The boss can not hurt itself through this, however it can kill himself if the damage is higher than it's current health.
 
 ### Strange Rank:
-The edit applies a random strange rank to the boss's weapon. This feature is may not work 100% right and always give Hale's Own rank. You can set the strange rank by `"rank"` in the boss's weapon. The different rank names are shown [here](https://wiki.teamfortress.com/wiki/Strange#Ranks "Strange-Ranks"). However non-damaging weapons aren't supported yet.
+The edit applies a random strange rank to the boss's weapon. This feature is may not work 100% right and always give Hale's Own rank. You can set the strange rank by `"rank"` in the boss's weapon. The different rank names are shown [here](https://wiki.teamfortress.com/wiki/Strange#Ranks "Strange"). However non-damaging weapons aren't supported yet.
 
 ### Weapon Level/Quality:
 Allows being able to modify the boss's weapon quality and level, a very minor feature. `"level"` overrides the boss's strange rank if `"rank"` is left undefined. `"quality"` is also simple, the qualities are shown in TF2's files.
@@ -45,8 +45,17 @@ Adds many settings for boss weapons, including the color, alpha, and world model
 ### Override Base Attributes:
 Includes an option to `"override"` the base attributes that FF2 gives, such as the damage bonus and capture rate. `"override"` will also remove the strange rank unless `"rank"` is defined. 
 
-### Keep Cosmetics:
-Adds the option to keep the cosmetic loadout of the player's last played class with `"cosmetic"`.
+### Cosmetics:
+Adds the option to keep the cosmetic loadout of the player's last played class with `"cosmetic"`. Also an option to give a cosmetic to a boss (requires [equipwearable.txt](https://github.com/Batfoxkid/FreakFortressBat/blob/master/addons/sourcemod/gamedata/equipwearable.txt "FreakFortressBat/equipwearable.txt at master • Batfoxkid/FreakFortressBat")) with the same options as giving weapons.
+
+### Map Exclude:
+Adds the option to disallow specific bosses on certain maps, they will be disabled to play.
+
+### Specific Goomba & Capping:
+Adds the option to disallow/allow certain types of players (eg. Bosses, Players, Companions/Minions) from using Goomba or capturing the control point.
+
+### Music Change Events:
+Allows any sound played by the boss to change the current theme instead, this also includes the song name and artist.
 
 # Core Changes:
 
@@ -54,13 +63,13 @@ Adds the option to keep the cosmetic loadout of the player's last played class w
 This edit moves files such as characters.cfg, doors.cfg, and maps.cfg from configs/freak_fortress_2/ to data/freak_fortress_2/. **This is required for the edit to work!**
 
 ### Sniper Damage:
-Instead of hard-coding the Sniper Rifle damage, I let it be adjustable through ConVars. Which means being able to customize how much damage you want and other plugins, [such as this](https://github.com/bcserv/mapconfigs "Sourcemod plugin that allows you to have per map config files. Support for map prefix configs (example: dm_.cfg)"). This also applies for Huntsman damage as-well but a separate ConVar.
+Instead of hard-coding the Sniper Rifle damage, I let it be adjustable through ConVars. Which means being able to customize how much damage you want and other plugins, [such as this](https://github.com/bcserv/mapconfigs "bcserv/mapconfigs: Sourcemod plugin that allows you to have per map config files. Support for map prefix configs (example: dm_.cfg)"). This also applies for Huntsman damage as-well but a separate ConVar.
 
 ### Developer and Debug, Commands and Outputs:
 Adds admin commands for loading/reload charsets (boss packs), custom weapons, certain sub-plugins, and FF2 itself (not recommended), all without changing the map. Also includes rage testing commands such has infinite rage or setting the charge. This edit also adds debug ConVars for checking specific events that FF2 does.
 
 ### Custom Weapons:
-Weapons are indeed still hard-coded but also done by config too, similar to [SHADoW's edit](https://github.com/shadow93/FreakFortressBBG "Fork formally used by Big Bang Gamers prior to its closing in November 2016.") but the option to use hard-coded weapons along-side config weapons. A list of hard-coded custom weapons will soon be listed here, but on this [Steam group](https://steamcommunity.com/groups/GamersFreakFortress/discussions/0/1742220359692769421/ "Gamers Freak Fortress-Weapon Stats") is where you can get them currently.
+Weapons are indeed still hard-coded but also done by config too, similar to [SHADoW's edit](https://github.com/shadow93/FreakFortressBBG "shadow93/FreakFortressBBG: Fork formally used by Big Bang Gamers prior to its closing in November 2016.") but the option to use hard-coded weapons along-side config weapons.
 
 ### Killstreak:
 Gives players a killstreak based on damage done which is also a feature from SHADoW's edit and a superior to [this plugin](https://forums.alliedmods.net/showthread.php?t=263264 "[BOTH] Streaker (Increase killstreak count)").
@@ -132,3 +141,9 @@ When a Spy disguises as a boss, his model will be the same as the boss towards t
 
 ### HUD Toggle:
 Players are able to toggle certain HUD elements that are shown by FF2. This includes the damage/StatTrak counter, Shield HP/Ubercharge/Sapper/Dead Ringer extras, Backstabs/Goomba/Garden/Caber messages, countdown timer, and boss health.
+
+### Class Info:
+Weapon information for players now show up per-weapon to what their current loadout is, it can be adjusted via [freak_fortress_2_weaps.phrases.txt](https://github.com/Batfoxkid/FreakFortressBat/blob/master/addons/sourcemod/translations/freak_fortress_2_weaps.phrases.txt "FreakFortressBat/freak_fortress_2_weaps.phrases.txt at master • Batfoxkid/FreakFortressBat")
+
+### SteamWorks:
+Added support for [SteamWorks](https://github.com/KyleSanderson/SteamWorks "KyleSanderson/SteamWorks: Exposing SteamWorks functions to SourcePawn.") for changing the server's game description, this is preferred over SteamTools.
