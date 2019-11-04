@@ -1,6 +1,6 @@
-This edit adjusts cvars every now and then so updating might be a pain. [This](https://forums.alliedmods.net/showthread.php?t=188756 "[ANY] Cvar Configs Updater (1.4) [05-May-2018]") plugin may help. But I'll make sure to note a cvar addition or change in releases. Note that everything will be in cfg/sourcemod/FreakFortress2.cfg so make sure you save a backup when you update the plugin so the new version can generate any new cvars. Cvars are in ABC order, use Find (Ctrl + F) to search cvars.
+This edit adjusts ConVars every now and then so updating might be a pain. [This](https://forums.alliedmods.net/showthread.php?t=188756 "[ANY] Cvar Configs Updater (1.4) [05-May-2018]") plugin may help. But I'll make sure to note a ConVar addition or change in releases. Note that everything will be in cfg/sourcemod/FreakFortress2.cfg so make sure you save a backup when you update the plugin so the new version can generate any new ConVars. ConVars are in ABC order, use Find (Ctrl + F) to search ConVars.
 
-# Removed ConVars:
+## Removed ConVars:
 ### Companion Toggle | `ff2_companion_toggle 1`
 This was never added but instead was ff2_boss_companion for Unofficial FF2.
 
@@ -11,9 +11,9 @@ This has been removed due to it being deprecated for quite some time now.
 Updater support is removed due to errors and Updater being discontinued.
 
 
-# Adjusted ConVars:
+## Adjusted ConVars:
 ### Caber Detonations | `ff2_caber_detonations 1`
-This has been adjusted due to the change in how the Ullapool Caber works, a one-shot high-damage explosion. If this is increased to detonate multiple times, the damage is also reduced accordingly.
+This has been adjusted due to the change in how the Ullapool Caber works, a one-shot high-damage explosion. If this is increased to detonate multiple times, the damage is also reduced accordingly. However if set to more than 2, sound effects/health bar change effects won't occur and if set more than 3, damage changes aren't used at all. Setting the ConVar to 0 gives unlimited detonations and no damage changes/effects.
 
 ### Countdown Players | `ff2_countdown_players 1`
 Allowed a decimal for a players alive to players in total.
@@ -43,7 +43,7 @@ Allowed to select both ff2_point_time and ff2_point_alive.
 Default value is disabled because taking the disconnected player's boss selection instead of their own.
 
 
-# Added ConVars:
+## Added ConVars:
 ### Advanced Music | `ff2_advanced_music 1`
 Enable or disable advanced music menu and commands.
 
@@ -97,6 +97,9 @@ Sets how the round will end during a Boss vs Boss mode.
 ### Boss vs Boss StatTrak | `ff2_boss_vs_boss_stats 0`
 Determines if StatTrak will be counted during a Boss vs Boss round.
 
+### Shuffle Boss Pack Vote | `ff2_bosspack_vote 0`
+If set to non-zero, it randomizes the order of boss packs and what it's set to, limits amount of packs shown. Also removes the random option. If there are more packs then what the ConVar is set to, the current pack is excluded from being shown.
+
 ### Bot Raging | `ff2_bot_rage 1`
 Sets whether to make the bot use it's rage is at 100%.
 
@@ -109,6 +112,15 @@ Sets the mini-crit damage of the Huntsman. If this value is non-zero, the Huntsm
 ### Huntsman Damage | `ff2_bow_dmg_non 0.0`
 Sets the non-critical damage of the Huntsman. If this value is non-zero, it'll will strip the Huntsman of normally being crit-boosted.
 
+### Announcer | `ff2_broadcast 0`
+Sets whether Announcer lines and end-of-the-round cheering plays.
+
+### Cloak Damage | `ff2_cloak_damage 1.0`
+Damage ratio taken from a boss while the Spy is cloaking.
+
+### Cloak Stun | `ff2_cloak_stun 2.0`
+Amount of seconds before a Spy is able to cloak upon backstabing a boss.
+
 ### Minimum Companions | `ff2_companion_min 4`
 Minimum number of players on the server before allowing companions to be selected.
 
@@ -120,6 +132,15 @@ Enable or disable companions keeping their queue points, even after a round.
 
 ### Countdown OVERTIME! | `ff2_countdown_overtime 0`
 Sets if the round will go to OVERTIME! if a player is currently capturing the control point. This is also affected by the cvar tf_overtime_nag for repeating OVERTIME! announcements.
+
+### Dead Ringer Damage | `ff2_deadringer_damage 1.0`
+Damage ratio taken from a boss while the Spy is ringered.
+
+### Diamondback Revenge | `ff2_diamondback 2`
+Amount of revenge crits gained upon backstabbing a boss.
+
+### Model Disguise | `ff2_disguise 1`
+Whether the Spy will have the model appearance of whoever he's disguised as. Note this requires [TF2Attributes](https://github.com/FlaminSarge/tf2attributes "FlaminSarge/tf2attributes: TF2Attributes SourceMod plugin") and model will only be shown to the enemy team.
 
 ### Damage to Airstrike Head | `ff2_dmg_airstrike 250`
 This applies how much damage is needed to increase a player's head count for the Airstrike.
@@ -158,8 +179,17 @@ Show StatTrak statistics to the player's HUD.
  2 - Client can see and the spectating player's stats
 ```
 
+### Kunai Health | `ff2_kunai_health 200`
+Amount of health/overheal gained upon a backstab.
+
+### Kunai Overheal | `ff2_kunai_max 600`
+Maximum amount of overheal possible using the Kunai.
+
 ### Low Player Count Stabs | `ff2_low_stab 1`
 Increase the damage of backstabs, market gardens, and ullapool caber explosions when there's low amount of players on the server.
+
+### Market Garden | `ff2_market_garden 1.0`
+Changes the damage ratio that Market Garden stabs deal. If set to zero, Market Gardens won't be used and will have attributes strip (by Hardcoded option) and will be crit boosted.
 
 ### Server Name Change | `ff2_name_change 0`
 Change the server name to include the current boss's name, similar to how the [Who's The Current Boss!](https://forums.alliedmods.net/showthread.php?t=283767 "[FF2] [Plugin] Who's The Current Boss!") works.
@@ -261,7 +291,7 @@ Insult the boss when he stuns only one player during a rage with ffbat_defaults 
 Required amount of players to add/save stats to player's statistics.
 
 ### Game Description | `ff2_steam_tools 1`
-Enable or disable showing the `Freak Fortress 2 (Unofficial 1.X.X)` or `Freak Fortress 2 x10 (Unofficial 1.X.X)` using Steam Tools if available.
+Enable or disable showing the `Freak Fortress 2 (Unofficial 1.X.X)` or `Freak Fortress 2 x10 (Unofficial 1.X.X)` using Steam Tools or Steam Works if available.
 
 ### Strange Weapon | `ff2_strangewep 1`
 Enable or disable weapons having a strange score, however boss weapons with a defined rank will ignore this cvar.
