@@ -15,5 +15,8 @@ Weapons can be shown in a different color if `"show"` is enabled. `"red"`, `"blu
 ### Worldmodel | `"worldmodel"`
 Changes the weapon's appearance in the world, this doesn't include first-person view. Include a filepath with `models/`, this precaches the model when used.
 
-## Override | `"override" "0"`
+### Override | `"override" "0"`
 This edit allows weapons to not use the default attributes given, like the `+210% damage bonus` and such. `"override"` being on does remove the strange rank unless `"rank"` is defined. This is useful to make nicer looking attributes on weapons, rather than having the damage bonus and damage penalty at the same time.
+
+## Wearables
+Cosmetics can be applied to bosses using the most of the same settings as weapons, eg. `"wearable#"`. Note the server must have [equipwearable.txt](https://github.com/Batfoxkid/FreakFortressBat/blob/master/addons/sourcemod/gamedata/equipwearable.txt "FreakFortressBat/equipwearable.txt at master • Batfoxkid/FreakFortressBat") in order to give cosmetics to bosses and [TF2Attributes](https://github.com/FlaminSarge/tf2attributes "FlaminSarge/tf2attributes: TF2Attributes SourceMod plugin") is needed in order to use `"attributes"` on cosmetics. Note that cosmetics most likely won't be visible on bosses without using `"worldmodel"` setting, `"classname"` defaults to `tf_wearable`, and `"show"` is enabled by default.
