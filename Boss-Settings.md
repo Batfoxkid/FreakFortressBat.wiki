@@ -10,7 +10,9 @@ When set to 99, it prevents the boss from being loaded in on non-Unofficial vers
 
 ## Added Settings:
 ### Triple Damage | `"triple"`
-You can choose to enable or disable triple damage when initial damage is lower than 160, which was FF2's "Hidden" feature for Bats, Knifes, and other weapons. A simple `"triple" "#"` with # being 1 or 0 toggling on or off. However this is not needed all the time because default is whatever ff2_tripledmg is set to, but this is recommend when making a public boss to set triple on due to official FF2 always having this on without an option to turn off.
+Weapons automatically triple in damage when their initial damage is below 160 in public FF2, this mostly effects bats, knifes, and ranged weapons. There are settings to adjust this however globally by ff2_triplewep ConVar, per-boss by `"triple"` setting, or per-weapon by damage modifiers.
+
+The tripling damage effects afterburn, bleed, and many forms of damage done by the boss. Normal damage modifiers don't effects these however but `Damage vs players` and `Afterburn damage bonus` do. If you are planning to make a public boss, it is recommended that you have `"triple" "1"` on and adjust using damage modifiers, if not, tell about requiring this fork for removing the extra damage bonus or put `"version" "99"` to force the boss only used in this fork.
 
 ### Random Crits | `"crits"`
 You can choose to enable or disable bosses being able to random crit. `"crits"` will define if this will happen, otherwise, it's whatever ff2_crits is. This is generally recommend for knifes has they can't random crit and if `"crits"` is disabled, backstabs aren't crit boosted making in some cases Dead Ringer spies, damage resisting weapons, or damage vs players attribute allowing to players survive a backstab.
