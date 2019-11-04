@@ -82,3 +82,40 @@ Blocks or prevents a boss in Boss vs Boss mode. Setting to 1 blocks the boss fro
 
 ### Boss Version | `"fversion"` `"fversion_minor"` `"fversion_stable"`
 Similar to `"version"`, `"version_minor"`, and `"version_stable"` but corresponding to the Unofficial's version.
+
+### Goomba Blacklist | `"goomba" "1"`
+Adjusts who can Goomba Stomp (if enabled). Note that team specific settings are overriden in Boss vs Boss mode.
+```sourcepawn
+0 - Nobody
+1 - Everyone
+2 - Boss Team Only
+3 - Merc Team Only
+4 - Non-Bosses Only
+5 - Merc Team and Bosses Only
+6 - Bosses Only
+```
+
+### Capture Blacklist | `"blockcap" "1"`
+Adjusts who can capture the point (if enabled). Note that team specific settings are overriden in Boss vs Boss mode.
+```sourcepawn
+0 - Nobody
+1 - Everyone
+2 - Bosses Only
+3 - Boss Team Only
+4 - Non-Bosses Only
+5 - Merc Team Only
+6 - Merc Team and Bosses Only
+```
+
+### Server Command | `"command"`
+Executes a server command once the round begins, limited to 512 characters.
+
+### Map Exclusion | `"map_exclude"`
+Determines if the boss can be played on the current map, note the formatting is different from other settings:
+```sourcepawn
+"map_exclude"
+{
+	"map1"	"arena_offblast_final"
+	"map2"	"koth_"
+}
+```
