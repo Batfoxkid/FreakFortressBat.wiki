@@ -19,7 +19,7 @@ Allows being able to modify the boss's weapon quality and level, a very minor fe
 Official FF2 already blocks bosses with `"blocked"`. This edit also blocks bosses using `"donator"`, `"admin"`, and `"owner"`. This is for boss selector plugins to be able to allow choosing a boss but with the required admin flags/permissions.
 
 ### Increased Number of Abilities:
-Max number of abilities is increased from 14 to 64. **The numbers are not accurate and I do not recommend going even half way near the limit.**
+Maximum number of abilities is increased from 14 to 62. Just note that more boss abilities can slightly increase the lag on the server. (Limit can be changed in-code.)
 
 ### Fork-Only Bosses:
 Allows bosses when their `"version"` is set to 99. This is used for bosses who only operate correctly under this fork. Official FF2 versions will block bosses with this, so only use it for bosses who are dependent on what the fork has. You can also specify a specific fork version through `"fversion"`, `"fversion_minor"`, and `"fversion_stable"`.
