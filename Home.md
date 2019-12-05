@@ -75,7 +75,7 @@ Weapons are indeed still hard-coded but also done by config too, similar to [SHA
 Gives players a killstreak based on damage done which is also a feature from SHADoW's edit and a superior to [this plugin](https://forums.alliedmods.net/showthread.php?t=263264 "[BOTH] Streaker (Increase killstreak count)").
 
 ### Increased Number of Bosses:
-This edit increases the limit of bosses in a pack from 64 to 144.
+The maximum number of bosses in a character set increased from 64 to 128. (This can be changed in-code.)
 
 ### Ullapool Caber:
 Changes to how the Ullapool Caber works, instead of multiple denotations, one single high-damage explosion is done (similar to Market Gardener or Backstab). Multiple denotations can still be re-enabled and automatically nerfs the damage.
