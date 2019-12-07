@@ -1,6 +1,6 @@
 ## Adjusted Commands:
 ### Reload Subplugins | ff2_reload_subplugins | Rcon Flag
-Adds the option to only reload a certain subplugin. To do this, type the filename of the subplugin you want to reload (except the .ff2 part).
+Adds the option to only reload a certain subplugin. To do this, type the filename of the subplugin you want to reload (except the freaks/ and .ff2 part).
 
 ### Boss Music Toggle | ff2_music, ff2music, hale_music, halemusic | No Flags
 Changes the menu to have toggle (instead of on and off), skip song, and track list. Classic menu is used if ff2_advanced_music is turned off.
@@ -34,7 +34,7 @@ Reloads the weapons.cfg. Also simple.
 Reloads the boss pack, doors.cfg, and weapons.cfg. You get the idea.
 
 ### Reload FF2 | ff2_reload | Root Flag
-Reloads FF2 itself. However I recommend not using this as it can cause some weird effects for the duration of the map. Like custom weapons breaking, Sniper Rifle damage straight and no outline, glitched music, etc.
+Reloads FF2 itself, useful for updating code (not really useful for upgrading versions due to translation files needing to restart/change the map).
 
 ### Set Rage | ff2_setrage, hale_setrage | Cheats Flag
 _Sets_ the rage of a boss player. Turns off StatTrak for the round when used.
