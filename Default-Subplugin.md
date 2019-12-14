@@ -159,8 +159,8 @@ Big Bonk	0x000a
 "slot"		"0"	// 0	Ability Slot		Slot Integers		0
 "classname"	""	// 1	Weapon Classname	Classname Strings	
 "index"		"0"	// 2	Weapon Index		Weapon Index Integers	0
-"attribute"	""	// 3	Weapon Attributes	Attribute Strings	
-"weapon_slot"	"0"	// 4	Weapon Slot		Weapon Slot Integers	0
+"attributes"	""	// 3	Weapon Attributes	Attribute Strings	
+"weapon slot"	"0"	// 4	Weapon Slot		Weapon Slot Integers	0
 "ammo"		"0"	// 5	Weapon Ammo		Positive Integers	0
 "switch"	"0"	// 6	Set Active Weapon	Bool Integers		0
 "clip"		"0"	// 7	Weapon Clip		Positive Integers	0
