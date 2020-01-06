@@ -249,9 +249,9 @@ Multiplier of damage to take, used if ff2_shield_type is set to 3. Multiplier wi
 Sets how the Razorback and Demo-shields will react upon being hit:
 ```sourcepawn
 0 - Does nothing.
-1 - Destroys the shield and take no damage from the boss.
+1 - Destroys the shield and take no damage from the boss. (Official Styled)
 2 - Destroys the shield and take no damage from the boss or minions if the player could not survive it normally.
-3 - Gives resistances on ranged attacks with a HP gauge before breaking, melee hits from the boss or minions destroys this outright, gives no damage, and one second speed boost.
+3 - Gives resistances on ranged attacks with a HP gauge before breaking, melee hits from the boss or minions destroys this outright, gives no damage, and one second speed boost. (BBG Styled)
 4 - Gives resistances on all attacks with a HP gauge before breaking, will break outright if the player can't survive a hit normally, gives no damage on it breaking destroyed.
 ```
 
@@ -298,9 +298,6 @@ Enable or disable weapons having a strange score, however boss weapons with a de
 
 ### Game Texts | `ff2_text_game 0`
 Sets to use game_text_tf entities as a replacement to center text HUDs, setting to 2 will also include the timer and intro message.
-
-### Ghost Texts | `ff2_text_ghost 0`
-Sets to show the ghost icon instead of the killstreak icon instead. "ghost" setting on bosses will determine this too.
 
 ### Message Texts | `ff2_text_msg 0`
 Sets to use annotations or game_text_tf entities as a replacement to hint texts. 1 for annotations, 2 for game_text_tf entities.
