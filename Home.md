@@ -60,10 +60,10 @@ Allows any sound played by the boss to change the current theme instead, this al
 # Core Changes:
 
 ### Data Filepath:
-This edit moves files such as characters.cfg, doors.cfg, and maps.cfg from configs/freak_fortress_2/ to data/freak_fortress_2/. **This is required for the edit to work!**
+This edit allows files such as characters.cfg, doors.cfg, and maps.cfg in data/freak_fortress_2/. This is recommended for convenience but no longer required.
 
 ### Sniper Damage:
-Instead of hard-coding the Sniper Rifle damage, I let it be adjustable through ConVars. Which means being able to customize how much damage you want and other plugins, [such as this](https://github.com/bcserv/mapconfigs "bcserv/mapconfigs: Sourcemod plugin that allows you to have per map config files. Support for map prefix configs (example: dm_.cfg)"). This also applies for Huntsman damage as-well but a separate ConVar.
+Sniper Rifle and Huntsman damage can be changed via ConVars. There's also ConVars to change Sniper Rifle's mini-crit damage and each damage multiplier for the Huntsman.
 
 ### Developer and Debug, Commands and Outputs:
 Adds admin commands for loading/reload charsets (boss packs), custom weapons, certain sub-plugins, and FF2 itself (not recommended), all without changing the map. Also includes rage testing commands such has infinite rage or setting the charge. This edit also adds debug ConVars for checking specific events that FF2 does.
@@ -84,13 +84,13 @@ Changes to how the Ullapool Caber works, instead of multiple denotations, one si
 This edit does put the [wall climb plugin](https://forums.alliedmods.net/showthread.php?p=2281610 "[TF2] Player Climb (v1.5, 6-6-2015)") into it's code. However it can be adjusted, via ConVars, or disabled entirely.
 
 ### Boss Preferences Menu:
-Adds built-in boss selection and toggle menu, along with a companion toggle aswell. The GUI is similar to those of [Eggman's Boss Selector](https://forums.alliedmods.net/showthread.php?t=197273 "[FF2] [Plugin] Boss Selection"), [jasonfrog's Boss Toggler](https://forums.alliedmods.net/showthread.php?t=210797 "[FF2] [Plugin] Boss Toggle v1.0.1 (2013/04/13)"), and [SHADoW NiNE TR3S's Boss Preferences](https://forums.alliedmods.net/showthread.php?t=273191 "[FF2] [Plugin] Boss Preferences"). There are many options and cvars designed for this menu including keeping a boss selection until disconnect, seeing boss description before confirming selection, etc.
+Adds built-in boss selection and toggle menu, along with a companion toggle aswell. The GUI is similar to those of [Eggman's Boss Selector](https://forums.alliedmods.net/showthread.php?t=197273 "[FF2] [Plugin] Boss Selection"), [jasonfrog's Boss Toggler](https://forums.alliedmods.net/showthread.php?t=210797 "[FF2] [Plugin] Boss Toggle v1.0.1 (2013/04/13)"), and [SHADoW NiNE TR3S's Boss Preferences](https://forums.alliedmods.net/showthread.php?t=273191 "[FF2] [Plugin] Boss Preferences"). There are many options and ConVars designed for this menu including keeping a boss selection until disconnect, seeing boss description before confirming selection, etc.
 
 ### Reworked Music System:
 Reworks the Music system allowing the song name and artist to be shown in chat or in the menu. The menu also includes options to skip, toggle, and view list of songs. This can be disabled by ff2_advanced_music ConVar and/or ff2_song_name.
 
 ### Improved Voice System:
-Adds more voicelines to be disabled if ff2_voice is toggled off for the player. This also removes the menu and toggle on or off instead if ff2_advanced_music ConVar is enabled.
+More voicelines are disabled when ff2_voice is toggled off by the player. This also removes the menu and toggle on or off instead if ff2_advanced_music ConVar is enabled.
 
 ### Custom HUD:
 Adds the ability to change center text HUDs into game_text_tf entities has HUD replacements, ff2_text_game ConVar controls this. ff2_text_msg controls what's normally hint texts into annotations or game_text_tf entities as well. ff2_text_name determines to show the player's or boss's name in messages and `"icon"` boss setting determines to show a custom icon instead of default killstreak icon.
@@ -99,9 +99,9 @@ Adds the ability to change center text HUDs into game_text_tf entities has HUD r
 Allowed to choose the method of how Razorbacks and Demo-shields react when being hit. ff2_shield_type determines this.
 ```sourcepawn
 0 - Does nothing.
-1 - Destroys the shield and take no damage from the boss.
+1 - Destroys the shield and take no damage from the boss. (Official Styled)
 2 - Destroys the shield and take no damage from the boss or minions if the player could not survive it normally.
-3 - Gives resistances on ranged attacks with a HP gauge before breaking, melee hits from the boss or minions destroys this outright, gives no damage, and one second speed boost.
+3 - Gives resistances on ranged attacks with a HP gauge before breaking, melee hits from the boss or minions destroys this outright, gives no damage, and one second speed boost. (BBG Styled)
 4 - Gives resistances on all attacks with a HP gauge before breaking, will break outright if the player can't survive a hit normally, gives no damage on it breaking destroyed.
 ```
 ff2_shield_health and ff2_shield_resistance determine the max health and resistance if setting is 3 or 4.
@@ -113,7 +113,7 @@ Adds the option to extend the round into OVERTIME! when the countdown timer ends
 Adds options for be able to bet queue points against teammates and minions, be able to slay the boss after a certain amount of loses, and to divide the boss's health by a certain amount.
 
 ### StatTrak:
-Adds in the StatTrak which records player's boss wins, loses, kills, deaths, and boss slains and MVPs. There is also various ConVars to prevent farming or cheating the system to give out good statistics. Also includes options to make player's stats private or only visible by an admin.
+Adds in the StatTrak which records player's boss wins, loses, kills, deaths, boss slains, and MVPs. There is also various ConVars to prevent farming or cheating the system to give out good statistics. Also includes options to make player's stats private or only visible by an admin.
 
 ### Healing HUD:
 Adds the option to show healing done towards teammates (excluding overheal) in the same place of player's damage done. This also counts for spectating another player.
@@ -147,3 +147,6 @@ Weapon information for players now show up per-weapon to what their current load
 
 ### SteamWorks:
 Added support for [SteamWorks](https://github.com/KyleSanderson/SteamWorks "KyleSanderson/SteamWorks: Exposing SteamWorks functions to SourcePawn.") for changing the server's game description, this is preferred over SteamTools.
+
+### Character Wildcards:
+characters.cfg can now perform wildcards with names and folders (eg. `pack1/*` `saxt*`)
