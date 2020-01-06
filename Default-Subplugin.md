@@ -7,7 +7,18 @@ Version:	0.5.0
 ```
 ***
 # Rages
-Usually activated by the slot being 0 (rage) or -1 (lifeloss).
+Usually activated on an ability slot.
+```c#
+-1 - Lifeloss
+ 0 - Rage
+ 1 - Every 0.2 seconds
+ 2 - Every 0.2 seconds
+ 3 - Every 0.2 seconds
+ 4 - Player Killed
+ 5 - Boss Killed
+ 6 - Backstabbed
+ 7 - Market Gardened
+```
 
 ## Christian Brutal Sniper Bow Rage
 0. Ability slot
@@ -68,7 +79,7 @@ Usually activated by the slot being 0 (rage) or -1 (lifeloss).
 "ammo"		""			// 9	Weapon Ammo		Positive Integers	-1
 "clip"		""			// 10	Weapon Clip		Positive Integers	-1
 "health"	""			// 11	Health Formula		Health Formula		
-"slay_on_death"	"1"			// 12	Boss Death Kills	Bool Integers		1
+"slay on death"	"1"			// 12	Boss Death Kills	Bool Integers		1
 "plugin_name"	"ffbat_defaults"
 ```
 
