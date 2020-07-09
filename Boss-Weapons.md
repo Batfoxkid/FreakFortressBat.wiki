@@ -19,3 +19,6 @@ Changes the weapon's appearance in the world, this doesn't include first-person 
 
 ### Override | `"override" "0"`
 This edit allows weapons to not use the default attributes given, like the `+210% damage bonus` and such. `"override"` being on does remove the strange rank unless `"rank"` is defined. This is useful to make nicer looking attributes on weapons, rather than having the damage bonus and damage penalty at the same time.
+
+### Ammo & Clip | `"ammo" "-1"` `"clip" "-1"`
+You can set the starting ammo and clip size for weapons. This is recommended as without this will default to the player's primary ammo of his primary. This can be ignored if using ammo regen related attributes or plugin logic.
