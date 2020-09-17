@@ -40,7 +40,7 @@ Allows bosses to have a different way of using their rage by adjusting the minim
 Allows bosses to adjust the control point and countdown timer settings, similar to cvars. (Of course this will not be companion compatible due to the nature of this.) `"pointtype"`, `"pointdelay"`, `"pointalive"`, `"pointtime"`, `"countdownhealth"`, `"countdownalive"`, `"countdowntime"`, `"countdownovertime"` respectively.
 
 ### Cosmetic Boss Weapon Options:
-Adds many settings for boss weapons, including the color, alpha, and world model. `"red"`, `"blue"`, `"green"`, `"alpha"`, `"worldmodel".
+Adds many settings for boss weapons, including the color, alpha, and world model. `"red"`, `"blue"`, `"green"`, `"alpha"`, `"worldmodel"`.
 
 ### Override Base Attributes:
 Includes an option to `"override"` the base attributes that FF2 gives, such as the damage bonus and capture rate. `"override"` will also remove the strange rank unless `"rank"` is defined. 
